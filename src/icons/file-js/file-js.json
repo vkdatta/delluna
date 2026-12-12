@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "document", "file", "file icon", "file js", "file symbol", "file-js", "file_js", "js", "line icon", "outline", "paper"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_a309dffd349f4335912a"},
+    "bold": {"id":"dl_6e8c254acdfc4245aafd"},
+    "duotone": {"id":"dl_37d60bdd006f47d787b1"},
+    "fill": {"id":"dl_869634fadb3948bda1e3"},
+    "light": {"id":"dl_ae8c20e91f7342b9995c"},
+    "thin": {"id":"dl_74dd3a4880104f1b9a0a"}
+  }
+}

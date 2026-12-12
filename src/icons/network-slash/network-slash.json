@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "network", "network icon", "network slash", "network symbol", "network-slash", "network_slash", "outline", "slash", "slash icon", "slash symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_03e07d0ff81e4044be86"},
+    "bold": {"id":"dl_5e5c123d41e448aa9514"},
+    "duotone": {"id":"dl_b19ac7fedfbc4163bc0d"},
+    "fill": {"id":"dl_24e26c22309c46b595d3"},
+    "light": {"id":"dl_84c316f0f1bd4d318ba9"},
+    "thin": {"id":"dl_ef415e76d3704408bdd5"}
+  }
+}

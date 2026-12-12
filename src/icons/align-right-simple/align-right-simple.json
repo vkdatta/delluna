@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align icon", "align right simple", "align symbol", "align-right-simple", "align_right_simple", "line icon", "outline", "right", "right icon", "right symbol", "simple", "simple icon", "simple symbol"],
+  "categories": ["Arrows", "Direction", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_1a673e48696c4cd09b40"},
+    "bold": {"id":"dl_bdefc378b580445db536"},
+    "duotone": {"id":"dl_e393c5018af44edfa6eb"},
+    "fill": {"id":"dl_1e97ddd44d4e4f74a42b"},
+    "light": {"id":"dl_36bb66b9d6454aa08c50"},
+    "thin": {"id":"dl_86a96b7d425b43068064"}
+  }
+}

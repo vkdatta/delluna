@@ -1,0 +1,12 @@
+{
+  "tags": ["cursor", "cursor icon", "cursor symbol", "cursor text", "cursor-text", "cursor_text", "line icon", "outline", "text", "text icon", "text symbol"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_0a0ff3aee1c247349040"},
+    "bold": {"id":"dl_41975ea073f043918bad"},
+    "duotone": {"id":"dl_7fdde463fede4f2c8fe0"},
+    "fill": {"id":"dl_34b946dd80404a44bd52"},
+    "light": {"id":"dl_e203cd8e21014ddfa242"},
+    "thin": {"id":"dl_753400251a7148518a94"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["dice", "dice icon", "dice six", "dice symbol", "dice-six", "dice_six", "line icon", "outline", "six", "dice six variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_4c1ba088b27a49b9abf0"},
+    "bold": {"id":"dl_ea2b0ab6afe8427c9d39"},
+    "duotone": {"id":"dl_4a5c4fe1833b4503ae9a"},
+    "fill": {"id":"dl_b5f25e556e634eccbe1a"},
+    "light": {"id":"dl_84672846a9d94226a42f"},
+    "thin": {"id":"dl_bc97ef9adaf84ed584a0"}
+  }
+}

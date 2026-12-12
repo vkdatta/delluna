@@ -101,6 +101,10 @@
         const base = requireBase();
         const request = fetch(`${base}/registry/shards/${encodeURIComponent(key)}.json`, { cache: 'default' })
             .then(response => {
+                if (response.status === 404) {
+                    // No icon or pointer starts with this character.
+                    return { icons: {}, aliases: {} };
+                }
                 if (!response.ok) {
                     throw new Error(`Delluna registry shard unavailable: HTTP ${response.status}`);
                 }
@@ -120,18 +124,90 @@
         return request;
     }
 
-    async function resolveItem(name) {
-        const key = String(name || '');
-        const shard = await registryShard(key);
-        let item = shard.icons && shard.icons[key] ? shard.icons[key] : null;
-        const aliasTarget = shard.aliases && shard.aliases[key] ? shard.aliases[key] : null;
+    /*
+     * Style families and pointers.
+     *
+     * An icon family is a base name plus optional style suffixes: alien, alien-bold,
+     * alien-duotone ... STYLE_SUFFIXES is generated from general_suffix.txt at build time.
+     *
+     * resolveItem(name) never fails just because one style is missing:
+     *   1. the exact icon
+     *   2. an exact pointer for that name (registry shard "aliases")
+     *   3. another style of the same family (STYLE_FALLBACK order)
+     *   4. a family pointer (e.g. a deleted icon "gear" pointing to "cog"), keeping the requested style
+     */
+    const STYLE_SUFFIXES = ['bold', 'duotone', 'fill', 'light', 'thin'];
+    const STYLE_FALLBACK = {
+        normal: ['normal', 'light', 'bold', 'thin', 'fill', 'duotone'],
+        bold: ['bold', 'normal', 'fill', 'light', 'thin', 'duotone'],
+        light: ['light', 'normal', 'thin', 'bold', 'fill', 'duotone'],
+        thin: ['thin', 'light', 'normal', 'bold', 'fill', 'duotone'],
+        fill: ['fill', 'duotone', 'bold', 'normal', 'light', 'thin'],
+        duotone: ['duotone', 'fill', 'normal', 'bold', 'light', 'thin']
+    };
+    const hasOwn = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
 
-        if (!item && aliasTarget) {
-            const targetShard = await registryShard(aliasTarget);
-            item = targetShard.icons && targetShard.icons[aliasTarget] ? targetShard.icons[aliasTarget] : null;
+    function parseIconName(name) {
+        const text = String(name);
+        const lower = text.toLowerCase();
+        for (const suffix of STYLE_SUFFIXES) {
+            if (lower.length > suffix.length + 1 && lower.endsWith('-' + suffix)) {
+                return { family: text.slice(0, -(suffix.length + 1)), style: suffix };
+            }
+        }
+        return { family: text, style: 'normal' };
+    }
+
+    function styleOrder(style) {
+        return STYLE_FALLBACK[style] || [style, 'normal', 'fill'].concat(STYLE_SUFFIXES);
+    }
+
+    function fileFor(family, style) {
+        return style === 'normal' ? family : family + '-' + style;
+    }
+
+    async function resolvePointer(target, style, depth) {
+        const t = parseIconName(target);
+        return resolveItem(t.style !== 'normal' ? target : fileFor(t.family, style), depth);
+    }
+
+    async function resolveItem(name, depth) {
+        const level = depth || 0;
+        const key = String(name || '');
+
+        if (!key || level > 8) {
+            return null;
         }
 
-        return item || null;
+        const shard = await registryShard(key);
+        const icons = shard.icons || {};
+        const aliases = shard.aliases || {};
+
+        if (hasOwn(icons, key)) {
+            return icons[key];
+        }
+
+        const parsed = parseIconName(key);
+
+        if (hasOwn(aliases, key)) {
+            const hit = await resolvePointer(aliases[key], parsed.style, level + 1);
+            if (hit) return hit;
+        }
+
+        for (const style of styleOrder(parsed.style)) {
+            const candidate = fileFor(parsed.family, style);
+            if (hasOwn(icons, candidate)) {
+                debug('Style fallback:', key, '->', candidate);
+                return icons[candidate];
+            }
+        }
+
+        if (parsed.family !== key && hasOwn(aliases, parsed.family)) {
+            const hit = await resolvePointer(aliases[parsed.family], parsed.style, level + 1);
+            if (hit) return hit;
+        }
+
+        return null;
     }
 
     function iconFile(item, name) {

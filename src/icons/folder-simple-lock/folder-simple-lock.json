@@ -1,0 +1,12 @@
+{
+  "tags": ["directory", "files", "folder", "folder icon", "folder simple lock", "folder symbol", "folder-simple-lock", "folder_simple_lock", "line icon", "lock", "lock icon", "lock symbol", "organize", "outline", "padlock", "protected", "secure", "security", "simple", "simple icon", "simple symbol"],
+  "categories": ["Documents", "Files", "Media", "Security", "UI"],
+  "styles": {
+    "normal": {"id":"dl_2c9754e20c354f3bba95"},
+    "bold": {"id":"dl_9b4a205da42a450e9f3c"},
+    "duotone": {"id":"dl_87b61e0ce152487a85fd"},
+    "fill": {"id":"dl_f23787123dc742cdae05"},
+    "light": {"id":"dl_92677ee884e74cc98e4d"},
+    "thin": {"id":"dl_a2daf7beb08144b48c6a"}
+  }
+}

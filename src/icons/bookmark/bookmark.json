@@ -1,0 +1,12 @@
+{
+  "tags": ["bookmark", "bookmark icon", "bookmark symbol", "favorite", "line icon", "lucid", "lucid 1 bookmark", "lucid icon", "lucid symbol", "lucid-1-bookmark", "lucid_1 bookmark", "lucid_1_bookmark", "mark page", "outline", "save"],
+  "categories": ["Documents", "Files", "Markers", "Media", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_9e4d90ac12bf4749a1f5"},
+    "bold": {"id":"dl_47519137c3354f3ca618"},
+    "duotone": {"id":"dl_f919adc4cabd4a50a739"},
+    "fill": {"id":"dl_af02f93864cc4f17bb46"},
+    "light": {"id":"dl_3336e74aff834c2ebb0f"},
+    "thin": {"id":"dl_30e737dba49c4dff8c49"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["image icon", "image symbol", "line icon", "outline", "image variant 0", "image variant 1", "image variant 2", "image variant 3", "image variant 4", "image variant 5"],
+  "categories": ["Media", "Photography"],
+  "styles": {
+    "normal": {"id":"dl_0e16e918a3710bd22e61"},
+    "bold": {"id":"dl_2d360984e8ef42489e17"},
+    "duotone": {"id":"dl_b0f738391f774425a9ec"},
+    "fill": {"id":"dl_0b92cf92957a473badb2"},
+    "light": {"id":"dl_2b4d81a1476c458fbc24"},
+    "thin": {"id":"dl_b816f8ace9784c609c34"}
+  }
+}

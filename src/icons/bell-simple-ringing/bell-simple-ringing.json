@@ -1,0 +1,12 @@
+{
+  "tags": ["alarm", "alert", "bell", "bell icon", "bell simple ringing", "bell symbol", "bell-simple-ringing", "bell_simple_ringing", "line icon", "notification", "outline", "reminder", "ringing", "ringing icon", "ringing symbol", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Notifications", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_e46a335edd854eaab98b"},
+    "bold": {"id":"dl_4b8e188e6ff3402fab05"},
+    "duotone": {"id":"dl_7603bf096eea46acb7aa"},
+    "fill": {"id":"dl_18d0d94c09af4d6bbbc6"},
+    "light": {"id":"dl_58cf7ae18044444a85dc"},
+    "thin": {"id":"dl_67395d32a2c3445ea5e5"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["down", "down icon", "down symbol", "escalator", "escalator down", "escalator icon", "escalator symbol", "escalator-down", "escalator_down", "line icon", "outline"],
+  "categories": ["Arrows", "Direction"],
+  "styles": {
+    "normal": {"id":"dl_eb7dcd9f394b4330b308"},
+    "bold": {"id":"dl_3a1039ab22164137b794"},
+    "duotone": {"id":"dl_b7277fd3e3784c24918d"},
+    "fill": {"id":"dl_182845e62f284bcdb36f"},
+    "light": {"id":"dl_eaaea045eb184cd3a0c6"},
+    "thin": {"id":"dl_b7c7f912f26540f58558"}
+  }
+}

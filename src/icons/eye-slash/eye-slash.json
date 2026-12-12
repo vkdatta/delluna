@@ -1,0 +1,12 @@
+{
+  "tags": ["eye", "eye slash", "eye-slash", "eye_slash", "line icon", "outline", "see", "slash", "slash icon", "slash symbol", "view", "visibility", "watch"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1e40fa0e6eb3458ca58f"},
+    "bold": {"id":"dl_127afbde007a49a89d4b"},
+    "duotone": {"id":"dl_b02712b9b9844bc2bcee"},
+    "fill": {"id":"dl_51faf19804ed4de08f30"},
+    "light": {"id":"dl_70a137282718485494b3"},
+    "thin": {"id":"dl_35dbfe812e3d40d5a090"}
+  }
+}

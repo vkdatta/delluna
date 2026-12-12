@@ -1,0 +1,12 @@
+{
+  "tags": ["building", "building icon", "building symbol", "line icon", "lucid", "lucid 1 building", "lucid icon", "lucid symbol", "lucid-1-building", "lucid_1 building", "lucid_1_building", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_fea373519e484f0ca496"},
+    "bold": {"id":"dl_053e5a5bc1c24e22855e"},
+    "duotone": {"id":"dl_bdbab3f0ea8444afb471"},
+    "fill": {"id":"dl_b8def6afbea04353b5fe"},
+    "light": {"id":"dl_9c39eee6391e42a0a579"},
+    "thin": {"id":"dl_2b8eb98c4f074f0c9af3"}
+  }
+}

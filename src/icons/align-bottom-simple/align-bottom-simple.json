@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align bottom simple", "align icon", "align symbol", "align-bottom-simple", "align_bottom_simple", "bottom", "bottom icon", "bottom symbol", "line icon", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_5d0ba48ae98c44a0aeda"},
+    "bold": {"id":"dl_0b1b27018e254325b431"},
+    "duotone": {"id":"dl_7fd1fb5c28f341db828e"},
+    "fill": {"id":"dl_b941c5bef1864f5486db"},
+    "light": {"id":"dl_9e8db7a8959441bb9dda"},
+    "thin": {"id":"dl_d62e5a7afb7a464093e1"}
+  }
+}

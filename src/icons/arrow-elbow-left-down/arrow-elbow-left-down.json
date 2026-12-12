@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow elbow left down", "arrow icon", "arrow symbol", "arrow-elbow-left-down", "arrow_elbow_left_down", "direction", "down", "down icon", "down symbol", "elbow", "elbow icon", "elbow symbol", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_9875aaee11bb4f918f47"},
+    "bold": {"id":"dl_5684e0f5c0524fd0b2b8"},
+    "duotone": {"id":"dl_6c5d7a1dd5f34eeca751"},
+    "fill": {"id":"dl_cfd7bf2ec83a420ea58e"},
+    "light": {"id":"dl_61e535dcf0824920af5b"},
+    "thin": {"id":"dl_8d9f36c835f04716a2d2"}
+  }
+}

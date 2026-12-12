@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "scales", "scales icon", "scales symbol", "scales variant 0", "scales variant 1", "scales variant 2", "scales variant 3", "scales variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_da28b4b8ba530141a269"},
+    "bold": {"id":"dl_f85fb1d7e7f735ba5c8e"},
+    "duotone": {"id":"dl_78faee3498c7a7deddfa"},
+    "fill": {"id":"dl_943ec5231094d3b2ca0d"},
+    "light": {"id":"dl_d62576c3f357c0e896d6"},
+    "thin": {"id":"dl_36cbee068ba22ef0431a"}
+  }
+}

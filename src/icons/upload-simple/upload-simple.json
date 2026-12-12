@@ -1,0 +1,12 @@
+{
+  "tags": ["export", "line icon", "outline", "put", "send", "share file", "simple", "simple icon", "simple symbol", "upload", "upload icon", "upload simple", "upload symbol", "upload-simple", "upload_simple"],
+  "categories": ["Actions", "Arrows", "Direction", "Media", "UI"],
+  "styles": {
+    "normal": {"id":"dl_378cc8e0653ca11fc064"},
+    "bold": {"id":"dl_ae32bb40dffc92cd8de3"},
+    "duotone": {"id":"dl_ff3ab73975949f8e0cec"},
+    "fill": {"id":"dl_f13ad3d5e72cc52e3c2c"},
+    "light": {"id":"dl_ef21c88950ff242f43ca"},
+    "thin": {"id":"dl_de553be64e76f3cc40df"}
+  }
+}

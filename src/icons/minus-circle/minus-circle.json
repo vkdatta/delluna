@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "decrease", "less", "line icon", "minus", "minus circle", "minus icon", "minus symbol", "minus-circle", "minus_circle", "outline", "remove", "subtract"],
+  "categories": ["Actions", "Geometry", "Shapes", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b5a5255dbd8c4fadaa08"},
+    "bold": {"id":"dl_a26f8e6d3f4f43f5b280"},
+    "duotone": {"id":"dl_43fe570feb214dacb0ad"},
+    "fill": {"id":"dl_8d48ba23883042cca991"},
+    "light": {"id":"dl_b89b11d8629b4a359ee9"},
+    "thin": {"id":"dl_10d9b88294214d6196b4"}
+  }
+}

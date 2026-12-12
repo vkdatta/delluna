@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "locomotive", "outline", "rail", "regional", "regional icon", "regional symbol", "train", "train icon", "train regional", "train symbol", "train-regional", "train_regional", "transit"],
+  "categories": ["Nature", "Transport", "Vehicles", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_53201507aa8dfa149fc8"},
+    "bold": {"id":"dl_4047f23ccf5f86a940c4"},
+    "duotone": {"id":"dl_f36cec32da2bd33d791a"},
+    "fill": {"id":"dl_2d1a00c1ff8ed434337c"},
+    "light": {"id":"dl_98bd61e118fd53ca8d10"},
+    "thin": {"id":"dl_5076ab92a93420c7d56a"}
+  }
+}

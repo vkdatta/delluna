@@ -1,0 +1,8 @@
+{
+  "tags": ["battery", "battery error", "battery icon", "battery symbol", "battery-error", "battery_error", "charge", "energy", "error", "error icon", "error symbol", "level", "line icon", "outline", "power"],
+  "categories": ["Alerts", "Devices", "Power", "UI"],
+  "styles": {
+    "normal": {"id":"dl_af266035986d4da772b7"},
+    "fill": {"id":"dl_86d259221e86a828b79b"}
+  }
+}

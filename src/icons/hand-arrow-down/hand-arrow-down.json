@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow symbol", "direction", "down", "down icon", "down symbol", "hand", "hand arrow down", "hand icon", "hand symbol", "hand-arrow-down", "hand_arrow_down", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_d27b09f3a27d408f8f55"},
+    "bold": {"id":"dl_6af6cf15bd3a498a9476"},
+    "duotone": {"id":"dl_c2f7f659529c423d913d"},
+    "fill": {"id":"dl_652fe90f134b4e81827a"},
+    "light": {"id":"dl_c74e8cdc3e7649a3afee"},
+    "thin": {"id":"dl_21d24ac5777343469c1d"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["four", "four icon", "four symbol", "grid", "grid four", "grid icon", "grid symbol", "grid-four", "grid_four", "layout", "line icon", "outline", "tiles", "view mode"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d1b891ca45c34397a9d4"},
+    "bold": {"id":"dl_c4e77bc9c3aa467e8a2a"},
+    "duotone": {"id":"dl_4cc9c85b365a42b0baa7"},
+    "fill": {"id":"dl_5643bb6b52fc4273afc9"},
+    "light": {"id":"dl_2f6e723d9096475a8800"},
+    "thin": {"id":"dl_bfb19396f4fc44fc805c"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "tags": ["battery", "battery icon", "battery symbol", "battery unknown", "battery-unknown", "battery_unknown", "charge", "energy", "level", "line icon", "outline", "power", "unknown", "unknown icon", "unknown symbol"],
+  "categories": ["Devices", "Media", "Power", "Video"],
+  "styles": {
+    "normal": {"id":"dl_83ed271bbfcc4988965a"},
+    "fill": {"id":"dl_39a8758b2a62cc439f5b"}
+  }
+}

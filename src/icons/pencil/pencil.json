@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 pencil", "lucid icon", "lucid symbol", "lucid-3-pencil", "lucid_3 pencil", "lucid_3_pencil", "outline", "pencil", "pencil icon", "pencil symbol"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d9012e6e9d60493abfa9"},
+    "bold": {"id":"dl_050ce0ff9ec84d1c90f7"},
+    "duotone": {"id":"dl_980d334e7f1649669721"},
+    "fill": {"id":"dl_f1ce9b80084b4a208d2b"},
+    "light": {"id":"dl_2f2f3bde82564ed39d5c"},
+    "thin": {"id":"dl_27aa7ee378434118a1ee"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["beverage", "cafe", "coffee", "coffee icon", "coffee symbol", "drink", "espresso", "line icon", "lucid", "lucid 1 coffee", "lucid icon", "lucid symbol", "lucid-1-coffee", "lucid_1 coffee", "lucid_1_coffee", "outline"],
+  "categories": ["Drinks", "Food"],
+  "styles": {
+    "normal": {"id":"dl_60f61d3dd6d049908cfc"},
+    "bold": {"id":"dl_7a84f274e616478297f7"},
+    "duotone": {"id":"dl_83c042150f5340aebd88"},
+    "fill": {"id":"dl_075dfeeebe5541c792d2"},
+    "light": {"id":"dl_9e013231c05941ba9a07"},
+    "thin": {"id":"dl_e48c35d5161c456394b9"}
+  }
+}

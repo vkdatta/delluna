@@ -1,0 +1,12 @@
+{
+  "tags": ["dashed", "dashed icon", "dashed symbol", "line icon", "outline", "triangle", "triangle dashed", "triangle icon", "triangle symbol", "triangle-dashed", "triangle_dashed"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_12101ec8ed1640efaaac"},
+    "bold": {"id":"dl_ca1ef35cf1b7dfe58872"},
+    "duotone": {"id":"dl_a07a2a0be2a55cf049b7"},
+    "fill": {"id":"dl_be62ef8e4034903bbc82"},
+    "light": {"id":"dl_6923d81e49cb428a6634"},
+    "thin": {"id":"dl_7e0ddb26dea043e1f000"}
+  }
+}

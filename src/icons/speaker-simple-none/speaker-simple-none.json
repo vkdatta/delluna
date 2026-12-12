@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "none", "none icon", "none symbol", "outline", "simple", "simple icon", "simple symbol", "speaker", "speaker icon", "speaker simple none", "speaker symbol", "speaker-simple-none", "speaker_simple_none"],
+  "categories": ["Audio", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_43c6591ec657025b3fec"},
+    "bold": {"id":"dl_e7923e24533d79106a6c"},
+    "duotone": {"id":"dl_82501180695eb5092575"},
+    "fill": {"id":"dl_a1cd54054755885589c7"},
+    "light": {"id":"dl_adb4e1b787f51fcac8c4"},
+    "thin": {"id":"dl_f9f592cd9ef2ad5ec6bb"}
+  }
+}

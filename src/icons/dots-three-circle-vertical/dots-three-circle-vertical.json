@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "dots", "dots icon", "dots symbol", "dots three circle vertical", "dots-three-circle-vertical", "dots_three_circle_vertical", "line icon", "outline", "three", "three icon", "three symbol", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_9d8df1592827405580f8"},
+    "bold": {"id":"dl_e553bddc9b8d4ce289df"},
+    "duotone": {"id":"dl_2e5ce492d4334c0a8f79"},
+    "fill": {"id":"dl_c5bbe10efcb340b9ab4a"},
+    "light": {"id":"dl_4b9b946dc3494f118d44"},
+    "thin": {"id":"dl_c90fe523275b468a959d"}
+  }
+}

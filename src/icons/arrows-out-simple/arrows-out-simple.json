@@ -1,0 +1,12 @@
+{
+  "tags": ["arrows", "arrows icon", "arrows out simple", "arrows symbol", "arrows-out-simple", "arrows_out_simple", "direction", "line icon", "navigation arrow", "out", "outline", "pointer", "pointing", "simple", "simple icon", "simple symbol"],
+  "categories": ["Arrows", "Media", "Navigation", "Video"],
+  "styles": {
+    "normal": {"id":"dl_2ac59544800c497989c7"},
+    "bold": {"id":"dl_8323701a56af415497a6"},
+    "duotone": {"id":"dl_882179cb25d84332b111"},
+    "fill": {"id":"dl_80809fe463df45c0806d"},
+    "light": {"id":"dl_37655120ce6847459174"},
+    "thin": {"id":"dl_4a6e4392bb7b4bbb8af1"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "check", "check icon", "check symbol", "complete", "done", "line icon", "ok", "outline", "person", "profile", "success", "tick", "user", "user check", "user icon", "user symbol", "user-check", "user_check"],
+  "categories": ["Actions", "Media", "UI", "Users", "Video"],
+  "styles": {
+    "normal": {"id":"dl_68c1be72519c18a100c9"},
+    "bold": {"id":"dl_c5a18ba73a98fe0331af"},
+    "duotone": {"id":"dl_e520df545b56c68c7cbd"},
+    "fill": {"id":"dl_444dc2182b0942095832"},
+    "light": {"id":"dl_f796242e6d477c3ac763"},
+    "thin": {"id":"dl_8827e5c6e64560f48ac7"}
+  }
+}

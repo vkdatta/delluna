@@ -1,0 +1,12 @@
+{
+  "tags": ["drone", "drone icon", "drone symbol", "line icon", "outline", "drone variant 0", "drone variant 1", "drone variant 2", "drone variant 3", "drone variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_22aab0710c054fc3adc7"},
+    "bold": {"id":"dl_1b0d2f07217c41a29c81"},
+    "duotone": {"id":"dl_a6cb7e654ef1471080bd"},
+    "fill": {"id":"dl_495ae1dea80645b0a7a1"},
+    "light": {"id":"dl_ddf234f8ad8e49c1bf5f"},
+    "thin": {"id":"dl_1d39b50a11754d8a8799"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["dots", "dots icon", "dots six vertical", "dots symbol", "dots-six-vertical", "dots_six_vertical", "line icon", "outline", "six", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d6fda55d101d4ad68e12"},
+    "bold": {"id":"dl_4de3ec8559fd4215a23e"},
+    "duotone": {"id":"dl_450d0dbff1fc45e3b923"},
+    "fill": {"id":"dl_5a11c4b929704f4885c9"},
+    "light": {"id":"dl_bddbd5a22ca241cd8784"},
+    "thin": {"id":"dl_429a9ecdde024889b6f1"}
+  }
+}

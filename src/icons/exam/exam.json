@@ -1,0 +1,12 @@
+{
+  "tags": ["exam", "exam icon", "exam symbol", "line icon", "outline", "exam variant 0", "exam variant 1", "exam variant 2", "exam variant 3", "exam variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_c508a0ed4f464588bd15"},
+    "bold": {"id":"dl_6e7aebbf96164b97bd4c"},
+    "duotone": {"id":"dl_572863321dde4db99836"},
+    "fill": {"id":"dl_86ea817d1f314406af87"},
+    "light": {"id":"dl_a0acbb0ef70049e99028"},
+    "thin": {"id":"dl_6d4d59fa204d44b5b27d"}
+  }
+}

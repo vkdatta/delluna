@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "low", "outline", "simple", "simple icon", "simple symbol", "speaker", "speaker icon", "speaker simple low", "speaker symbol", "speaker-simple-low", "speaker_simple_low"],
+  "categories": ["Audio", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_10a100c316cc11d0aa5b"},
+    "bold": {"id":"dl_355238278256520aaf26"},
+    "duotone": {"id":"dl_76b4abf860ade3be958a"},
+    "fill": {"id":"dl_ae67234b8b914c92f915"},
+    "light": {"id":"dl_fed39c2ad6eb5d0076fb"},
+    "thin": {"id":"dl_529d5d85ba542f063d98"}
+  }
+}

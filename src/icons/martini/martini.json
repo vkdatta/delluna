@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 martini", "lucid icon", "lucid symbol", "lucid-3-martini", "lucid_3 martini", "lucid_3_martini", "martini", "martini icon", "martini symbol", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b93bd9f85add4cf68aab"},
+    "bold": {"id":"dl_d239e2411f3645fc80be"},
+    "duotone": {"id":"dl_fd38008875824722abba"},
+    "fill": {"id":"dl_4f89b83ae8724f79b7a7"},
+    "light": {"id":"dl_989b8e2df569494ba985"},
+    "thin": {"id":"dl_1371172d1da9462e85f9"}
+  }
+}

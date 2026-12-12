@@ -1,0 +1,12 @@
+{
+  "tags": ["balance", "bullets", "glass", "glass icon", "glass symbol", "items", "line icon", "list", "list icon", "list magnifying glass", "list symbol", "list-magnifying-glass", "list_magnifying_glass", "magnifying", "magnifying icon", "magnifying symbol", "outline", "tao", "view mode", "yang"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_285efe0b6b1046d19827"},
+    "bold": {"id":"dl_605fb44c13c246ed8f0d"},
+    "duotone": {"id":"dl_50e938e866e84ca7b19a"},
+    "fill": {"id":"dl_00415ec723d64b72b1c9"},
+    "light": {"id":"dl_a9a366949b024b08941d"},
+    "thin": {"id":"dl_ddecdb94b6de482496f3"}
+  }
+}

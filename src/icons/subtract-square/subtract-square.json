@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "square", "square icon", "square symbol", "subtract", "subtract icon", "subtract square", "subtract symbol", "subtract-square", "subtract_square"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_16075ddb5c2080aa15ce"},
+    "bold": {"id":"dl_fa4685cd488d90e5f787"},
+    "duotone": {"id":"dl_1cb32e2aa58f81ef3305"},
+    "fill": {"id":"dl_29b56889eaf43245ebf9"},
+    "light": {"id":"dl_b4d864450485f2b14dd0"},
+    "thin": {"id":"dl_fd7cbfac1695e51f4481"}
+  }
+}

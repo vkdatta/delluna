@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "cards", "cards icon", "cards symbol", "cards three", "cards-three", "cards_three", "drive", "line icon", "outline", "three", "three icon", "three symbol", "vehicle"],
+  "categories": ["Finance", "Shopping", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_de76b67845094f53bce2"},
+    "bold": {"id":"dl_26646616b8084b778102"},
+    "duotone": {"id":"dl_c5aa688eda0c4b2fb363"},
+    "fill": {"id":"dl_70a717117f364bcc8d60"},
+    "light": {"id":"dl_6cb79e2d8f654588ba2c"},
+    "thin": {"id":"dl_92275f99e9ba40ce8aaa"}
+  }
+}

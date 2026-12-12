@@ -1,0 +1,12 @@
+{
+  "tags": ["at", "line icon", "outline", "at variant 0", "at variant 1", "at variant 2", "at variant 3", "at variant 4", "at variant 5", "at variant 6"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_537d3346108f45e78848"},
+    "bold": {"id":"dl_47ce5372452f4742a5e9"},
+    "duotone": {"id":"dl_00c700e5a4f445408f1a"},
+    "fill": {"id":"dl_a8946391bc9e481b9675"},
+    "light": {"id":"dl_4d67ffc32d7c47588482"},
+    "thin": {"id":"dl_1297b1436a2642c1aa11"}
+  }
+}

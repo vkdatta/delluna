@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "check", "check icon", "check symbol", "circle", "circle icon", "circle symbol", "complete", "done", "line icon", "ok", "outline", "person", "profile", "success", "tick", "user", "user circle check", "user icon", "user symbol", "user-circle-check", "user_circle_check"],
+  "categories": ["Actions", "Geometry", "Media", "Shapes", "UI"],
+  "styles": {
+    "normal": {"id":"dl_42831e50d39028ffdd14"},
+    "bold": {"id":"dl_781d545549d5e15fe2b3"},
+    "duotone": {"id":"dl_438747f444f9972955b9"},
+    "fill": {"id":"dl_a31a6edcf3a6d5747b82"},
+    "light": {"id":"dl_761bc9576e649f182931"},
+    "thin": {"id":"dl_231a23ebc102bf3dc5d5"}
+  }
+}

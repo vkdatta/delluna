@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 option", "lucid icon", "lucid symbol", "lucid-3-option", "lucid_3 option", "lucid_3_option", "option", "option icon", "option symbol", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_f249ae7d1c574c8fb6d1"},
+    "bold": {"id":"dl_28137dc0154640a4a563"},
+    "duotone": {"id":"dl_9ade4861df1a435ba911"},
+    "fill": {"id":"dl_8ef5a83e9e4e46c89b38"},
+    "light": {"id":"dl_3a2611e0a95e4c6a9118"},
+    "thin": {"id":"dl_2a395c2c615b41f3ad2d"}
+  }
+}

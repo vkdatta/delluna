@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align icon", "align symbol", "justify", "justify icon", "justify symbol", "line icon", "outline", "text", "text align justify", "text icon", "text symbol", "text-align-justify", "text_align_justify"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_6965a67137ce4b0192e4"},
+    "bold": {"id":"dl_c97b33e6a20335d1c9dc"},
+    "duotone": {"id":"dl_661180d3e8ff7d618ee9"},
+    "fill": {"id":"dl_4c3f2dd1dce02781a398"},
+    "light": {"id":"dl_ce978290e5c415fcedaf"},
+    "thin": {"id":"dl_1e144d57445e3bf50bcb"}
+  }
+}

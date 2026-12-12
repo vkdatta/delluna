@@ -1,0 +1,12 @@
+{
+  "tags": ["jeep", "jeep icon", "jeep symbol", "line icon", "outline", "jeep variant 0", "jeep variant 1", "jeep variant 2", "jeep variant 3", "jeep variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_af64b51e0062469caaf5"},
+    "bold": {"id":"dl_212efe0abcb14fe6ab6d"},
+    "duotone": {"id":"dl_f1e0a1d317b8402f9693"},
+    "fill": {"id":"dl_af2054b0315d4122b700"},
+    "light": {"id":"dl_de5c3ffe30404795b20f"},
+    "thin": {"id":"dl_511c670032dc43ef8c58"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["circuit", "circuit icon", "circuit symbol", "head", "head circuit", "head icon", "head symbol", "head-circuit", "head_circuit", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_5f14269529c543289e79"},
+    "bold": {"id":"dl_95c468c7fa0048399434"},
+    "duotone": {"id":"dl_6050693f70bb497ba1ea"},
+    "fill": {"id":"dl_661531a5aff848dcb5d2"},
+    "light": {"id":"dl_405cdcb687c34a1cb3c5"},
+    "thin": {"id":"dl_3ec487d86cd54fe18400"}
+  }
+}

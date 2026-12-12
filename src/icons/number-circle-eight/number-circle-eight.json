@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "eight", "eight icon", "eight symbol", "line icon", "number", "number circle eight", "number icon", "number symbol", "number-circle-eight", "number_circle_eight", "outline"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_1bd0d1cebc09415396fa"},
+    "bold": {"id":"dl_3bb8cf6a2bcc4b769109"},
+    "duotone": {"id":"dl_a2b333ace9024b7c802b"},
+    "fill": {"id":"dl_971d7e8cd15548a7b21e"},
+    "light": {"id":"dl_0f45b3466e3b47269459"},
+    "thin": {"id":"dl_8eda5b9713de4bc8a782"}
+  }
+}

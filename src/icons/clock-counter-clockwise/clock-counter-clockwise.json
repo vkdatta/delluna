@@ -1,0 +1,12 @@
+{
+  "tags": ["clock", "clock counter clockwise", "clock icon", "clock symbol", "clock-counter-clockwise", "clock_counter_clockwise", "clockwise", "clockwise icon", "clockwise symbol", "counter", "counter icon", "counter symbol", "hour", "line icon", "outline", "padlock", "protected", "schedule", "secure", "security", "time", "watch"],
+  "categories": ["Media", "Scheduling", "Security", "Time", "UI"],
+  "styles": {
+    "normal": {"id":"dl_44f2ff7fd1ec47c2838a"},
+    "bold": {"id":"dl_c9fa4409abb2421c838a"},
+    "duotone": {"id":"dl_8c9871a3dd9e4a51970d"},
+    "fill": {"id":"dl_ef8977602d9144cc8d2e"},
+    "light": {"id":"dl_4aa29bc20144458499b5"},
+    "thin": {"id":"dl_52987e9bf6dd4963a0d4"}
+  }
+}

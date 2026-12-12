@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "pipe", "pipe icon", "pipe symbol", "pipe variant 0", "pipe variant 1", "pipe variant 2", "pipe variant 3", "pipe variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3abf7cf2218f4ff6ae1c"},
+    "bold": {"id":"dl_f7aa31113e58472d8ca4"},
+    "duotone": {"id":"dl_83c733cb37f1418585a9"},
+    "fill": {"id":"dl_fc3359c44fa84983a0a5"},
+    "light": {"id":"dl_8b49415d827d49ccb5fe"},
+    "thin": {"id":"dl_18f9767805a74f17b85d"}
+  }
+}

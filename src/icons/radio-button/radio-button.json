@@ -1,0 +1,12 @@
+{
+  "tags": ["button", "button icon", "button symbol", "line icon", "outline", "radio", "radio button", "radio icon", "radio symbol", "radio-button", "radio_button"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_fa32e6af89454f4ba3be"},
+    "bold": {"id":"dl_def8bc92ca3c4491aa80"},
+    "duotone": {"id":"dl_e06d2d6af24b49f0895f"},
+    "fill": {"id":"dl_c0498b29fbc648b7a80a"},
+    "light": {"id":"dl_60243e86d573499a9b36"},
+    "thin": {"id":"dl_e1b90fdde7f044e6800d"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "twitter", "twitter icon", "twitter logo", "twitter symbol", "twitter-logo", "twitter_logo"],
+  "categories": ["Brands", "Logos", "Social"],
+  "styles": {
+    "normal": {"id":"dl_bbfc1205bf27df7afa73"},
+    "bold": {"id":"dl_30d146eb0d6803db9914"},
+    "duotone": {"id":"dl_205a0e9b7555ca1fa30c"},
+    "fill": {"id":"dl_84096e20a58ffe438421"},
+    "light": {"id":"dl_a6dc6f0ae0b0e115c030"},
+    "thin": {"id":"dl_0f9bbb99bb78ae201153"}
+  }
+}

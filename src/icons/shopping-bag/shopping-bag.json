@@ -1,0 +1,12 @@
+{
+  "tags": ["bag", "line icon", "lucid", "lucid 3 shopping bag", "lucid icon", "lucid symbol", "lucid-3-shopping-bag", "lucid_3 shopping bag", "lucid_3_shopping_bag", "outline", "shopping", "shopping icon", "shopping symbol"],
+  "categories": ["Commerce", "Navigation", "Shopping", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_228b9bdd15bb4da08a99"},
+    "bold": {"id":"dl_86a9c56a5108e0f9b6c8"},
+    "duotone": {"id":"dl_e126b00f1d9032c51f15"},
+    "fill": {"id":"dl_c69c63b7cdc27976d9b0"},
+    "light": {"id":"dl_f2772c2b64be2db014b7"},
+    "thin": {"id":"dl_e7a8ece9358eae2191c3"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["airplane", "airport", "flight", "line icon", "outline", "paper", "paper icon", "paper plane right", "paper symbol", "paper-plane-right", "paper_plane_right", "plane", "plane icon", "plane symbol", "right", "right icon", "right symbol", "travel"],
+  "categories": ["Arrows", "Direction", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_8c3b57a08cab449dbfff"},
+    "bold": {"id":"dl_601be2e9bb51428ab3ce"},
+    "duotone": {"id":"dl_96a99dfb9b0749f6b773"},
+    "fill": {"id":"dl_44b8fc229ada4cc2b865"},
+    "light": {"id":"dl_59497547903b49d29e9e"},
+    "thin": {"id":"dl_897696c029c3477ab2cc"}
+  }
+}

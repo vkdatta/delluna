@@ -1,0 +1,12 @@
+{
+  "tags": ["article", "article icon", "article ny times", "article symbol", "article-ny-times", "article_ny_times", "line icon", "ny", "outline", "times", "times icon", "times symbol"],
+  "categories": ["Scheduling", "Time"],
+  "styles": {
+    "normal": {"id":"dl_ac5b227d0b154ad6b2fa"},
+    "bold": {"id":"dl_2c60b709e9c3414f8b1c"},
+    "duotone": {"id":"dl_d9e238c14dbf46a59a0b"},
+    "fill": {"id":"dl_eb19570125a94e3e8f86"},
+    "light": {"id":"dl_a74f51c6add743edb968"},
+    "thin": {"id":"dl_d294c3039e92464f9ed6"}
+  }
+}

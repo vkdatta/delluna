@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lock", "lock icon", "lock simple open", "lock symbol", "lock-simple-open", "lock_simple_open", "open", "open icon", "open symbol", "outline", "padlock", "protected", "secure", "security", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Security", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_4f1c9c9da0d042638806"},
+    "bold": {"id":"dl_bf7b57bddd7548719a20"},
+    "duotone": {"id":"dl_f15562f2ed3b4cf696dc"},
+    "fill": {"id":"dl_850e4796b5d847c0bc0c"},
+    "light": {"id":"dl_5e1574b7eac44ead8503"},
+    "thin": {"id":"dl_c82cf776950f4952ab99"}
+  }
+}

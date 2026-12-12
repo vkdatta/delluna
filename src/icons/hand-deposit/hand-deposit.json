@@ -1,0 +1,12 @@
+{
+  "tags": ["deposit", "deposit icon", "deposit symbol", "hand", "hand deposit", "hand icon", "hand symbol", "hand-deposit", "hand_deposit", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1b14519ceef74688b47b"},
+    "bold": {"id":"dl_40c3d7502b1c4d80bff3"},
+    "duotone": {"id":"dl_cab46e0433104479b211"},
+    "fill": {"id":"dl_355c280dce7a49228af4"},
+    "light": {"id":"dl_e816743e88f6462abe5b"},
+    "thin": {"id":"dl_2a54793c6533452290e1"}
+  }
+}

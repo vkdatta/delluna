@@ -1,0 +1,12 @@
+{
+  "tags": ["axe", "line icon", "outline", "axe variant 0", "axe variant 1", "axe variant 2", "axe variant 3", "axe variant 4", "axe variant 5", "axe variant 6"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_a1dcc54c19904fa8a86e"},
+    "bold": {"id":"dl_1912aecc778c4241bdc4"},
+    "duotone": {"id":"dl_38df57a124724cdcab6b"},
+    "fill": {"id":"dl_288ded07b14d46549d24"},
+    "light": {"id":"dl_fb080c8b0e9b45699823"},
+    "thin": {"id":"dl_5e092ffa31c04743bddc"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow symbol", "attachment", "direction", "document", "file", "file arrow up", "file icon", "file symbol", "file-arrow-up", "file_arrow_up", "line icon", "navigation arrow", "outline", "paper", "pointer", "pointing", "up"],
+  "categories": ["Arrows", "Direction", "Documents", "Files", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_34d8291e9ff348d9951b"},
+    "bold": {"id":"dl_c67dc6a267ec411aaa25"},
+    "duotone": {"id":"dl_8d11350c09304f549237"},
+    "fill": {"id":"dl_da69717040b046199843"},
+    "light": {"id":"dl_b599e594b42940b884c8"},
+    "thin": {"id":"dl_a163d4921c07456e9274"}
+  }
+}

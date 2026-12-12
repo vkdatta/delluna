@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "sneaker", "sneaker icon", "sneaker symbol", "sneaker variant 0", "sneaker variant 1", "sneaker variant 2", "sneaker variant 3", "sneaker variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_ba2d5175b32f89214a68"},
+    "bold": {"id":"dl_b5c1ae2d14c74fa90f40"},
+    "duotone": {"id":"dl_f6bc6487c1b9b4b0fc9d"},
+    "fill": {"id":"dl_70d6f886e891cf7a3646"},
+    "light": {"id":"dl_c8c822af011da1101dba"},
+    "thin": {"id":"dl_12611bfac71bb0d21c67"}
+  }
+}

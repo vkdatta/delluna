@@ -1,0 +1,12 @@
+{
+  "tags": ["check", "check icon", "check square", "check symbol", "check-square", "check_square", "complete", "done", "line icon", "ok", "outline", "square", "square icon", "square symbol", "success", "tick"],
+  "categories": ["Actions", "Geometry", "Media", "Shapes", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ecfb02d758274bc29675"},
+    "bold": {"id":"dl_fa70426aee6548a2af3b"},
+    "duotone": {"id":"dl_d094670aaed9443ca365"},
+    "fill": {"id":"dl_0ebd995df8894275b72c"},
+    "light": {"id":"dl_e2299cad2fae4befa13d"},
+    "thin": {"id":"dl_551637fc203e49e6b8f8"}
+  }
+}

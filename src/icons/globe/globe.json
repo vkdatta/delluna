@@ -1,0 +1,12 @@
+{
+  "tags": ["globe", "globe icon", "globe symbol", "line icon", "outline", "globe variant 0", "globe variant 1", "globe variant 2", "globe variant 3", "globe variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b5f3f5a65a074bcba617"},
+    "bold": {"id":"dl_41939bac5bdd41e5b2b2"},
+    "duotone": {"id":"dl_ad655480699e4245879c"},
+    "fill": {"id":"dl_02a92f72405a4a398fba"},
+    "light": {"id":"dl_417744cf073e4d89a239"},
+    "thin": {"id":"dl_92fb137f893f41369dd2"}
+  }
+}

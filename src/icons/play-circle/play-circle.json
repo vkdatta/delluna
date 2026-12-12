@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "line icon", "media play", "outline", "play", "play circle", "play icon", "play symbol", "play-circle", "play_circle", "playback", "start"],
+  "categories": ["Controls", "Geometry", "Media", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_016a689bfb634eb0b14e"},
+    "bold": {"id":"dl_d973819eb96541028341"},
+    "duotone": {"id":"dl_eabf745a837c4e8db1a0"},
+    "fill": {"id":"dl_c3a06485245f4cbb9aee"},
+    "light": {"id":"dl_ed2f02adc15c41fdb3c4"},
+    "thin": {"id":"dl_597cb935d880479d9ca1"}
+  }
+}

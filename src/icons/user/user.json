@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "line icon", "outline", "person", "profile", "user", "user icon", "user symbol", "user variant 0"],
+  "categories": ["UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_0078e708c1df5ccccce1"},
+    "bold": {"id":"dl_b765a8d1ce21339d782a"},
+    "duotone": {"id":"dl_2c8b6647b96ed5e59f8a"},
+    "fill": {"id":"dl_2bb7b3409973be649923"},
+    "light": {"id":"dl_8bf41cbff3348866cdb0"},
+    "thin": {"id":"dl_2a03b8d288a636867695"}
+  }
+}

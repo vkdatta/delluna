@@ -1,0 +1,12 @@
+{
+  "tags": ["footprints", "footprints icon", "footprints symbol", "hardcopy", "line icon", "lucid", "lucid 2 footprints", "lucid icon", "lucid symbol", "lucid-2-footprints", "lucid_2 footprints", "lucid_2_footprints", "outline", "output", "printer"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_77f6d1261e9048fa9284"},
+    "bold": {"id":"dl_22afb1cf6a2d4a07b0b9"},
+    "duotone": {"id":"dl_fa5eb98ebe0441a891b0"},
+    "fill": {"id":"dl_4decf7cae97b40aeaa48"},
+    "light": {"id":"dl_d645b73b12994168a0a7"},
+    "thin": {"id":"dl_9726602df91c403596df"}
+  }
+}

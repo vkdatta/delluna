@@ -1,0 +1,12 @@
+{
+  "tags": ["crane", "crane icon", "crane symbol", "crane tower", "crane-tower", "crane_tower", "line icon", "outline", "tower", "tower icon", "tower symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d3b83c4923434910a4ec"},
+    "bold": {"id":"dl_6b93d90521a84ad2a6fb"},
+    "duotone": {"id":"dl_79e8296ac0034443b321"},
+    "fill": {"id":"dl_88f46821e4d7451586d4"},
+    "light": {"id":"dl_3953ed8e528543978047"},
+    "thin": {"id":"dl_047b43da9bb14ace8cf5"}
+  }
+}

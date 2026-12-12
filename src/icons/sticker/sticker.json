@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "sticker", "sticker icon", "sticker symbol", "sticker variant 0", "sticker variant 1", "sticker variant 2", "sticker variant 3", "sticker variant 4"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_19522360e8a64e214291"},
+    "bold": {"id":"dl_7c84ecf784500eea3650"},
+    "duotone": {"id":"dl_0af1632bb5061dc56509"},
+    "fill": {"id":"dl_f241a7c78f34229b5aa8"},
+    "light": {"id":"dl_f5c349d74d7f21e0ff8f"},
+    "thin": {"id":"dl_71fb48db85e598fdb5bf"}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "tags": ["add", "bullets", "check", "check icon", "check symbol", "complete", "done", "filled", "filled icon", "filled version", "items", "media play", "ok", "playback", "playlist", "playlist add check", "playlist add check fill", "playlist icon", "playlist symbol", "playlist-add-check", "playlist-add-check-fill", "playlist_add_check", "playlist_add_check fill", "solid fill", "start", "success", "tick", "view mode"],
+  "categories": ["Actions", "Controls", "Media", "UI", "Video"],
+  "styles": {
+    "fill": {"id":"dl_a08cad911c2ba6a31798"}
+  }
+}

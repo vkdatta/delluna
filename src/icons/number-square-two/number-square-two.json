@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "number", "number icon", "number square two", "number symbol", "number-square-two", "number_square_two", "outline", "square", "square icon", "square symbol", "two"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_1ae4ca058ff7486581eb"},
+    "bold": {"id":"dl_92d8ca1d09e94f96bb1b"},
+    "duotone": {"id":"dl_ff37d91401584ef0a270"},
+    "fill": {"id":"dl_c57004296d1c48f19d95"},
+    "light": {"id":"dl_42ddc757689d478ba190"},
+    "thin": {"id":"dl_2a0852e20da641c9a7c9"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "money", "money icon", "money symbol", "money wavy", "money-wavy", "money_wavy", "outline", "wavy", "wavy icon", "wavy symbol"],
+  "categories": ["Finance", "Shopping"],
+  "styles": {
+    "normal": {"id":"dl_ec04d68d037b4ea19f78"},
+    "bold": {"id":"dl_893a0ff9de3945cf83cc"},
+    "duotone": {"id":"dl_e920bbb1a06e421faf25"},
+    "fill": {"id":"dl_d0e3c34cdc8b41f8b0e1"},
+    "light": {"id":"dl_2d7da22c58234b5693f1"},
+    "thin": {"id":"dl_c352cf6701994d2592e2"}
+  }
+}

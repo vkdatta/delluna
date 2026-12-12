@@ -1,0 +1,12 @@
+{
+  "tags": ["bluetooth", "bluetooth icon", "bluetooth slash", "bluetooth symbol", "bluetooth-slash", "bluetooth_slash", "line icon", "outline", "slash", "slash icon", "slash symbol"],
+  "categories": ["Devices", "Network"],
+  "styles": {
+    "normal": {"id":"dl_bb7dd3a055304678b81e"},
+    "bold": {"id":"dl_c91da3311d664601ab31"},
+    "duotone": {"id":"dl_63f68b7b3e26459384a6"},
+    "fill": {"id":"dl_0419b33f30f7442e8615"},
+    "light": {"id":"dl_c26418ef15cb46c9b0d5"},
+    "thin": {"id":"dl_c6277c66669a4cf7891a"}
+  }
+}

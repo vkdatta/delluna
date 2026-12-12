@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "tray", "tray icon", "tray symbol", "tray variant 0", "tray variant 1", "tray variant 2", "tray variant 3", "tray variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_8fecbd30e4e84f95bb17"},
+    "bold": {"id":"dl_ed747f8232ff9649a20d"},
+    "duotone": {"id":"dl_9a12e4a1a83452e29c76"},
+    "fill": {"id":"dl_1df1e01da4971d245f81"},
+    "light": {"id":"dl_039c4355b82b5590c6ff"},
+    "thin": {"id":"dl_08a246258646a164abc1"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow circle down left", "arrow icon", "arrow symbol", "arrow-circle-down-left", "arrow_circle_down_left", "circle", "circle icon", "circle symbol", "direction", "down", "down icon", "down symbol", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Geometry", "Navigation", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_3a0bc440acb64d848aec"},
+    "bold": {"id":"dl_fa2a59a771014d558556"},
+    "duotone": {"id":"dl_6fbfd1eb7d2247b29b79"},
+    "fill": {"id":"dl_20c7d10227ca487e8192"},
+    "light": {"id":"dl_ebaea866737c40de943c"},
+    "thin": {"id":"dl_a1fc30702bba4fe69972"}
+  }
+}

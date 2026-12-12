@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "swap", "swap icon", "swap symbol", "swap variant 0", "swap variant 1", "swap variant 2", "swap variant 3", "swap variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3800c5e28f6625a9a139"},
+    "bold": {"id":"dl_4f6b973c8cc1df5b986f"},
+    "duotone": {"id":"dl_5612fc2b78c102e8c2cc"},
+    "fill": {"id":"dl_7fe1d0713fc94de3456a"},
+    "light": {"id":"dl_08ef0c0089c03e6f3150"},
+    "thin": {"id":"dl_adb424953362b8794ee5"}
+  }
+}

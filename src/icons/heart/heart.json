@@ -1,0 +1,12 @@
+{
+  "tags": ["favorite", "favourite", "heart", "heart icon", "heart symbol", "like", "line icon", "love", "lucid", "lucid 2 heart", "lucid icon", "lucid symbol", "lucid-2-heart", "lucid_2 heart", "lucid_2_heart", "outline"],
+  "categories": ["Health", "Medical"],
+  "styles": {
+    "normal": {"id":"dl_33e12c3fd90146d0b7e3"},
+    "bold": {"id":"dl_4f13095b31bc410bb984"},
+    "duotone": {"id":"dl_588ec46e8741403898cb"},
+    "fill": {"id":"dl_1037e181091d4a13923a"},
+    "light": {"id":"dl_2326bf6d572441c1aaaa"},
+    "thin": {"id":"dl_8110df4d8ebb4a128c43"}
+  }
+}

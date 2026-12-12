@@ -1,0 +1,8 @@
+{
+  "tags": ["configuration", "gear", "hdmi", "hdmi icon", "hdmi symbol", "input", "input icon", "input symbol", "line icon", "options", "outline", "preferences", "settings", "settings icon", "settings input hdmi", "settings symbol", "settings-input-hdmi", "settings_input_hdmi"],
+  "categories": ["Media", "Settings", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_f3b98d9145b20924700f"},
+    "fill": {"id":"dl_76b00b2dff67e5d1a865"}
+  }
+}

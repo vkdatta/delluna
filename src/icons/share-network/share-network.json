@@ -1,0 +1,12 @@
+{
+  "tags": ["distribute", "line icon", "network", "network icon", "network symbol", "outline", "send", "share", "share icon", "share network", "share symbol", "share-network", "share_network", "social share"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_b556c4ca61f53ab230fc"},
+    "bold": {"id":"dl_f5b40b99c0952c56d4e1"},
+    "duotone": {"id":"dl_f168f4e304200e628492"},
+    "fill": {"id":"dl_2d96f9df5a2597610b7e"},
+    "light": {"id":"dl_8d8d172a30dfe46cc8ea"},
+    "thin": {"id":"dl_5545306ecea8036782ff"}
+  }
+}

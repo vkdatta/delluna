@@ -1,0 +1,12 @@
+{
+  "tags": ["island", "island icon", "island symbol", "line icon", "outline", "island variant 0", "island variant 1", "island variant 2", "island variant 3", "island variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ced74f7b393b438cb870"},
+    "bold": {"id":"dl_5540819d70f4488d98d5"},
+    "duotone": {"id":"dl_8e6c9a5b53e84d368a44"},
+    "fill": {"id":"dl_fca75b2b8fff44bdacc1"},
+    "light": {"id":"dl_ba42cf08086e4f12b0f0"},
+    "thin": {"id":"dl_27bdc8c816c649f2a95b"}
+  }
+}

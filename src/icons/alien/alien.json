@@ -1,0 +1,12 @@
+{
+  "tags": ["alien", "alien icon", "alien symbol", "line icon", "outline", "alien variant 0", "alien variant 1", "alien variant 2", "alien variant 3", "alien variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1b162916722a496db308"},
+    "bold": {"id":"dl_3cce43995f74476da000"},
+    "duotone": {"id":"dl_933ffacd29b7453185e2"},
+    "fill": {"id":"dl_815b2d45c4cd4276812a"},
+    "light": {"id":"dl_bfe19ba2480447e08db3"},
+    "thin": {"id":"dl_bf700c492c0145769291"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["alert", "attention", "caution", "danger", "line icon", "octagon", "octagon icon", "octagon symbol", "outline", "warning", "warning icon", "warning octagon", "warning symbol", "warning-octagon", "warning_octagon"],
+  "categories": ["Alerts", "Commerce", "Shopping", "UI"],
+  "styles": {
+    "normal": {"id":"dl_897e10621d3a3a259748"},
+    "bold": {"id":"dl_506ddbe21e8615816e05"},
+    "duotone": {"id":"dl_16baf60f045c483e6aea"},
+    "fill": {"id":"dl_f59c8f125d43f192b8f0"},
+    "light": {"id":"dl_881b0fe7e15b401eddb6"},
+    "thin": {"id":"dl_de3ce9a4d592b91dcb92"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["globe", "globe icon", "globe symbol", "line icon", "lucid", "lucid 2 globe x", "lucid icon", "lucid symbol", "lucid-2-globe-x", "lucid_2 globe x", "lucid_2_globe_x", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_72637c085cc64601b759"},
+    "bold": {"id":"dl_925e9f2e41444a028ac9"},
+    "duotone": {"id":"dl_60fb909c5b084a48b1a7"},
+    "fill": {"id":"dl_38d04d4039cc420c9378"},
+    "light": {"id":"dl_64645d86730843e4afd7"},
+    "thin": {"id":"dl_39c6235b6f684337b008"}
+  }
+}

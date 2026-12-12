@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "webcam", "webcam icon", "webcam symbol", "webcam variant 0", "webcam variant 1", "webcam variant 2", "webcam variant 3", "webcam variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_6d12e0a479464e3f9222"},
+    "bold": {"id":"dl_b5e5d48243fa3fd3504e"},
+    "duotone": {"id":"dl_454b9398617d8aa774db"},
+    "fill": {"id":"dl_bc291acd2076b3f4780b"},
+    "light": {"id":"dl_5b54e6f64e776f240da8"},
+    "thin": {"id":"dl_27311eaf5d2688b05bfb"}
+  }
+}

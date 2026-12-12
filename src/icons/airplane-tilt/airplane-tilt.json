@@ -1,0 +1,12 @@
+{
+  "tags": ["airplane", "airplane icon", "airplane symbol", "airplane tilt", "airplane-tilt", "airplane_tilt", "airport", "flight", "line icon", "outline", "tilt", "tilt icon", "tilt symbol", "travel"],
+  "categories": ["Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_a9a1fb06f8604c4b9e6a"},
+    "bold": {"id":"dl_7e498ec8b828476891a9"},
+    "duotone": {"id":"dl_c26965edab9d4d49925b"},
+    "fill": {"id":"dl_b331ae7a35504804b89a"},
+    "light": {"id":"dl_1c228784838147e9b066"},
+    "thin": {"id":"dl_9ac91103b47044889cf8"}
+  }
+}

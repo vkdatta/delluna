@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "car", "drive", "line icon", "outline", "police", "police car", "police icon", "police symbol", "police-car", "police_car", "vehicle"],
+  "categories": ["Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_7494d3e6db1742b3ae9c"},
+    "bold": {"id":"dl_dd8ce6d26166472daca4"},
+    "duotone": {"id":"dl_a386123b5105470ba2a4"},
+    "fill": {"id":"dl_832845c4734e4a1aa43e"},
+    "light": {"id":"dl_36fd8f69c11f40769c8f"},
+    "thin": {"id":"dl_601bdda79b7843d78a5f"}
+  }
+}

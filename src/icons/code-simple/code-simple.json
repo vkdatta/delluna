@@ -1,0 +1,12 @@
+{
+  "tags": ["code", "code icon", "code simple", "code symbol", "code-simple", "code_simple", "developer", "line icon", "outline", "programming", "simple", "simple icon", "simple symbol", "source"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_b3517280d91a45dcb74a"},
+    "bold": {"id":"dl_f21b175e7d734c2dab08"},
+    "duotone": {"id":"dl_7d849f4a6b4e4411aa55"},
+    "fill": {"id":"dl_3c409a766a9f4de995bf"},
+    "light": {"id":"dl_d4b2d89cd37f4e45872f"},
+    "thin": {"id":"dl_c4412bec14e44e5395bc"}
+  }
+}

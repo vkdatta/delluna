@@ -1,0 +1,12 @@
+{
+  "tags": ["drive", "drive icon", "drive symbol", "google", "google drive logo", "google icon", "google symbol", "google-drive-logo", "google_drive_logo", "line icon", "logo", "logo icon", "logo symbol", "outline"],
+  "categories": ["Brands", "Devices", "Logos", "Social", "Storage"],
+  "styles": {
+    "normal": {"id":"dl_f7e09318c8b4471cb825"},
+    "bold": {"id":"dl_e9325c72b5f044ccad71"},
+    "duotone": {"id":"dl_4cccd58034da468e9f53"},
+    "fill": {"id":"dl_0a2675be9b544adda7f0"},
+    "light": {"id":"dl_c6fa22e4f1f949f78db6"},
+    "thin": {"id":"dl_42bf6d02e6124ea480a9"}
+  }
+}

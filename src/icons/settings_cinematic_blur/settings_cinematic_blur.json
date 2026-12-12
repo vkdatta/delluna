@@ -1,0 +1,8 @@
+{
+  "tags": ["blur", "blur icon", "blur symbol", "cinematic", "cinematic icon", "cinematic symbol", "configuration", "gear", "line icon", "options", "outline", "preferences", "settings", "settings cinematic blur", "settings icon", "settings symbol", "settings-cinematic-blur", "settings_cinematic_blur"],
+  "categories": ["Settings", "UI"],
+  "styles": {
+    "normal": {"id":"dl_8028da46445786941a12"},
+    "fill": {"id":"dl_53a6ffb59bc605966736"}
+  }
+}

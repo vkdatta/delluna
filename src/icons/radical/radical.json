@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "radical", "radical icon", "radical symbol", "radical variant 0", "radical variant 1", "radical variant 2", "radical variant 3", "radical variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1f83da303a2940b09e80"},
+    "bold": {"id":"dl_13330c692fde4109849c"},
+    "duotone": {"id":"dl_10b28ddfcda7430e8924"},
+    "fill": {"id":"dl_5f5110cafb524da191d1"},
+    "light": {"id":"dl_8d6cee84f6494c9ebe51"},
+    "thin": {"id":"dl_3d9c1d7bcf994136b3dd"}
+  }
+}

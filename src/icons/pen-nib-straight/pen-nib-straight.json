@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "nib", "outline", "pen", "pen nib straight", "pen-nib-straight", "pen_nib_straight", "straight", "straight icon", "straight symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_145e8c13cde74dc2ac15"},
+    "bold": {"id":"dl_5976d4dec2a74c0e9774"},
+    "duotone": {"id":"dl_4f0d3d3aa19545e2a71b"},
+    "fill": {"id":"dl_3b8ba24c1021414f967c"},
+    "light": {"id":"dl_e8eea3ad23c74f96aa36"},
+    "thin": {"id":"dl_9ec3a4f524874d9285f4"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align icon", "align symbol", "left", "left icon", "left symbol", "line icon", "outline", "text", "text align left", "text icon", "text symbol", "text-align-left", "text_align_left"],
+  "categories": ["Arrows", "Direction", "Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_8f7757e16641d661bdc4"},
+    "bold": {"id":"dl_4001593ebd985f4a81f0"},
+    "duotone": {"id":"dl_183d34a17d945672646d"},
+    "fill": {"id":"dl_47581751dd0d992611ab"},
+    "light": {"id":"dl_973e30af734d1d5c6672"},
+    "thin": {"id":"dl_eaf56ca4aa38f532d7f5"}
+  }
+}

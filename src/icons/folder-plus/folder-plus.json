@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "create", "directory", "files", "folder", "folder icon", "folder symbol", "increase", "line icon", "lucid", "lucid 2 folder plus", "lucid icon", "lucid symbol", "lucid-2-folder-plus", "lucid_2 folder plus", "lucid_2_folder_plus", "new", "organize", "outline", "plus", "plus icon", "plus symbol"],
+  "categories": ["Actions", "Documents", "Files", "UI"],
+  "styles": {
+    "normal": {"id":"dl_c128a57a4e2d4f21b280"},
+    "bold": {"id":"dl_03e3097471244bf68e79"},
+    "duotone": {"id":"dl_fd2042524b284af08c98"},
+    "fill": {"id":"dl_cf7f101bba2946d29832"},
+    "light": {"id":"dl_f5c75d45aff548f2a5b4"},
+    "thin": {"id":"dl_0a6293cb55fe457cbd4d"}
+  }
+}

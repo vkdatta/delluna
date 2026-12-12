@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 pen", "lucid icon", "lucid symbol", "lucid-3-pen", "lucid_3 pen", "lucid_3_pen", "outline", "pen"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_71d1e1637dc046669ef9"},
+    "bold": {"id":"dl_9ff7a927c58c4ea4a6ea"},
+    "duotone": {"id":"dl_c8d31be94a7747fabfac"},
+    "fill": {"id":"dl_101127f5f890442eaacd"},
+    "light": {"id":"dl_f666ca0fa3324227ad96"},
+    "thin": {"id":"dl_15af2e58216f47f88b39"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["click", "click icon", "click symbol", "line icon", "middle", "middle icon", "middle symbol", "mouse", "mouse icon", "mouse middle click", "mouse symbol", "mouse-middle-click", "mouse_middle_click", "outline"],
+  "categories": ["Devices", "Hardware", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_68d26f864f1a4f6ab54a"},
+    "bold": {"id":"dl_91865468954c4729a6c4"},
+    "duotone": {"id":"dl_9bacb1877187429b9189"},
+    "fill": {"id":"dl_82a58cd4d13d4e8198ae"},
+    "light": {"id":"dl_a228d5de742f47238fb6"},
+    "thin": {"id":"dl_1b33f41c7ede4604adcb"}
+  }
+}

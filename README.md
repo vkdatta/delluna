@@ -76,3 +76,48 @@ Motion can therefore be combined independently with a visual variant.
 `figma-plugin/` imports the normal generated icon artwork and applies the five runtime visual variants locally.
 
 The Figma plugin does not change the canonical source artwork.
+
+## Icon layout: families, styles and pointers
+
+Source icons live in one folder per icon, with all styles and one shared metadata file:
+
+```
+src/icons/alien/alien.svg, alien-bold.svg, alien-duotone.svg, alien-fill.svg, alien-light.svg, alien-thin.svg, alien.json
+src/icons/animals/cat/cat.svg, cat-fill.svg, cat.json      (manual folders are allowed; they just nest)
+```
+
+- `alien.json` is `{ "tags": [], "categories": [], "styles": { "normal": {"id": "dl_..."}, "bold": {...} } }`.
+  There is no separate `src/metadata/`, so styles can't drift apart.
+- Styles are recognised only through `general_suffix.txt`. A suffix that is not listed there is part of
+  the icon's name: `checkbox-done` is its own icon, not a style of `checkbox`. Names that end in a listed
+  suffix but are separate icons (such as `traffic-light`) go in its `[exceptions]` section.
+- `npm run organise` (also the first step of `npm run build`) groups new flat files into family folders,
+  merges metadata and normalises pointers. `npm run organise -- --check` only reports.
+- Public icon names stay flat and unchanged: `alien-bold` is still `alien-bold` everywhere.
+
+### Style fallback
+
+Asking for a style that does not exist never errors. `alien-duotone` resolves to another style of `alien`
+(order: requested, then normal, fill and nearest weight; see `tooling/lib/families.js`).
+
+### Pointers
+
+`pointers.jsonl` keeps old names alive when an icon is deleted or renamed. One line per target:
+
+```
+{"target":"animals","sources":["cat","dog","elephant","lion"]}
+```
+
+- Many sources may share one target, but a source has only one target.
+- Pointers accumulate: deleting `elephant` (target of `dog`, `cat`, `lion`) and pointing it to `animals`
+  gives `dog, cat, lion, elephant -> animals`.
+- Adding a real icon with a pointer's name removes that pointer.
+- Pointers work on whole icons and keep the requested style: `dog-bold` with `dog -> elephant` becomes `elephant-bold`.
+- The admin portal will not delete an icon without a pointer.
+
+## License
+
+Delluna's own code is MIT (`LICENSE`). The bundled icons come from Google Material Symbols (Apache 2.0),
+Phosphor Icons (MIT) and Lucide (ISC, with Feather portions under MIT), and keep their original licenses.
+See `THIRD_PARTY_NOTICES.md` and `licenses/`.
+

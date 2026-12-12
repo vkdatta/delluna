@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "screwdriver", "screwdriver icon", "screwdriver symbol", "screwdriver variant 0", "screwdriver variant 1", "screwdriver variant 2", "screwdriver variant 3", "screwdriver variant 4"],
+  "categories": ["Devices", "Storage"],
+  "styles": {
+    "normal": {"id":"dl_86751a01cfe0f2d46740"},
+    "bold": {"id":"dl_4e508a5bd30d2345e083"},
+    "duotone": {"id":"dl_412f7ac9c5ee08a33525"},
+    "fill": {"id":"dl_46a5f1e5e400f1b090c9"},
+    "light": {"id":"dl_62715cb0f62ebc5b7977"},
+    "thin": {"id":"dl_de085bf6c124fffb5dd0"}
+  }
+}

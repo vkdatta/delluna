@@ -1,0 +1,12 @@
+{
+  "tags": ["access", "keys", "keys icon", "keys symbol", "line icon", "outline", "password", "piano", "piano icon", "piano keys", "piano symbol", "piano-keys", "piano_keys", "security key"],
+  "categories": ["Media", "Security", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_4ce26d8b9c254cdbb855"},
+    "bold": {"id":"dl_8d6c6e83d89e42d58182"},
+    "duotone": {"id":"dl_ad8757a303e44d94956f"},
+    "fill": {"id":"dl_4adefd7c55aa48a0b20f"},
+    "light": {"id":"dl_48600ae8120c4a6bba6a"},
+    "thin": {"id":"dl_ad664f9669f442af9b57"}
+  }
+}

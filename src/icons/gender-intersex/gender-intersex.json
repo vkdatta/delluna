@@ -1,0 +1,12 @@
+{
+  "tags": ["gender", "gender icon", "gender intersex", "gender symbol", "gender-intersex", "gender_intersex", "intersex", "intersex icon", "intersex symbol", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ddd43640cbf644bfa3f2"},
+    "bold": {"id":"dl_8ff4f94aabf34ad4ac0b"},
+    "duotone": {"id":"dl_04595d7994c2406ab5f7"},
+    "fill": {"id":"dl_ca64f4e7646e4326aadb"},
+    "light": {"id":"dl_d9327b07f2af416db57e"},
+    "thin": {"id":"dl_6fd0aa68d7134da8aa16"}
+  }
+}

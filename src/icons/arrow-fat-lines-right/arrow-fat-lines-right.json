@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow fat lines right", "arrow icon", "arrow symbol", "arrow-fat-lines-right", "arrow_fat_lines_right", "chart", "direction", "fat", "graph", "line icon", "lines", "lines icon", "lines symbol", "navigation arrow", "outline", "pointer", "pointing", "right", "right icon", "right symbol"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_46e83a16b45d4746842c"},
+    "bold": {"id":"dl_fec9b800d60545da962e"},
+    "duotone": {"id":"dl_6fd2cb33e7fa42dca809"},
+    "fill": {"id":"dl_8214e328a8b24a6490b3"},
+    "light": {"id":"dl_0760a790c34648599f74"},
+    "thin": {"id":"dl_429149402708437cb846"}
+  }
+}

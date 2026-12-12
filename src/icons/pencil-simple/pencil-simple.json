@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "pencil", "pencil icon", "pencil simple", "pencil symbol", "pencil-simple", "pencil_simple", "simple", "simple icon", "simple symbol"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_560b33a61a8a441cb8aa"},
+    "bold": {"id":"dl_e4fb47f199d34553ab24"},
+    "duotone": {"id":"dl_fc36b873025c444192c8"},
+    "fill": {"id":"dl_9a726ba0a3cc46868a8e"},
+    "light": {"id":"dl_dcd5044f8c3a4f42a1f9"},
+    "thin": {"id":"dl_6e59d42433a94fb581ba"}
+  }
+}

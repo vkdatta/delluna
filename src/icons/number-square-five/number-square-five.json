@@ -1,0 +1,12 @@
+{
+  "tags": ["five", "five icon", "five symbol", "line icon", "number", "number icon", "number square five", "number symbol", "number-square-five", "number_square_five", "outline", "square", "square icon", "square symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_761a1f23a185434b8a35"},
+    "bold": {"id":"dl_8008998795b84b0fbda0"},
+    "duotone": {"id":"dl_c78ae8b7916d4b7a8ae7"},
+    "fill": {"id":"dl_14f37b372949488b90bc"},
+    "light": {"id":"dl_217db7cc93e446dea8a0"},
+    "thin": {"id":"dl_b06ef5b97abb42d48c32"}
+  }
+}

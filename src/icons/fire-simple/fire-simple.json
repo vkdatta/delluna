@@ -1,0 +1,12 @@
+{
+  "tags": ["burn", "fire", "fire icon", "fire simple", "fire symbol", "fire-simple", "fire_simple", "flame", "hot", "line icon", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Elements", "Media", "Nature", "Video"],
+  "styles": {
+    "normal": {"id":"dl_72e795ea7461450ba9cc"},
+    "bold": {"id":"dl_af179ead28f04c3995f7"},
+    "duotone": {"id":"dl_6c7f99a3c30846c9a0f3"},
+    "fill": {"id":"dl_3bf444577b0e46049ddb"},
+    "light": {"id":"dl_bf77436b8f444bdeb553"},
+    "thin": {"id":"dl_fc61fef8993c4c0facc7"}
+  }
+}

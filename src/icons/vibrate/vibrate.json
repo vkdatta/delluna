@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "vibrate", "vibrate icon", "vibrate symbol", "vibrate variant 0", "vibrate variant 1", "vibrate variant 2", "vibrate variant 3", "vibrate variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9694ca413dc9e20a6b6a"},
+    "bold": {"id":"dl_dbeeb075b591357eb27c"},
+    "duotone": {"id":"dl_ca712879f53fdd2c66c8"},
+    "fill": {"id":"dl_b4fc48daa99591ebaa9c"},
+    "light": {"id":"dl_61400ce911d76807e0d3"},
+    "thin": {"id":"dl_dce6b17417d77bba2806"}
+  }
+}

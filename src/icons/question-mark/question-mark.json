@@ -1,0 +1,12 @@
+{
+  "tags": ["ask", "faq", "help", "line icon", "mark", "mark icon", "mark symbol", "outline", "question", "question icon", "question mark", "question symbol", "question-mark", "question_mark", "support"],
+  "categories": ["Media", "Support", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_8a32c35432174493b936"},
+    "bold": {"id":"dl_f5bc536a2c90420a91d8"},
+    "duotone": {"id":"dl_1daf8cb1c68a4ede8cc4"},
+    "fill": {"id":"dl_0de55f2a150d4dd7b042"},
+    "light": {"id":"dl_09d5a818ef524e1f8d9e"},
+    "thin": {"id":"dl_8787b10891e4432fb561"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["birthday", "cake", "cake icon", "cake symbol", "celebration", "line icon", "lucid", "lucid 1 cake", "lucid icon", "lucid symbol", "lucid-1-cake", "lucid_1 cake", "lucid_1_cake", "outline"],
+  "categories": ["Desserts", "Food", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_4953a25b994a44828324"},
+    "bold": {"id":"dl_ee02977204cf4ecbba6f"},
+    "duotone": {"id":"dl_c2ab0027138442ed99d0"},
+    "fill": {"id":"dl_0018db462a1b4b118b3b"},
+    "light": {"id":"dl_28991b29a9bf4a5a9ffe"},
+    "thin": {"id":"dl_8b410cacfa3a477abc7c"}
+  }
+}

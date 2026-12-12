@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "virus", "virus icon", "virus symbol", "virus variant 0", "virus variant 1", "virus variant 2", "virus variant 3", "virus variant 4"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_c25f8c197e3e49f0afc8"},
+    "bold": {"id":"dl_b7c992086cae536454c8"},
+    "duotone": {"id":"dl_372dcc9362f82e15a526"},
+    "fill": {"id":"dl_36838d581bee404b965e"},
+    "light": {"id":"dl_41a74d0d744f5e428033"},
+    "thin": {"id":"dl_49fc1f7405a9bfe67bdc"}
+  }
+}

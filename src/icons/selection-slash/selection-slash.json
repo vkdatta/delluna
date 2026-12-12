@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "selection", "selection icon", "selection slash", "selection symbol", "selection-slash", "selection_slash", "slash", "slash icon", "slash symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0454d87e8ef5428505d1"},
+    "bold": {"id":"dl_92265ffa30f074e0558a"},
+    "duotone": {"id":"dl_7581319bdd647a534b68"},
+    "fill": {"id":"dl_1079f178551b02b907da"},
+    "light": {"id":"dl_26f4ccf5b544237d04ce"},
+    "thin": {"id":"dl_8f4c644b1e582f50d259"}
+  }
+}

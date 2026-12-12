@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "replit", "replit icon", "replit logo", "replit symbol", "replit-logo", "replit_logo"],
+  "categories": ["Brands", "Logos"],
+  "styles": {
+    "normal": {"id":"dl_e19d1c0afbfc4879b2a3"},
+    "bold": {"id":"dl_910cbe382edb474a8088"},
+    "duotone": {"id":"dl_611e011dd1e64f9791fb"},
+    "fill": {"id":"dl_ac1fb9476e6b4088984d"},
+    "light": {"id":"dl_c6ad0fecf5b24a6596ef"},
+    "thin": {"id":"dl_b1a51990440a4ee7b0dc"}
+  }
+}

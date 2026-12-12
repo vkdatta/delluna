@@ -1,0 +1,12 @@
+{
+  "tags": ["break", "break icon", "break symbol", "favorite", "favourite", "heart", "heart break", "heart icon", "heart symbol", "heart-break", "heart_break", "like", "line icon", "love", "outline"],
+  "categories": ["Health", "Media", "Medical", "Video"],
+  "styles": {
+    "normal": {"id":"dl_8c1a34f102634712873e"},
+    "bold": {"id":"dl_94b3c26baa5c421d9f8b"},
+    "duotone": {"id":"dl_74772ac99d8f49599564"},
+    "fill": {"id":"dl_93e6de80f9e1445f8034"},
+    "light": {"id":"dl_0dde3bf0ff6041658f57"},
+    "thin": {"id":"dl_607f14b6cc4a4e5ea339"}
+  }
+}

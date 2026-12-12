@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "number", "number icon", "number square one", "number symbol", "number-square-one", "number_square_one", "one", "outline", "square", "square icon", "square symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_51066a748e9247e9b52e"},
+    "bold": {"id":"dl_84667c556b0c41b59a25"},
+    "duotone": {"id":"dl_edeae155e0044499a3fb"},
+    "fill": {"id":"dl_f1f50240d5004ce396ee"},
+    "light": {"id":"dl_4e34693b138a4615a748"},
+    "thin": {"id":"dl_9156b0aa0fa648439d92"}
+  }
+}

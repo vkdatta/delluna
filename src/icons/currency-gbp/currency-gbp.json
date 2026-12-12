@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "currency gbp", "currency icon", "currency symbol", "currency-gbp", "currency_gbp", "gbp", "line icon", "outline", "currency gbp variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_7d59306d48a742ea97b6"},
+    "bold": {"id":"dl_5d261030fb5f4489ac6a"},
+    "duotone": {"id":"dl_c5a3bb9400ba47d19926"},
+    "fill": {"id":"dl_6269740e6dcf428092e4"},
+    "light": {"id":"dl_3eeb953d14da4bb8993f"},
+    "thin": {"id":"dl_cc739de6adb34919b2b0"}
+  }
+}

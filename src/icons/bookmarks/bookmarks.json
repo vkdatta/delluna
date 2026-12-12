@@ -1,0 +1,12 @@
+{
+  "tags": ["bookmarks", "bookmarks icon", "bookmarks symbol", "favorite", "line icon", "mark page", "outline", "save", "bookmarks variant 0", "bookmarks variant 1"],
+  "categories": ["Documents", "Files", "Markers", "Media", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_858088bf514b44faac82"},
+    "bold": {"id":"dl_1c2ae6136d7f4e6da953"},
+    "duotone": {"id":"dl_0bb19107cbdd40dc909c"},
+    "fill": {"id":"dl_00c0abd2d77b4a21b2f5"},
+    "light": {"id":"dl_34fd7fe962a14d40b67c"},
+    "thin": {"id":"dl_211d43ea14da4cdc8b3a"}
+  }
+}

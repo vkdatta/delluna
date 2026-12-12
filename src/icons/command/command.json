@@ -1,0 +1,12 @@
+{
+  "tags": ["adult", "command", "command icon", "command symbol", "line icon", "lucid", "lucid 1 command", "lucid icon", "lucid symbol", "lucid-1-command", "lucid_1 command", "lucid_1_command", "male", "outline", "person"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_13a166a7c6ad4e109925"},
+    "bold": {"id":"dl_9658d40975b840219427"},
+    "duotone": {"id":"dl_5684c09964d2432291da"},
+    "fill": {"id":"dl_16f8ed07445f4401b247"},
+    "light": {"id":"dl_89df09f71b7147f99e3a"},
+    "thin": {"id":"dl_c01613a2fe9a497db6c8"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "tags": ["animal", "kitten", "line icon", "media pause", "notifications", "notifications icon", "notifications paused", "notifications symbol", "notifications-paused", "notifications_paused", "outline", "paused", "paused icon", "paused symbol", "pet", "stop temporarily"],
+  "categories": ["Controls", "Media", "Notifications", "UI"],
+  "styles": {
+    "normal": {"id":"dl_30d8da4ff210d2ce6c33"},
+    "fill": {"id":"dl_9c5a2c715f469ccbb374"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["hourglass", "hourglass icon", "hourglass simple", "hourglass simple medium", "hourglass symbol", "hourglass-simple", "hourglass-simple-medium", "hourglass_simple", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_48ac093d32564530b0d3"},
+    "bold": {"id":"dl_3d389fce6f5948fdbbbf"},
+    "duotone": {"id":"dl_53dad18571654905b9d0"},
+    "fill": {"id":"dl_14d7cc22f47f4c2fa77b"},
+    "light": {"id":"dl_eba41fb8108f40229692"},
+    "thin": {"id":"dl_a7c0510b802541f59adc"}
+  }
+}

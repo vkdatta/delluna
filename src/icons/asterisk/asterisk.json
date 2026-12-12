@@ -1,0 +1,12 @@
+{
+  "tags": ["asterisk", "asterisk icon", "asterisk symbol", "line icon", "outline", "asterisk variant 0", "asterisk variant 1", "asterisk variant 2", "asterisk variant 3", "asterisk variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_fcbd30a5889f4244a7d2"},
+    "bold": {"id":"dl_72254315df1345a1a1ae"},
+    "duotone": {"id":"dl_49457882e8de4821be23"},
+    "fill": {"id":"dl_b81aa24e9049487fa2fb"},
+    "light": {"id":"dl_e4c8bad305924f00baf8"},
+    "thin": {"id":"dl_1158260503a14effbfa5"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["face", "face icon", "face mask", "face symbol", "face-mask", "face_mask", "line icon", "mask", "mask icon", "mask symbol", "outline"],
+  "categories": ["Emoji", "Media", "Symbols", "Video"],
+  "styles": {
+    "normal": {"id":"dl_cc9bdbc2fcc44aafb8d7"},
+    "bold": {"id":"dl_44097ed78571469ba883"},
+    "duotone": {"id":"dl_de8e3502fb81470e948d"},
+    "fill": {"id":"dl_1b5ba973d4ab45f0b13e"},
+    "light": {"id":"dl_7e0b2faff77a42799f01"},
+    "thin": {"id":"dl_e9bd931912f644c49883"}
+  }
+}

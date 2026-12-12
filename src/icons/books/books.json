@@ -1,0 +1,12 @@
+{
+  "tags": ["books", "books icon", "books symbol", "line icon", "outline", "books variant 0", "books variant 1", "books variant 2", "books variant 3", "books variant 4"],
+  "categories": ["Documents", "Files", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_bf57ce3847844f80b818"},
+    "bold": {"id":"dl_62e8831aef034400956c"},
+    "duotone": {"id":"dl_2325a31a2dc448149d80"},
+    "fill": {"id":"dl_5fb3fa5593f84d4eb39e"},
+    "light": {"id":"dl_2b44a6e91a9240a8862d"},
+    "thin": {"id":"dl_dd3dbeaa8cd94f5d8f17"}
+  }
+}

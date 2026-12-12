@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "line icon", "number", "number circle two", "number icon", "number symbol", "number-circle-two", "number_circle_two", "outline", "two"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_2c6c6fcdb1bd4bc7b0c3"},
+    "bold": {"id":"dl_d43e13fc1d3b4c20aa45"},
+    "duotone": {"id":"dl_52c9e8e674984759902d"},
+    "fill": {"id":"dl_9ce49909428842f58661"},
+    "light": {"id":"dl_7c805359eb34494e9332"},
+    "thin": {"id":"dl_36502450d836454a81c6"}
+  }
+}

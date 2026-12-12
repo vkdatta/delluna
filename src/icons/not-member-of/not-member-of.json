@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "member", "member icon", "member symbol", "not", "not member of", "not-member-of", "not_member_of", "of", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_63cf7aba3f014523bad3"},
+    "bold": {"id":"dl_369b0e33bfcd46909d53"},
+    "duotone": {"id":"dl_1943dc2e8ac54fbbbb3f"},
+    "fill": {"id":"dl_2808bad170bf4a948f0e"},
+    "light": {"id":"dl_ffcc72f2bf1949459a41"},
+    "thin": {"id":"dl_17ad57911dbc4ccea504"}
+  }
+}

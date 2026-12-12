@@ -1,0 +1,12 @@
+{
+  "tags": ["bullets", "checks", "checks icon", "checks symbol", "complete", "done", "items", "line icon", "list", "list icon", "list symbol", "lucid", "lucid 2 list checks", "lucid icon", "lucid symbol", "lucid-2-list-checks", "lucid_2 list checks", "lucid_2_list_checks", "ok", "outline", "success", "tick", "view mode"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_b2c59e9f4c174526a318"},
+    "bold": {"id":"dl_cf3be4551a79499b97cb"},
+    "duotone": {"id":"dl_b30ed185c8e74bc4b40d"},
+    "fill": {"id":"dl_dccadb40aa7b49b196e8"},
+    "light": {"id":"dl_b5f3eef5bb8546b7acb9"},
+    "thin": {"id":"dl_c2e256a6d6114adca949"}
+  }
+}

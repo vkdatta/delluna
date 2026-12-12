@@ -1,0 +1,12 @@
+{
+  "tags": ["down", "down icon", "down symbol", "line icon", "outline", "trend", "trend down", "trend icon", "trend symbol", "trend-down", "trend_down"],
+  "categories": ["Arrows", "Direction"],
+  "styles": {
+    "normal": {"id":"dl_51b66a693e2eaf85665c"},
+    "bold": {"id":"dl_cbf2702bcdf9f1fbba5b"},
+    "duotone": {"id":"dl_e6bfd5b83c67032e95be"},
+    "fill": {"id":"dl_d69045829c828c2ee4e4"},
+    "light": {"id":"dl_3a6192bf98642a7d2dbc"},
+    "thin": {"id":"dl_64c02bcb8d867c14d725"}
+  }
+}

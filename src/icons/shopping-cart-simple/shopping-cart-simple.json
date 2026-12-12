@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "basket", "buy", "cart", "cart icon", "cart symbol", "drive", "line icon", "outline", "purchase", "shopping", "shopping cart", "shopping cart simple", "shopping icon", "shopping symbol", "shopping-cart-simple", "shopping_cart_simple", "simple", "simple icon", "simple symbol", "vehicle"],
+  "categories": ["Commerce", "Media", "Navigation", "Shopping", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_43fade58fa96c78377f4"},
+    "bold": {"id":"dl_8d4c433e5c76ba1fb01c"},
+    "duotone": {"id":"dl_d56a2416ff3037d97452"},
+    "fill": {"id":"dl_4a9b28368f25a33ab8d5"},
+    "light": {"id":"dl_4cd02c9ab77efc37c504"},
+    "thin": {"id":"dl_cc05c3de6d8196f3db65"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow square down", "arrow symbol", "arrow-square-down", "arrow_square_down", "direction", "down", "down icon", "down symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing", "square", "square icon", "square symbol"],
+  "categories": ["Arrows", "Direction", "Geometry", "Navigation", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_4863a3d92be740329c70"},
+    "bold": {"id":"dl_31928d9ac65a473b8f8d"},
+    "duotone": {"id":"dl_de2e7431d4914dd29158"},
+    "fill": {"id":"dl_175bdf426e404ffda34a"},
+    "light": {"id":"dl_c39699f5648c47698c3c"},
+    "thin": {"id":"dl_2bb5b2c0f56a4d6f904c"}
+  }
+}

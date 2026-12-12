@@ -1,0 +1,12 @@
+{
+  "tags": ["checkered", "checkered icon", "checkered symbol", "complete", "done", "line icon", "ok", "outline", "protection", "safe", "security", "shield", "shield checkered", "shield icon", "shield symbol", "shield-checkered", "shield_checkered", "success", "tick"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_90aff85c30318a28f485"},
+    "bold": {"id":"dl_9dad1dd3b9a78bed6dad"},
+    "duotone": {"id":"dl_92d857a1b94c9761b3c6"},
+    "fill": {"id":"dl_c649d8ea25ed459dbb28"},
+    "light": {"id":"dl_c30f0dac6896d8b9f5c5"},
+    "thin": {"id":"dl_45c00e82043e19f562d9"}
+  }
+}

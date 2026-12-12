@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow symbol", "direction", "flow", "flow arrow", "flow icon", "flow symbol", "flow-arrow", "flow_arrow", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_a9eadf45b2b44b5fb33f"},
+    "bold": {"id":"dl_47242db022e94b49ba47"},
+    "duotone": {"id":"dl_fd6cec0295cf4c358f2a"},
+    "fill": {"id":"dl_a5578449f113449e8b5b"},
+    "light": {"id":"dl_0458d3a3fe814412be11"},
+    "thin": {"id":"dl_4ab2cb26ccaf4059b905"}
+  }
+}

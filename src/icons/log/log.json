@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "log", "outline", "log variant 0", "log variant 1", "log variant 2", "log variant 3", "log variant 4", "log variant 5", "log variant 6"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0a2f5bcf33504a06bf47"},
+    "bold": {"id":"dl_845d1eb702714e32ab8f"},
+    "duotone": {"id":"dl_6f422cde8c4641af906d"},
+    "fill": {"id":"dl_3178847851fb4147abe3"},
+    "light": {"id":"dl_92c4d40372544b43a9f3"},
+    "thin": {"id":"dl_e7f6e11f50344580b0c9"}
+  }
+}

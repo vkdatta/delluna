@@ -1,0 +1,12 @@
+{
+  "tags": ["grains", "grains icon", "grains symbol", "line icon", "outline", "grains variant 0", "grains variant 1", "grains variant 2", "grains variant 3", "grains variant 4"],
+  "categories": ["Nature", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_0d318c9d9647434aba5d"},
+    "bold": {"id":"dl_607c0b03ad464defb8d9"},
+    "duotone": {"id":"dl_8549b741c5d9415db211"},
+    "fill": {"id":"dl_d991aeb7f5264225a147"},
+    "light": {"id":"dl_2b37f930053d467b8e60"},
+    "thin": {"id":"dl_9d1cd5141fdc466ca2ec"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["fingerprint", "fingerprint icon", "fingerprint simple", "fingerprint symbol", "fingerprint-simple", "fingerprint_simple", "hardcopy", "line icon", "outline", "output", "printer", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_3b3522aee20040c88ee9"},
+    "bold": {"id":"dl_6fe774449f934dcfba1c"},
+    "duotone": {"id":"dl_55e44b9b50fb4ec99b3d"},
+    "fill": {"id":"dl_fbc26abe55824a05b1c9"},
+    "light": {"id":"dl_c533d8d9fa6c47dab7fe"},
+    "thin": {"id":"dl_29fbb7ebc29d4e0f88f5"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["directory", "files", "folders", "folders icon", "folders symbol", "line icon", "lucid", "lucid 2 folders", "lucid icon", "lucid symbol", "lucid-2-folders", "lucid_2 folders", "lucid_2_folders", "organize", "outline"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_0dfe9fac3c3f42218007"},
+    "bold": {"id":"dl_18e10df8a0554d849ce1"},
+    "duotone": {"id":"dl_339f0835ee954ac1a055"},
+    "fill": {"id":"dl_bec0536361364332b2e5"},
+    "light": {"id":"dl_0dcbe10a07d14359b382"},
+    "thin": {"id":"dl_a4079b3a2a744ed48de1"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "six", "text", "text h six", "text icon", "text symbol", "text-h-six", "text_h_six", "text h six variant 0"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_62ce3461888040f6dfb5"},
+    "bold": {"id":"dl_87867a5c55a4b4e44a3b"},
+    "duotone": {"id":"dl_5e55dd28e4782f7cfc39"},
+    "fill": {"id":"dl_474bea70021c63f19185"},
+    "light": {"id":"dl_e760f7d7f915c0fa4084"},
+    "thin": {"id":"dl_778b276a09cc451a09d2"}
+  }
+}

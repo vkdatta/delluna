@@ -1,0 +1,12 @@
+{
+  "tags": ["ball", "ball icon", "ball symbol", "game", "line icon", "outline", "sport", "tennis", "tennis ball", "tennis icon", "tennis symbol", "tennis-ball", "tennis_ball"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_6f0490db17a83d5f8143"},
+    "bold": {"id":"dl_8b9fa27fc1eeb3774183"},
+    "duotone": {"id":"dl_617ee8d9d7364f428d36"},
+    "fill": {"id":"dl_8f77a466125fd170a7dd"},
+    "light": {"id":"dl_3a937fdf363f4e9b08cc"},
+    "thin": {"id":"dl_46156d304ae1c79bd557"}
+  }
+}

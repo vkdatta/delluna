@@ -1,0 +1,12 @@
+{
+  "tags": ["equals", "equals icon", "equals symbol", "line icon", "outline", "equals variant 0", "equals variant 1", "equals variant 2", "equals variant 3", "equals variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9409f92a92fe46b9a146"},
+    "bold": {"id":"dl_12d601e0726c44728950"},
+    "duotone": {"id":"dl_fe972eb70d7745aaa735"},
+    "fill": {"id":"dl_ef04cd1f2b004a34b3e6"},
+    "light": {"id":"dl_1b50c029f6f345749701"},
+    "thin": {"id":"dl_ad2ffc7089dc4884ada9"}
+  }
+}

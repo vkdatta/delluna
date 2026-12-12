@@ -1,0 +1,12 @@
+{
+  "tags": ["ball", "ball icon", "ball symbol", "disco", "disco ball", "disco icon", "disco symbol", "disco-ball", "disco_ball", "game", "line icon", "outline", "sport"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d59f536c3a5d4263bd93"},
+    "bold": {"id":"dl_73ebee3eb0784380b6d8"},
+    "duotone": {"id":"dl_d018b879ee4b4e309154"},
+    "fill": {"id":"dl_365aff86927e4bad8f91"},
+    "light": {"id":"dl_c7dba6f76f014df4977f"},
+    "thin": {"id":"dl_bf259018425241659f7b"}
+  }
+}

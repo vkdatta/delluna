@@ -1,0 +1,12 @@
+{
+  "tags": ["chest", "chest icon", "chest symbol", "line icon", "outline", "treasure", "treasure chest", "treasure icon", "treasure symbol", "treasure-chest", "treasure_chest"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_c648dcbcda4d7af4c1ca"},
+    "bold": {"id":"dl_8f0da7fefc01b2a661d4"},
+    "duotone": {"id":"dl_bb57497039b0c3733efa"},
+    "fill": {"id":"dl_06d496be460eea67642a"},
+    "light": {"id":"dl_650479d4badc8c13249f"},
+    "thin": {"id":"dl_5fae479cc4d07c4989a6"}
+  }
+}

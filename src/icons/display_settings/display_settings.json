@@ -1,0 +1,8 @@
+{
+  "tags": ["configuration", "display", "display icon", "display settings", "display symbol", "display-settings", "display_settings", "gear", "line icon", "media play", "options", "outline", "playback", "preferences", "settings", "settings icon", "settings symbol", "start"],
+  "categories": ["Controls", "Media", "Settings", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9635e4465f26eee8071b"},
+    "fill": {"id":"dl_171efa52f2e33e0ec627"}
+  }
+}

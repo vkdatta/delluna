@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "webhooks", "webhooks icon", "webhooks logo", "webhooks symbol", "webhooks-logo", "webhooks_logo"],
+  "categories": ["Brands", "Logos", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_5a6ba3a77b5c1fc0cd18"},
+    "bold": {"id":"dl_094381307b415be75a73"},
+    "duotone": {"id":"dl_25a347da74a77408e37e"},
+    "fill": {"id":"dl_374705dae9445fb574a4"},
+    "light": {"id":"dl_cad53295bd629e0c194e"},
+    "thin": {"id":"dl_2efbdd632e41954037c2"}
+  }
+}

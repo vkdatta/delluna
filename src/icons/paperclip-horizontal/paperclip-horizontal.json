@@ -1,0 +1,12 @@
+{
+  "tags": ["horizontal", "horizontal icon", "horizontal symbol", "line icon", "outline", "paperclip", "paperclip horizontal", "paperclip icon", "paperclip symbol", "paperclip-horizontal", "paperclip_horizontal"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_a2f04ff39ca24e638d87"},
+    "bold": {"id":"dl_4b7abac6d5eb46fcaf10"},
+    "duotone": {"id":"dl_af95cfc548d34bebb0d3"},
+    "fill": {"id":"dl_6490065ec1314170809f"},
+    "light": {"id":"dl_85eccc54d21d4deb8137"},
+    "thin": {"id":"dl_17f571a7fbe84db0b49d"}
+  }
+}

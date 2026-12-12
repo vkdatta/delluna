@@ -1,0 +1,12 @@
+{
+  "tags": ["export", "export icon", "export symbol", "line icon", "outline", "export variant 0", "export variant 1", "export variant 2", "export variant 3", "export variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_004b39763dfe436aadb0"},
+    "bold": {"id":"dl_4d71f244b1944670b7e9"},
+    "duotone": {"id":"dl_223841854d254ef199ae"},
+    "fill": {"id":"dl_615a5c266da1433eb7ff"},
+    "light": {"id":"dl_b3a543f22fe54263b727"},
+    "thin": {"id":"dl_4effbcf301fb4c44ac70"}
+  }
+}

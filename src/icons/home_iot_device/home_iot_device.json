@@ -1,0 +1,8 @@
+{
+  "tags": ["device", "device icon", "device symbol", "home", "home icon", "home iot device", "home symbol", "home-iot-device", "home_iot_device", "homepage", "house", "iot", "line icon", "main", "outline", "start"],
+  "categories": ["Navigation", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ec9cc5c892753fea3a34"},
+    "fill": {"id":"dl_cc088a54092f74473f15"}
+  }
+}

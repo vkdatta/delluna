@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "auto", "automobile", "car", "car profile", "car-profile", "car_profile", "document", "drive", "line icon", "outline", "paper", "profile", "profile icon", "profile symbol", "vehicle"],
+  "categories": ["Documents", "Files", "Transport", "UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_6eedd93b29dc48c2918e"},
+    "bold": {"id":"dl_8ed81c06d15c4eb499cf"},
+    "duotone": {"id":"dl_0ec642fa2256464e8e89"},
+    "fill": {"id":"dl_9268c29c333344c49133"},
+    "light": {"id":"dl_234fd198c9b64739ade3"},
+    "thin": {"id":"dl_295f9a0da1384fba8c1e"}
+  }
+}

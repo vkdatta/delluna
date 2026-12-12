@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 paperclip", "lucid icon", "lucid symbol", "lucid-3-paperclip", "lucid_3 paperclip", "lucid_3_paperclip", "outline", "paperclip", "paperclip icon", "paperclip symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_72f77282433148ccbaca"},
+    "bold": {"id":"dl_bcba6a72eb7a4598a944"},
+    "duotone": {"id":"dl_475a0c9867db4b25b074"},
+    "fill": {"id":"dl_11a9833df35e4ed59c62"},
+    "light": {"id":"dl_96cea20b1a5c4bc3b340"},
+    "thin": {"id":"dl_588623c840dd4ab98d8c"}
+  }
+}

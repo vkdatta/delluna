@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "simple", "simple icon", "simple symbol", "slash", "slash icon", "slash symbol", "speaker", "speaker icon", "speaker simple slash", "speaker symbol", "speaker-simple-slash", "speaker_simple_slash"],
+  "categories": ["Audio", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_3b49e9ad24b307cce683"},
+    "bold": {"id":"dl_efb885b92f1c4efdcabb"},
+    "duotone": {"id":"dl_5b992a21bccdc5010503"},
+    "fill": {"id":"dl_5f8167f9e2deb9c19da1"},
+    "light": {"id":"dl_a57379a37cb39126509b"},
+    "thin": {"id":"dl_4b7ca727315515cb71dd"}
+  }
+}

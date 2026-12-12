@@ -1,0 +1,12 @@
+{
+  "tags": ["emoji", "emotion", "face", "happy", "line icon", "outline", "smiley", "smiley icon", "smiley symbol", "smiley variant 0"],
+  "categories": ["Emoji", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_fcf60336b5c6714ee70e"},
+    "bold": {"id":"dl_9536595deadfa789a81b"},
+    "duotone": {"id":"dl_4bde7f4592ef22c95d50"},
+    "fill": {"id":"dl_8bf0e34838b7a23b1881"},
+    "light": {"id":"dl_01556a6db41c6e143d1d"},
+    "thin": {"id":"dl_aed45e22598d2b312b4a"}
+  }
+}

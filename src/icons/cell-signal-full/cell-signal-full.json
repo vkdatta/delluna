@@ -1,0 +1,12 @@
+{
+  "tags": ["cell", "cell icon", "cell signal full", "cell symbol", "cell-signal-full", "cell_signal_full", "full", "full icon", "full symbol", "line icon", "outline", "signal", "signal icon", "signal symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_979151ad67704910a488"},
+    "bold": {"id":"dl_f0d01c8b2b0943f789b5"},
+    "duotone": {"id":"dl_3aef8aa5101745828bbc"},
+    "fill": {"id":"dl_d22de4d50b6143e1873c"},
+    "light": {"id":"dl_e34ae881cdce4a108fd1"},
+    "thin": {"id":"dl_7d2618d2c43145ee9fef"}
+  }
+}

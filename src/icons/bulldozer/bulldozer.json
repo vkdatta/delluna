@@ -1,0 +1,12 @@
+{
+  "tags": ["bulldozer", "bulldozer icon", "bulldozer symbol", "line icon", "outline", "bulldozer variant 0", "bulldozer variant 1", "bulldozer variant 2", "bulldozer variant 3", "bulldozer variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9e0dcf2238de48a2a992"},
+    "bold": {"id":"dl_ae3b5d027d73497da149"},
+    "duotone": {"id":"dl_364d4cebaae44e838828"},
+    "fill": {"id":"dl_5bafb4f74db9407c92b3"},
+    "light": {"id":"dl_7ce6c8be6e3940c68da9"},
+    "thin": {"id":"dl_866b0d7eb1f24882aa08"}
+  }
+}

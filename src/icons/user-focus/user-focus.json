@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "focus", "focus icon", "focus symbol", "line icon", "outline", "person", "profile", "user", "user focus", "user icon", "user symbol", "user-focus", "user_focus"],
+  "categories": ["UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_5a86753cf9c3690b532c"},
+    "bold": {"id":"dl_9cb9a5e868a1325e3d98"},
+    "duotone": {"id":"dl_889876bf9b1cf4d1bb3f"},
+    "fill": {"id":"dl_8be8552f96dab0bb1f94"},
+    "light": {"id":"dl_40551e6baaab0302f41d"},
+    "thin": {"id":"dl_d198ee1448add41d3d54"}
+  }
+}

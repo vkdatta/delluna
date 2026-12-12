@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 microscope", "lucid icon", "lucid symbol", "lucid-3-microscope", "lucid_3 microscope", "lucid_3_microscope", "microscope", "microscope icon", "microscope symbol", "outline"],
+  "categories": ["Audio", "Media"],
+  "styles": {
+    "normal": {"id":"dl_da3630069d3643cf9b07"},
+    "bold": {"id":"dl_a914e78a538c45b4a0d8"},
+    "duotone": {"id":"dl_258774127ed648c5bc10"},
+    "fill": {"id":"dl_4bffb4a55e6a4b0781ac"},
+    "light": {"id":"dl_3905478294e64209bd55"},
+    "thin": {"id":"dl_4d81285c84b44d3e95a4"}
+  }
+}

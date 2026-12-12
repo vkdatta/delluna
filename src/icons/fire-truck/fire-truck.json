@@ -1,0 +1,12 @@
+{
+  "tags": ["burn", "fire", "fire icon", "fire symbol", "fire truck", "fire-truck", "fire_truck", "flame", "hot", "line icon", "outline", "truck", "truck icon", "truck symbol"],
+  "categories": ["Elements", "Media", "Nature", "Video"],
+  "styles": {
+    "normal": {"id":"dl_2ff1b344baa6424185c8"},
+    "bold": {"id":"dl_14e03df66d9c48b3ac57"},
+    "duotone": {"id":"dl_cb490ee8933641c5850f"},
+    "fill": {"id":"dl_8295a8fe3e3646d89920"},
+    "light": {"id":"dl_5c9ece38de63427a8c2b"},
+    "thin": {"id":"dl_6362a67ba7374ac699ca"}
+  }
+}

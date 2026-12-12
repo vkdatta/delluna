@@ -1,0 +1,12 @@
+{
+  "tags": ["banner", "banner icon", "banner symbol", "country", "finish", "flag", "flag banner", "flag icon", "flag symbol", "flag-banner", "flag_banner", "goal", "line icon", "outline"],
+  "categories": ["Markers", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_ed328b95e22c4cc1b59b"},
+    "bold": {"id":"dl_84b2ecd66a70409cb33b"},
+    "duotone": {"id":"dl_4ad1997974cf4456bcbd"},
+    "fill": {"id":"dl_d235bc95eac2420e8f85"},
+    "light": {"id":"dl_0bb9560d14e642c39dc4"},
+    "thin": {"id":"dl_ceec6c393d6741f49918"}
+  }
+}

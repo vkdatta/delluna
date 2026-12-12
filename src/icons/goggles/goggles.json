@@ -1,0 +1,12 @@
+{
+  "tags": ["goggles", "goggles icon", "goggles symbol", "line icon", "outline", "goggles variant 0", "goggles variant 1", "goggles variant 2", "goggles variant 3", "goggles variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_565f4a2fc35948ceb918"},
+    "bold": {"id":"dl_7b266cc7dc524e4d856b"},
+    "duotone": {"id":"dl_ffec382b887b4ce99695"},
+    "fill": {"id":"dl_5dce8a3e1d4a4ae6b486"},
+    "light": {"id":"dl_d26dc721b329452bbc5a"},
+    "thin": {"id":"dl_10bf1ef868e54aec8923"}
+  }
+}

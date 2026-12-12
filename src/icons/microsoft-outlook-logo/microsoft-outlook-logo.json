@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "microsoft", "microsoft icon", "microsoft outlook logo", "microsoft symbol", "microsoft-outlook-logo", "microsoft_outlook_logo", "outline", "outlook", "outlook icon", "outlook symbol"],
+  "categories": ["Audio", "Brands", "Logos", "Media", "Tech"],
+  "styles": {
+    "normal": {"id":"dl_4c22625dccd1470d8446"},
+    "bold": {"id":"dl_57eb7a70bb9447548d21"},
+    "duotone": {"id":"dl_2621ae5e65034bb081cf"},
+    "fill": {"id":"dl_54a537271af64549afd4"},
+    "light": {"id":"dl_d2ecb954a4424363a8c1"},
+    "thin": {"id":"dl_df1c9ea85017446e8abc"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "person", "person icon", "person simple", "person symbol", "person-simple", "person_simple", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "UI", "Users", "Video"],
+  "styles": {
+    "normal": {"id":"dl_24f3653a08064038a789"},
+    "bold": {"id":"dl_8bbd38868a354506b229"},
+    "duotone": {"id":"dl_d3e2a626fd6347aaa319"},
+    "fill": {"id":"dl_072851fb8c984bac909a"},
+    "light": {"id":"dl_ad39c367453a4c97ad9d"},
+    "thin": {"id":"dl_4323a50636624fe5bfab"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["coin", "coin icon", "coin symbol", "line icon", "outline", "coin variant 0", "coin variant 1", "coin variant 2", "coin variant 3", "coin variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b8b61cc8309f447ba3a3"},
+    "bold": {"id":"dl_3bb050bbc1cb41d48a93"},
+    "duotone": {"id":"dl_d8a801688f1f4e458062"},
+    "fill": {"id":"dl_3e952df4508448488078"},
+    "light": {"id":"dl_fc77c48be35b4c1fa089"},
+    "thin": {"id":"dl_84a8235729314bbdb3e7"}
+  }
+}

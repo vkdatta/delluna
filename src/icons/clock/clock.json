@@ -1,0 +1,12 @@
+{
+  "tags": ["clock", "clock icon", "clock symbol", "hour", "line icon", "lucid", "lucid 1 clock", "lucid icon", "lucid symbol", "lucid-1-clock", "lucid_1 clock", "lucid_1_clock", "outline", "padlock", "protected", "schedule", "secure", "security", "time", "watch"],
+  "categories": ["Media", "Scheduling", "Security", "Time", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e7ed4c20652f4736bb6e"},
+    "bold": {"id":"dl_2c896565bea64c599987"},
+    "duotone": {"id":"dl_47f64d54d85240c5bd8e"},
+    "fill": {"id":"dl_a366325497464c7eba43"},
+    "light": {"id":"dl_09ca976ab99845a0a17e"},
+    "thin": {"id":"dl_975dc8ea7294466a9511"}
+  }
+}

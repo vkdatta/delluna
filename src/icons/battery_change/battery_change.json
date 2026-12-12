@@ -1,0 +1,8 @@
+{
+  "tags": ["battery", "battery change", "battery icon", "battery symbol", "battery-change", "battery_change", "change", "change icon", "change symbol", "charge", "energy", "level", "line icon", "outline", "power"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "normal": {"id":"dl_f29f379ee3dbdece16a8"},
+    "fill": {"id":"dl_4d9efbfacc3bd7708406"}
+  }
+}

@@ -1,0 +1,25 @@
+# Delluna general suffixes
+#
+# Used by tooling/organise.sh (and the admin portal) to decide which files belong
+# to the same icon family.
+#
+# [styles]     Only suffixes listed here are treated as styles of an icon.
+#              alien, alien-bold, alien-fill ... all live in the "alien" folder.
+#              Any suffix NOT listed here is part of the icon's own name, so
+#              "checkbox-done" is a separate icon and never sits in "checkbox/".
+#              "normal" is implicit: the file with no suffix.
+#
+# [exceptions] Full icon names that must NOT be split, even though they end in a
+#              listed style suffix. Example: if "traffic-light" is its own icon
+#              and not the "light" style of "traffic", add it below.
+#
+# One entry per line. Lines starting with # are comments.
+
+[styles]
+bold
+duotone
+fill
+light
+thin
+
+[exceptions]

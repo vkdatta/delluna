@@ -1,0 +1,8 @@
+{
+  "tags": ["bottom", "bottom icon", "bottom panel close", "bottom symbol", "bottom-panel-close", "bottom_panel_close", "cancel", "close", "close icon", "close symbol", "dismiss", "exit", "line icon", "outline", "panel", "panel icon", "panel symbol"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_08c03fddf99330446d97"},
+    "fill": {"id":"dl_259832a42aa3856cff6a"}
+  }
+}

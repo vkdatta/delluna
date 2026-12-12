@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "skull", "skull icon", "skull symbol", "skull variant 0", "skull variant 1", "skull variant 2", "skull variant 3", "skull variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_9474beb2073f29eefcf2"},
+    "bold": {"id":"dl_4ba23b8cd0734350ed85"},
+    "duotone": {"id":"dl_9a28980dafb30e716d36"},
+    "fill": {"id":"dl_25cf51ebce643aa739d0"},
+    "light": {"id":"dl_0a0b92d08886fdf3c5a1"},
+    "thin": {"id":"dl_e3d43cd5cadb081a36dd"}
+  }
+}

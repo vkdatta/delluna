@@ -1,0 +1,12 @@
+{
+  "tags": ["high", "high icon", "high symbol", "hourglass", "hourglass icon", "hourglass simple high", "hourglass symbol", "hourglass-simple-high", "hourglass_simple_high", "line icon", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_0b4c48eeeefd48ccbe7e"},
+    "bold": {"id":"dl_8733203c18df4397baf7"},
+    "duotone": {"id":"dl_cb5d7434857840fca53a"},
+    "fill": {"id":"dl_a7a24e33d991439c9f04"},
+    "light": {"id":"dl_94fb14a7c77f401d81f8"},
+    "thin": {"id":"dl_235999113d4c4485a95c"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "simple", "simple icon", "simple symbol", "television", "television icon", "television simple", "television symbol", "television-simple", "television_simple"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_13f500e57140750c0724"},
+    "bold": {"id":"dl_79cc040989045ab06e38"},
+    "duotone": {"id":"dl_26914a726864d8a8e28b"},
+    "fill": {"id":"dl_01a7937b14b26ec3a94a"},
+    "light": {"id":"dl_615d26bdaca9f46e0b9d"},
+    "thin": {"id":"dl_319c393ded5d53f63201"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["appointment", "calendar", "calendar icon", "calendar minus", "calendar symbol", "calendar-minus", "calendar_minus", "date", "decrease", "event", "less", "line icon", "minus", "minus icon", "minus symbol", "outline", "remove", "schedule", "subtract"],
+  "categories": ["Actions", "Scheduling", "Time", "UI"],
+  "styles": {
+    "normal": {"id":"dl_6706621fd30c404dbcab"},
+    "bold": {"id":"dl_39afadb26b6c4300baa4"},
+    "duotone": {"id":"dl_55d596d3b8d046d1a21a"},
+    "fill": {"id":"dl_6b3900127c5745b682b7"},
+    "light": {"id":"dl_97eb804be84b42bf81e8"},
+    "thin": {"id":"dl_dcf417f6f64e4ba5b67f"}
+  }
+}

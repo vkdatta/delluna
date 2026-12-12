@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "radioactive", "radioactive icon", "radioactive symbol", "radioactive variant 0", "radioactive variant 1", "radioactive variant 2", "radioactive variant 3", "radioactive variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9d44402010e941cea5b1"},
+    "bold": {"id":"dl_b63cbf51ec5c4922af42"},
+    "duotone": {"id":"dl_a166a9a4ff114763b7fc"},
+    "fill": {"id":"dl_3f45b42c9cca4e60b95e"},
+    "light": {"id":"dl_b874dbea56ad409e8afb"},
+    "thin": {"id":"dl_39c2ad53ca5b433ebd5b"}
+  }
+}

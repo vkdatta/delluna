@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "battery", "battery icon", "battery plus vertical", "battery symbol", "battery-plus-vertical", "battery_plus_vertical", "charge", "create", "energy", "increase", "level", "line icon", "new", "outline", "plus", "plus icon", "plus symbol", "power", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Actions", "Devices", "Power", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0420e202a310470cb765"},
+    "bold": {"id":"dl_fa38e011facf44a6bc5b"},
+    "duotone": {"id":"dl_72a29c5ac40d4285ac40"},
+    "fill": {"id":"dl_8314b7417c6149b29470"},
+    "light": {"id":"dl_df7c010544bc4058834c"},
+    "thin": {"id":"dl_b0c72acd9a264c6ca6c7"}
+  }
+}

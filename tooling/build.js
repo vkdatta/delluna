@@ -1,10 +1,12 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const fam = require('./lib/families');
 
 const root = path.resolve(__dirname, '..');
 const srcIcons = path.join(root, 'src/icons');
-const srcMetadata = path.join(root, 'src/metadata');
+const pointersFile = path.join(root, 'pointers.jsonl');
+const cfg = fam.loadConfig(root);
 const dist = path.join(root, 'dist');
 const registryDir = path.join(root, 'registry');
 
@@ -111,33 +113,48 @@ function fallbackTags(name) {
   return [...new Set(name.toLowerCase().split(/[_-]+/).filter(Boolean))];
 }
 
-function readMetadata(name) {
-  const file = path.join(srcMetadata, `${name}.json`);
-  if (!fs.existsSync(file)) {
-    return { exists: false, id: null, tags: fallbackTags(name), categories: [] };
-  }
+// Metadata lives next to the artwork: <family folder>/<family>.json, shared by every style.
+//   { "tags": [...], "categories": [...], "styles": { "normal": {"id": "dl_..."}, "bold": {...} } }
+const familyMetaCache = new Map();
+function loadFamilyFile(file) {
+  if (!fs.existsSync(file)) return null;
+  const label = path.relative(root, file).replaceAll(path.sep, '/');
   let value;
   try {
     value = JSON.parse(fs.readFileSync(file, 'utf8'));
   } catch (error) {
-    throw new Error(`Invalid metadata JSON for ${name}: ${error.message}`);
+    throw new Error(`Invalid metadata JSON ${label}: ${error.message}`);
   }
-  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error(`Metadata for ${name} must be a JSON object`);
-  if (value.id !== undefined && !/^dl_[a-f0-9]{20}$/i.test(String(value.id))) throw new Error(`Invalid Delluna ID in src/metadata/${name}.json`);
-  if (value.tags !== undefined && (!Array.isArray(value.tags) || value.tags.some(x => typeof x !== 'string' || !x.trim()))) {
-    throw new Error(`Metadata tags for ${name} must be an array of non-empty strings`);
+  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error(`Metadata ${label} must be a JSON object`);
+  const allowed = new Set(['tags', 'categories', 'styles']);
+  for (const key of Object.keys(value)) if (!allowed.has(key)) throw new Error(`Unsupported metadata field "${key}" in ${label}`);
+  for (const key of ['tags', 'categories']) {
+    if (value[key] !== undefined && (!Array.isArray(value[key]) || value[key].some(x => typeof x !== 'string' || !x.trim()))) {
+      throw new Error(`Metadata ${key} in ${label} must be an array of non-empty strings`);
+    }
   }
-  if (value.categories !== undefined && (!Array.isArray(value.categories) || value.categories.some(x => typeof x !== 'string' || !x.trim()))) {
-    throw new Error(`Metadata categories for ${name} must be an array of non-empty strings`);
+  const styles = {};
+  if (value.styles !== undefined) {
+    if (!value.styles || typeof value.styles !== 'object' || Array.isArray(value.styles)) throw new Error(`Metadata styles in ${label} must be an object`);
+    for (const [style, entry] of Object.entries(value.styles)) {
+      if (style !== 'normal' && !cfg.styles.includes(style)) throw new Error(`Unknown style "${style}" in ${label}. Styles are listed in general_suffix.txt`);
+      if (!entry || typeof entry !== 'object' || (entry.id !== undefined && !/^dl_[a-f0-9]{20}$/i.test(String(entry.id)))) throw new Error(`Invalid Delluna ID for style "${style}" in ${label}`);
+      styles[style] = { id: entry.id ? String(entry.id) : null };
+    }
   }
-  const allowed = new Set(['id', 'tags', 'categories']);
-  for (const key of Object.keys(value)) if (!allowed.has(key)) throw new Error(`Unsupported metadata field "${key}" in src/metadata/${name}.json`);
   return {
-    exists: true,
-    id: value.id ? String(value.id) : null,
     tags: [...new Set((value.tags || []).map(x => x.trim()).filter(Boolean))],
-    categories: [...new Set((value.categories || []).map(x => x.trim()).filter(Boolean))]
+    categories: [...new Set((value.categories || []).map(x => x.trim()).filter(Boolean))],
+    styles
   };
+}
+
+function readMetadata(file, name, family, style) {
+  const metaFile = path.join(path.dirname(file), `${family}.json`);
+  if (!familyMetaCache.has(metaFile)) familyMetaCache.set(metaFile, loadFamilyFile(metaFile));
+  const meta = familyMetaCache.get(metaFile);
+  if (!meta) return { exists: false, id: null, tags: fallbackTags(name), categories: [] };
+  return { exists: true, id: meta.styles[style]?.id || null, tags: meta.tags, categories: meta.categories };
 }
 
 function shardKey(name) {
@@ -154,14 +171,14 @@ function sourceForFullBundle(raw) {
   return String(raw).replace(/<!--[\s\S]*?-->/g, '').replace(/\sdata-delluna-id=["'][^"']*["']/gi, '').trim();
 }
 
-function generateFullRuntime(files) {
+function generateFullRuntime(files, pointers) {
   const templatePath = path.join(root, 'runtime/delluna-full.js');
   const template = fs.readFileSync(templatePath, 'utf8');
-  const marker = 'var ICONS_RAW = ';
-  const start = template.indexOf(marker);
-  const geometry = start >= 0 ? template.indexOf('\n  // ---- geometry', start) : -1;
-  const end = geometry >= 0 ? template.lastIndexOf('};', geometry) + 1 : -1;
-  if (start < 0 || end < 0) throw new Error('runtime/delluna-full.js is missing the ICONS_RAW template marker');
+  const empty = 'var ICONS_RAW = {};';
+  const at = template.indexOf(empty);
+  if (at < 0 || !template.includes('var POINTERS = {};') || !/var STYLE_SUFFIXES = \[[^\]]*\];/.test(template)) {
+    throw new Error('runtime/delluna-full.js is missing the ICONS_RAW / POINTERS / STYLE_SUFFIXES template markers');
+  }
 
   const embedded = {};
   for (const file of files) {
@@ -169,7 +186,9 @@ function generateFullRuntime(files) {
     const name = path.basename(rel, '.svg');
     embedded[name] = sourceForFullBundle(fs.readFileSync(file, 'utf8'));
   }
-  return template.slice(0, start) + marker + JSON.stringify(embedded) + template.slice(end);
+  return template
+    .replace(empty, () => 'var ICONS_RAW = ' + JSON.stringify(embedded) + ';')
+    .replace('var POINTERS = {};', () => 'var POINTERS = ' + JSON.stringify(Object.fromEntries(pointers)) + ';');
 }
 
 /*
@@ -187,6 +206,12 @@ function generateFullRuntime(files) {
 function transformRuntime(source, label) {
   let out = String(source);
   const log = [];
+
+  // (0) Style suffixes come from general_suffix.txt, the single source of truth.
+  const suffixPattern = /(const|var) STYLE_SUFFIXES = \[[^\]]*\];/;
+  if (!suffixPattern.test(out)) throw new Error(`[${label}] runtime is missing the STYLE_SUFFIXES declaration`);
+  out = out.replace(suffixPattern, (_m, kind) => `${kind} STYLE_SUFFIXES = ${JSON.stringify(cfg.styles)};`);
+  log.push(`style suffixes: ${cfg.styles.join(',')}`);
 
   // (1) Cache policy: force-cache never revalidates; default defers to HTTP.
   const cachePattern = /cache\s*:\s*['"]force-cache['"]/g;
@@ -220,6 +245,7 @@ const icons = {};
 const tagIndex = new Map();
 const categoryIndex = new Map();
 const folders = new Set();
+const familyMap = new Map();
 const duplicates = [];
 const warnings = [];
 
@@ -240,13 +266,14 @@ for (const file of files) {
   if (!isSafeSVG(raw)) throw new Error(`Invalid or unsafe SVG: ${rel}`);
   const normalized = clean(raw);
   const h = hash(normalized);
-  const metadata = readMetadata(name);
+  const parsedName = fam.parseName(name, cfg);
+  const metadata = readMetadata(file, name, parsedName.family, parsedName.style);
   const embedded = raw.match(/data-delluna-id=["']([^"']+)["']/i)?.[1] || null;
   const id = metadata.id || embedded || fallbackId(name, normalized);
 
   if (seenIds.has(id)) throw new Error(`Duplicate Delluna ID ${id} in ${rel}`);
   seenIds.add(id);
-  if (!metadata.exists && !embedded) warnings.push(`Missing metadata for ${name}; using deterministic bootstrap ID. Run npm run bootstrap-metadata to freeze it.`);
+  if (!metadata.exists && !embedded) warnings.push(`Missing metadata for ${name} (expected ${path.posix.dirname(rel)}/${parsedName.family}.json); using deterministic bootstrap ID. Run npm run organise to create it.`);
   if (metadata.exists && metadata.id && embedded && metadata.id !== embedded) throw new Error(`Metadata/source ID mismatch for ${name}`);
 
   const tags = metadata.tags;
@@ -268,15 +295,21 @@ for (const file of files) {
     path: rel,
     hash: h,
     tags,
-    categories
+    categories,
+    family: parsedName.family,
+    style: parsedName.style
   };
+
+  if (!familyMap.has(parsedName.family)) familyMap.set(parsedName.family, { folder: path.posix.dirname(rel) === '.' ? '' : path.posix.dirname(rel), styles: {}, ids: {} });
+  familyMap.get(parsedName.family).styles[parsedName.style] = name;
+  familyMap.get(parsedName.family).ids[parsedName.style] = id;
 }
 
 const index = {
   version: VERSION,
   schemaVersion: 1,
   iconCount: files.length,
-  icons: Object.keys(icons).sort().map(name => ({ name, id: icons[name].id, tags: icons[name].tags, categories: icons[name].categories, path: icons[name].path, hash: icons[name].hash }))
+  icons: Object.keys(icons).sort().map(name => ({ name, id: icons[name].id, family: icons[name].family, style: icons[name].style, tags: icons[name].tags, categories: icons[name].categories, path: icons[name].path, hash: icons[name].hash }))
 };
 
 const shards = new Map();
@@ -284,6 +317,33 @@ for (const [name, item] of Object.entries(icons)) {
   const key = shardKey(name);
   if (!shards.has(key)) shards.set(key, {});
   shards.get(key)[name] = { id: item.id, path: item.path, hash: item.hash };
+}
+
+// Pointers (pointers.jsonl): many-to-one, one target per source. See tooling/lib/families.js.
+const realNames = new Set(Object.keys(icons));
+let pointers = fam.parsePointers(fs.existsSync(pointersFile) ? fs.readFileSync(pointersFile, 'utf8') : '');
+{
+  const normalized = fam.normalizePointers(pointers, n => realNames.has(n));
+  normalized.notes.forEach(n => warnings.push(n));
+  pointers = normalized.map;
+}
+const pointerCtx = { cfg, hasFile: n => realNames.has(n), hasFamily: n => familyMap.has(n), pointers };
+for (const [source, target] of pointers) {
+  if (!fam.targetExists(target, pointerCtx)) throw new Error(`pointers.jsonl: "${source}" points to "${target}", which does not exist. Point it to an existing icon.`);
+  if (!validIconName(source)) throw new Error(`pointers.jsonl: invalid pointer source name "${source}"`);
+}
+const aliasShards = new Map();
+for (const [source, target] of pointers) {
+  const key = shardKey(source);
+  if (!shards.has(key)) shards.set(key, {});
+  if (!aliasShards.has(key)) aliasShards.set(key, {});
+  aliasShards.get(key)[source] = target;
+}
+
+const familiesObject = {};
+for (const name of [...familyMap.keys()].sort()) {
+  const f = familyMap.get(name);
+  familiesObject[name] = { folder: f.folder, styles: f.styles, ids: f.ids };
 }
 
 const tagIndexObject = {};
@@ -301,11 +361,17 @@ const manifest = {
   iconCount: files.length,
   folderCount: folders.size,
   shardAlgorithm: 'name-prefix-v2',
+  styleSuffixes: cfg.styles,
+  styleFallback: Object.fromEntries(['normal', ...cfg.styles].map(s => [s, fam.styleOrder(s, cfg)])),
+  familyCount: familyMap.size,
+  pointerCount: pointers.size,
   shards: [...shards.keys()].sort(),
   files: {
     index: 'registry/index.json',
     tags: 'registry/tags.json',
     categories: 'registry/categories.json',
+    families: 'registry/families.json',
+    pointers: 'registry/pointers.json',
     shards: 'registry/shards/{first-normalized-char}.json'
   }
 };
@@ -321,10 +387,13 @@ for (const [key, shardIcons] of shards) {
   writeJSON(path.join(registryDir, 'shards', `${key}.json`), {
     version: VERSION,
     schemaVersion: 1,
-    icons: shardIcons
+    icons: shardIcons,
+    ...(aliasShards.has(key) ? { aliases: aliasShards.get(key) } : {})
   });
 }
 writeJSON(path.join(registryDir, 'index.json'), index);
+writeJSON(path.join(registryDir, 'families.json'), { version: VERSION, schemaVersion: 1, styleSuffixes: cfg.styles, families: familiesObject });
+writeJSON(path.join(registryDir, 'pointers.json'), { version: VERSION, schemaVersion: 1, pointers: Object.fromEntries([...pointers].sort((a, b) => a[0].localeCompare(b[0]))) });
 writeJSON(path.join(registryDir, 'tags.json'), {
   version: VERSION,
   schemaVersion: 1,
@@ -363,6 +432,24 @@ for (const file of files) {
   );
 }
 
+// Pointer stubs: import x from '@vkdatta/delluna/icons/gear' keeps working after gear was
+// deleted, because the stub re-exports whatever gear now points to.
+let stubCount = 0;
+for (const source of pointers.keys()) {
+  const sp = fam.parseName(source, cfg);
+  const candidates = sp.style === 'normal' && !cfg.exceptions.has(source) ? [source, ...cfg.styles.map(x => `${source}-${x}`)] : [source];
+  for (const candidate of candidates) {
+    if (realNames.has(candidate) || !validIconName(candidate)) continue;
+    const real = fam.resolveName(candidate, pointerCtx);
+    if (!real || real === candidate) continue;
+    fs.writeFileSync(path.join(dist, 'esm', `${candidate}.mjs`),
+      `export * from ${JSON.stringify('./' + real + '.mjs')};\n` +
+      `export { default } from ${JSON.stringify('./' + real + '.mjs')};\n`
+    );
+    stubCount++;
+  }
+}
+
 fs.writeFileSync(path.join(dist, 'index.json'), JSON.stringify({ version: VERSION, iconCount: files.length, variants: VARIANTS, motions: MOTIONS }, null, 2) + '\n');
 fs.writeFileSync(path.join(dist, 'duplicates.json'), JSON.stringify({ duplicates }, null, 2) + '\n');
 fs.writeFileSync(path.join(dist, 'motion.json'), JSON.stringify({ version: 1, motions: MOTIONS }, null, 2) + '\n');
@@ -375,18 +462,18 @@ fs.writeFileSync(
 );
 fs.writeFileSync(
   path.join(dist, 'delluna-full.js'),
-  transformRuntime(generateFullRuntime(files), 'delluna-full.js')
+  transformRuntime(generateFullRuntime(files, pointers), 'delluna-full.js')
 );
 
 fs.copyFileSync(path.join(root, 'runtime/delluna.css'), path.join(dist, 'delluna.css'));
 fs.writeFileSync(path.join(dist, '_headers'), `/*\n  Access-Control-Allow-Origin: *\n  Access-Control-Allow-Methods: GET, HEAD, OPTIONS\n  Access-Control-Allow-Headers: *\n  Cache-Control: public, max-age=31536000, immutable\n\n/registry/*\n  Cache-Control: public, max-age=300, must-revalidate\n`);
 
 if (warnings.length) {
-  console.warn(`Delluna bootstrap warnings: ${warnings.length} icons do not yet have src/metadata/<name>.json.`);
+  console.warn(`Delluna build warnings: ${warnings.length}. Run npm run organise to fix the metadata layout.`);
   if (warnings.length <= 20) warnings.forEach(w => console.warn(`  - ${w}`));
 }
 if (process.argv.includes('--check')) {
   console.log(`Validated ${files.length} source SVGs without modifying source files.`);
   process.exit(0);
 }
-console.log(`Delluna V10: ${files.length} source icons, ${seenIds.size} unique IDs, ${Object.keys(tagIndexObject).length} tags, ${Object.keys(categoryIndexObject).length} categories.`);
+console.log(`Delluna V10: ${files.length} source icons in ${familyMap.size} families, ${pointers.size} pointers (${stubCount} ESM stubs), ${seenIds.size} unique IDs, ${Object.keys(tagIndexObject).length} tags, ${Object.keys(categoryIndexObject).length} categories.`);

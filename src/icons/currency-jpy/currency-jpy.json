@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "currency icon", "currency jpy", "currency symbol", "currency-jpy", "currency_jpy", "jpy", "line icon", "outline", "currency jpy variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_465930ca2660477d87cc"},
+    "bold": {"id":"dl_ab2777dd1ed54e08aa89"},
+    "duotone": {"id":"dl_d24ea3abeebc464286f0"},
+    "fill": {"id":"dl_030913e2994c43ddb783"},
+    "light": {"id":"dl_bb0c305be96e4f728859"},
+    "thin": {"id":"dl_f5076995362d46269401"}
+  }
+}

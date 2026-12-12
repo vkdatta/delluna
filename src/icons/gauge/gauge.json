@@ -1,0 +1,12 @@
+{
+  "tags": ["gauge", "gauge icon", "gauge symbol", "line icon", "lucid", "lucid 2 gauge", "lucid icon", "lucid symbol", "lucid-2-gauge", "lucid_2 gauge", "lucid_2_gauge", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_5be1daff9e784a7d8e8f"},
+    "bold": {"id":"dl_e6d8b2f0b4c040ae8fe6"},
+    "duotone": {"id":"dl_9539fd5a981d4907b57a"},
+    "fill": {"id":"dl_71baee47768a4b70a564"},
+    "light": {"id":"dl_2a55aa45c7694720923c"},
+    "thin": {"id":"dl_7a99ca8fcf4d49d29d4d"}
+  }
+}

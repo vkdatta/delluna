@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow circle up", "arrow icon", "arrow symbol", "arrow-circle-up", "arrow_circle_up", "circle", "circle icon", "circle symbol", "direction", "line icon", "navigation arrow", "outline", "pointer", "pointing", "up"],
+  "categories": ["Arrows", "Direction", "Geometry", "Navigation", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_c12e5b3ed3f44690830a"},
+    "bold": {"id":"dl_92fe60d1d1ea4fc1a380"},
+    "duotone": {"id":"dl_f79be3b5a8be4b27b8d0"},
+    "fill": {"id":"dl_45abab00081646289830"},
+    "light": {"id":"dl_1516a03c3259451f9b56"},
+    "thin": {"id":"dl_5c162d3ab97c4f62a821"}
+  }
+}

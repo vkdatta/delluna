@@ -1,0 +1,12 @@
+{
+  "tags": ["bug", "debug", "error", "issue", "line icon", "lucid", "lucid 1 bug", "lucid icon", "lucid symbol", "lucid-1-bug", "lucid_1 bug", "lucid_1_bug", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_bc6eeccfcd784b6283fa"},
+    "bold": {"id":"dl_0caa701d6ccc4188873b"},
+    "duotone": {"id":"dl_0768483c9c6040c2b99f"},
+    "fill": {"id":"dl_330797ef80ad4c6dbbae"},
+    "light": {"id":"dl_99e79f692dcb4860b5af"},
+    "thin": {"id":"dl_6f790d46875e447ca1aa"}
+  }
+}

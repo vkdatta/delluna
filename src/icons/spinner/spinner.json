@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "spinner", "spinner icon", "spinner symbol", "spinner variant 0", "spinner variant 1", "spinner variant 2", "spinner variant 3", "spinner variant 4"],
+  "categories": ["Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_af052e101f8077e866bf"},
+    "bold": {"id":"dl_97fe0cc1d135a05dfdf0"},
+    "duotone": {"id":"dl_cbf5b175bc7329630534"},
+    "fill": {"id":"dl_c31228c11ad453073564"},
+    "light": {"id":"dl_aa3ce15bb59d840b595d"},
+    "thin": {"id":"dl_049afc8d95aaa8f9cdd9"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "seat", "seat icon", "seat symbol", "seat variant 0", "seat variant 1", "seat variant 2", "seat variant 3", "seat variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e4a9c4fa9c1c4901ad42"},
+    "bold": {"id":"dl_b2e8574766165f8dc814"},
+    "duotone": {"id":"dl_0510ed9be60f0754aed5"},
+    "fill": {"id":"dl_0f898d12d19c615f5827"},
+    "light": {"id":"dl_8aad3c969d4184d5eb6b"},
+    "thin": {"id":"dl_ccd80f54a391e6d50d5f"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "slack", "slack icon", "slack logo", "slack symbol", "slack-logo", "slack_logo"],
+  "categories": ["Brands", "Logos", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_688d8cd8039abc2b541a"},
+    "bold": {"id":"dl_44f4cd85e6bf66680962"},
+    "duotone": {"id":"dl_02ed9dc63e699294389c"},
+    "fill": {"id":"dl_5e97c9b4f191940fd28e"},
+    "light": {"id":"dl_3d1a123adca855fc6712"},
+    "thin": {"id":"dl_f16523776cc6a617f0f0"}
+  }
+}

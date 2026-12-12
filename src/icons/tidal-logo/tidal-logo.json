@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "tidal", "tidal icon", "tidal logo", "tidal symbol", "tidal-logo", "tidal_logo"],
+  "categories": ["Brands", "Logos"],
+  "styles": {
+    "normal": {"id":"dl_8960580bc20c676f0feb"},
+    "bold": {"id":"dl_f94dac39a571ea8b80d1"},
+    "duotone": {"id":"dl_925e701fe6e36bba5f27"},
+    "fill": {"id":"dl_efacd44e954e5565f9eb"},
+    "light": {"id":"dl_c0881adc0057fd84e0bd"},
+    "thin": {"id":"dl_0ec6bc6fdb8a13da6798"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["can", "fuel", "gas", "gas can", "gas-can", "gas_can", "line icon", "outline", "petrol", "station"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_309d2f5c26cd4d2da0cd"},
+    "bold": {"id":"dl_92114730ff4b448e8193"},
+    "duotone": {"id":"dl_1e4635c46ab140eda849"},
+    "fill": {"id":"dl_58856f6be85943959581"},
+    "light": {"id":"dl_dd2b5733734d4e16a3bb"},
+    "thin": {"id":"dl_e71cbe5bf6144b7cac7d"}
+  }
+}

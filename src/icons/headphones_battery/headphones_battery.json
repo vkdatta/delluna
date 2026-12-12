@@ -1,0 +1,8 @@
+{
+  "tags": ["battery", "battery icon", "battery symbol", "call", "charge", "contact", "energy", "headphones", "headphones battery", "headphones icon", "headphones symbol", "headphones-battery", "headphones_battery", "level", "line icon", "mobile phone", "outline", "power", "telephone"],
+  "categories": ["Devices", "Mobile", "Power"],
+  "styles": {
+    "normal": {"id":"dl_f237e38cc2a5c037f328"},
+    "fill": {"id":"dl_b06118092d20a8563bda"}
+  }
+}

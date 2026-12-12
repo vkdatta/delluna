@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "bullets", "items", "line icon", "list", "list icon", "list symbol", "outline", "person", "profile", "user", "user icon", "user list", "user symbol", "user-list", "user_list", "view mode"],
+  "categories": ["UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_300694d875625648df68"},
+    "bold": {"id":"dl_b9427cdbe724a5c3f6f9"},
+    "duotone": {"id":"dl_8a9aefceb2d55ba847a2"},
+    "fill": {"id":"dl_e58fc14636f216108c9c"},
+    "light": {"id":"dl_1e1c168024fa94ba26d2"},
+    "thin": {"id":"dl_13df56ed627c1615f087"}
+  }
+}

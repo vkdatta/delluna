@@ -1,0 +1,8 @@
+{
+  "tags": ["connection", "internet", "line icon", "network", "outline", "perm", "perm icon", "perm scan wifi", "perm symbol", "perm-scan-wifi", "perm_scan_wifi", "scan", "scan icon", "scan symbol", "wifi", "wifi icon", "wifi symbol", "wireless"],
+  "categories": ["Devices", "Network"],
+  "styles": {
+    "normal": {"id":"dl_651a3455954dc885b9b8"},
+    "fill": {"id":"dl_ae719e9d3d9c59fb9274"}
+  }
+}

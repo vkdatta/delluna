@@ -1,0 +1,7 @@
+{
+  "tags": ["bar", "battery", "battery 6 bar", "battery 6 bar fill", "battery icon", "battery symbol", "battery-6-bar", "battery-6-bar-fill", "battery_6_bar", "battery_6_bar fill", "charge", "chart", "energy", "filled", "filled icon", "filled version", "graph", "level", "power", "solid fill"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "fill": {"id":"dl_d40cfcb5cde1e916c874"}
+  }
+}

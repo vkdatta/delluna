@@ -1,0 +1,12 @@
+{
+  "tags": ["game", "line icon", "outline", "sport", "volleyball", "volleyball icon", "volleyball symbol", "volleyball variant 0", "volleyball variant 1", "volleyball variant 2"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_03691b0b81d247fd8b83"},
+    "bold": {"id":"dl_9057de4105914526af3d"},
+    "duotone": {"id":"dl_cc17c00e65a876ca390f"},
+    "fill": {"id":"dl_df1cb7dbcdb53e114f9b"},
+    "light": {"id":"dl_9c5d1ef97092d8f3e9d0"},
+    "thin": {"id":"dl_59de5b1389b453d5afaa"}
+  }
+}

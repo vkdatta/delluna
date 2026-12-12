@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "cpp", "document", "file", "file cpp", "file icon", "file symbol", "file-cpp", "file_cpp", "line icon", "outline", "paper"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_a195332a4ccb42d9bb3f"},
+    "bold": {"id":"dl_2f6c12d6d432487d896b"},
+    "duotone": {"id":"dl_18dba5e111f547288670"},
+    "fill": {"id":"dl_dae0b6d34f0c4b43bf54"},
+    "light": {"id":"dl_a93f57c94b3e4e98991c"},
+    "thin": {"id":"dl_2ee5a9219526438e952e"}
+  }
+}

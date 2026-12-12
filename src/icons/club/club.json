@@ -1,0 +1,12 @@
+{
+  "tags": ["club", "club icon", "club symbol", "line icon", "lucid", "lucid 1 club", "lucid icon", "lucid symbol", "lucid-1-club", "lucid_1 club", "lucid_1_club", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_a6e94b4810f4412688d0"},
+    "bold": {"id":"dl_4fb508b131a649eba647"},
+    "duotone": {"id":"dl_2f60de7ab7bf424cb73e"},
+    "fill": {"id":"dl_5b16b75605cd43e79749"},
+    "light": {"id":"dl_b638933abf3e4fed9b73"},
+    "thin": {"id":"dl_d4cb136752b84f76bcf7"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["hexagon", "hexagon icon", "hexagon symbol", "line icon", "lucid", "lucid 2 hexagon", "lucid icon", "lucid symbol", "lucid-2-hexagon", "lucid_2 hexagon", "lucid_2_hexagon", "outline"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_eeb955cfc7274f6ea417"},
+    "bold": {"id":"dl_d8502fe37b664974a28e"},
+    "duotone": {"id":"dl_1af23a74ae9f44ab9d8e"},
+    "fill": {"id":"dl_87992386f1f142139aea"},
+    "light": {"id":"dl_95316994c5764d228420"},
+    "thin": {"id":"dl_74fb8f7fbdf04ccb9861"}
+  }
+}

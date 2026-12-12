@@ -1,0 +1,12 @@
+{
+  "tags": ["alarm", "alarm icon", "alarm symbol", "line icon", "outline", "alarm variant 0", "alarm variant 1", "alarm variant 2", "alarm variant 3", "alarm variant 4"],
+  "categories": ["Scheduling", "Time"],
+  "styles": {
+    "normal": {"id":"dl_8477b5ef4f8f4ca5853a"},
+    "bold": {"id":"dl_a6f4be65b4744914b6bf"},
+    "duotone": {"id":"dl_692cd3eae7814c3e87a1"},
+    "fill": {"id":"dl_cbf73d6f82814a52af18"},
+    "light": {"id":"dl_13ffd4e46006481190e3"},
+    "thin": {"id":"dl_981b92b68ca044b09534"}
+  }
+}

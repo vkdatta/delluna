@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow elbow up left", "arrow icon", "arrow symbol", "arrow-elbow-up-left", "arrow_elbow_up_left", "direction", "elbow", "elbow icon", "elbow symbol", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing", "up"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_91ea48f1e1cf4ea1981c"},
+    "bold": {"id":"dl_16c68b2be6b740b2af9f"},
+    "duotone": {"id":"dl_35df16d18cf74764ac1a"},
+    "fill": {"id":"dl_2b3fdbad991a4fa185f0"},
+    "light": {"id":"dl_5b25a29e6d9e47f48b64"},
+    "thin": {"id":"dl_d1f036782b254ec19333"}
+  }
+}

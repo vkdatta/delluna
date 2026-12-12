@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "mountains", "mountains icon", "mountains symbol", "outline", "mountains variant 0", "mountains variant 1", "mountains variant 2", "mountains variant 3", "mountains variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_213086c249714186904d"},
+    "bold": {"id":"dl_d2c9dee9621249528bab"},
+    "duotone": {"id":"dl_4b1d452ac4174bdeae8c"},
+    "fill": {"id":"dl_31b1222bc78f4452befc"},
+    "light": {"id":"dl_47d743ce875548e19eb7"},
+    "thin": {"id":"dl_9c4dbef3511f46b491dd"}
+  }
+}

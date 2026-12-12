@@ -1,0 +1,12 @@
+{
+  "tags": ["cancel", "closed", "closed icon", "closed symbol", "dismiss", "exit", "eye", "line icon", "lucid", "lucid 2 eye closed", "lucid icon", "lucid symbol", "lucid-2-eye-closed", "lucid_2 eye closed", "lucid_2_eye_closed", "outline", "see", "view", "visibility", "watch"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0d7fd46ed8344c0a87cd"},
+    "bold": {"id":"dl_872aba0139004478a739"},
+    "duotone": {"id":"dl_da3c11bfdea244ba9684"},
+    "fill": {"id":"dl_7d7490a9595043ce8e35"},
+    "light": {"id":"dl_0ec00bf83c5b467fba11"},
+    "thin": {"id":"dl_f1d9fd7230524df189bf"}
+  }
+}

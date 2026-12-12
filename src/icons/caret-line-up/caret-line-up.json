@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "caret", "caret icon", "caret line up", "caret symbol", "caret-line-up", "caret_line_up", "chart", "drive", "graph", "line", "line icon", "line symbol", "outline", "up", "vehicle"],
+  "categories": ["Arrows", "Direction", "Navigation", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_8db12e20069b4124b7cb"},
+    "bold": {"id":"dl_a93ce1f00bf748d9b589"},
+    "duotone": {"id":"dl_f6d2ac1eeff14171b733"},
+    "fill": {"id":"dl_4d594faf9582467c844b"},
+    "light": {"id":"dl_82e73eccf65e48fab5d0"},
+    "thin": {"id":"dl_847a4a56b09f4552a6d9"}
+  }
+}

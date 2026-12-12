@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "shower", "shower icon", "shower symbol", "shower variant 0", "shower variant 1", "shower variant 2", "shower variant 3", "shower variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_4fb8c24ef468a0043e29"},
+    "bold": {"id":"dl_18cd45fe27dcc30af883"},
+    "duotone": {"id":"dl_eb9b88acd0a9d199b430"},
+    "fill": {"id":"dl_175dabf8bc4569a54e80"},
+    "light": {"id":"dl_ab0b40d1a11be1e58bd6"},
+    "thin": {"id":"dl_10821749a45e22134cae"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "tags": ["connection", "device", "device icon", "device symbol", "internet", "line icon", "network", "outline", "wifi", "wifi device", "wifi icon", "wifi symbol", "wifi-device", "wifi_device", "wireless"],
+  "categories": ["Devices", "Network"],
+  "styles": {
+    "normal": {"id":"dl_3002baa4ee7ffda943c0"},
+    "fill": {"id":"dl_eab54779da62b9d7f0e1"}
+  }
+}

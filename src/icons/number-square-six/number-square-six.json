@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "number", "number icon", "number square six", "number symbol", "number-square-six", "number_square_six", "outline", "six", "square", "square icon", "square symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_bc5d9bafc5a549abbdd7"},
+    "bold": {"id":"dl_52ba211dff7a433a93b6"},
+    "duotone": {"id":"dl_c6f3119cb1984b03828d"},
+    "fill": {"id":"dl_55d75b34255b41aea38f"},
+    "light": {"id":"dl_b247cad2971e44a6aeca"},
+    "thin": {"id":"dl_6e141e388ee34bce9151"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "appointment", "calendar", "calendar icon", "calendar plus", "calendar symbol", "calendar-plus", "calendar_plus", "create", "date", "event", "increase", "line icon", "new", "outline", "plus", "plus icon", "plus symbol", "schedule"],
+  "categories": ["Actions", "Scheduling", "Time", "UI"],
+  "styles": {
+    "normal": {"id":"dl_08055d559c574cdf804f"},
+    "bold": {"id":"dl_56a20235b9214ba7b947"},
+    "duotone": {"id":"dl_9bc72c66946747f7adf5"},
+    "fill": {"id":"dl_ba102680c8f244a88aee"},
+    "light": {"id":"dl_3d5a4e7f02fc4c03acdd"},
+    "thin": {"id":"dl_c5846d9510da4ecfb3cd"}
+  }
+}

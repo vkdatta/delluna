@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "umbrella", "umbrella icon", "umbrella symbol", "umbrella variant 0", "umbrella variant 1", "umbrella variant 2", "umbrella variant 3", "umbrella variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_267cc0ff6bca438eb6ef"},
+    "bold": {"id":"dl_5b6ffad2f4c0f689c355"},
+    "duotone": {"id":"dl_75b3558b92dd2f1b9556"},
+    "fill": {"id":"dl_0a11a9bb4018017ab360"},
+    "light": {"id":"dl_786936801a7d23a99e61"},
+    "thin": {"id":"dl_62bf3ae9bde393693b58"}
+  }
+}

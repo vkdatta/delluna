@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "cards", "cards icon", "cards symbol", "drive", "line icon", "outline", "vehicle", "cards variant 0"],
+  "categories": ["Finance", "Shopping", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_e377d5c2e033416285e0"},
+    "bold": {"id":"dl_2926dd68739d4d39991a"},
+    "duotone": {"id":"dl_05afc6e139e246af8d14"},
+    "fill": {"id":"dl_46bbc2d577914274a0d2"},
+    "light": {"id":"dl_0189d7aea1184414ae85"},
+    "thin": {"id":"dl_c8964df062e7431a9dda"}
+  }
+}

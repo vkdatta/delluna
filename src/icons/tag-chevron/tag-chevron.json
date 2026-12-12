@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "chevron", "chevron icon", "chevron symbol", "collapse", "direction", "expand", "line icon", "outline", "tag", "tag chevron", "tag-chevron", "tag_chevron"],
+  "categories": ["Arrows", "Commerce", "Navigation", "Shopping"],
+  "styles": {
+    "normal": {"id":"dl_de43fd43d757a5c4b499"},
+    "bold": {"id":"dl_566e07e5e8cb54c0edae"},
+    "duotone": {"id":"dl_6cec7a826ea54991219f"},
+    "fill": {"id":"dl_44df83c5e5abd34800e1"},
+    "light": {"id":"dl_4811d1e24c6d4e50fca7"},
+    "thin": {"id":"dl_97318784866267ade6fe"}
+  }
+}

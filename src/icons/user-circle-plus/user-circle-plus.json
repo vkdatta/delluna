@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "add", "avatar", "circle", "circle icon", "circle symbol", "create", "increase", "line icon", "new", "outline", "person", "plus", "plus icon", "plus symbol", "profile", "user", "user circle plus", "user icon", "user symbol", "user-circle-plus", "user_circle_plus"],
+  "categories": ["Actions", "Geometry", "Shapes", "UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_1fcb54537a193245e362"},
+    "bold": {"id":"dl_6531cdf72b9fcafbde9b"},
+    "duotone": {"id":"dl_291d174a8bd05dfafe18"},
+    "fill": {"id":"dl_61b4d0106c6d8d5a1fb5"},
+    "light": {"id":"dl_2990611d173605cb933a"},
+    "thin": {"id":"dl_2ec056f30d7247e49f96"}
+  }
+}

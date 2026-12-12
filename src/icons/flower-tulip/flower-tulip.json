@@ -1,0 +1,12 @@
+{
+  "tags": ["flower", "flower icon", "flower symbol", "flower tulip", "flower-tulip", "flower_tulip", "line icon", "outline", "tulip", "tulip icon", "tulip symbol"],
+  "categories": ["Nature", "Plants"],
+  "styles": {
+    "normal": {"id":"dl_a1c7bae40b6c484cb9cc"},
+    "bold": {"id":"dl_674ff148b8b54a0da87b"},
+    "duotone": {"id":"dl_aaa66fc90e8645a09625"},
+    "fill": {"id":"dl_26eb6308c14f4683a24d"},
+    "light": {"id":"dl_6b6838fc1cdd4c8da851"},
+    "thin": {"id":"dl_f5df8b11cf1044cdb648"}
+  }
+}

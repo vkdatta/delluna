@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "trademark", "trademark icon", "trademark symbol", "trademark variant 0", "trademark variant 1", "trademark variant 2", "trademark variant 3", "trademark variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_20bcc7eafeb137c7d8b7"},
+    "bold": {"id":"dl_868701846ba15aaf3823"},
+    "duotone": {"id":"dl_b7432694efeb7131a792"},
+    "fill": {"id":"dl_5b5c1268114d81d0a033"},
+    "light": {"id":"dl_b44a0c19014f17806be5"},
+    "thin": {"id":"dl_8b9594ffb450ecb491c7"}
+  }
+}

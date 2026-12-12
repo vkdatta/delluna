@@ -1,0 +1,12 @@
+{
+  "tags": ["compass", "compass icon", "compass rose", "compass symbol", "compass-rose", "compass_rose", "line icon", "outline", "rose", "rose icon", "rose symbol"],
+  "categories": ["Media", "Navigation", "Transport", "Video"],
+  "styles": {
+    "normal": {"id":"dl_783b3049a1d44df49b34"},
+    "bold": {"id":"dl_e1f8e451a4bf4e3f9677"},
+    "duotone": {"id":"dl_7daf52205b9b48a5ae70"},
+    "fill": {"id":"dl_750a1e88a3384851864c"},
+    "light": {"id":"dl_15c7a4ea74fd4f7bbb8d"},
+    "thin": {"id":"dl_b25d727c7b5b4011bd91"}
+  }
+}

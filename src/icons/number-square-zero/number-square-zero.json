@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "number", "number icon", "number square zero", "number symbol", "number-square-zero", "number_square_zero", "outline", "square", "square icon", "square symbol", "zero", "zero icon", "zero symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_83593af9208d41a19728"},
+    "bold": {"id":"dl_359b08f33ca148258d8a"},
+    "duotone": {"id":"dl_fa7397f26b2a403eb74d"},
+    "fill": {"id":"dl_ef07fa353c7e471bacc6"},
+    "light": {"id":"dl_8ece224898304ecbbaa6"},
+    "thin": {"id":"dl_059205b5984c454e9df3"}
+  }
+}

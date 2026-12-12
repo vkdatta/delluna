@@ -1,0 +1,12 @@
+{
+  "tags": ["bank", "bank icon", "bank symbol", "line icon", "outline", "bank variant 0", "bank variant 1", "bank variant 2", "bank variant 3", "bank variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_8c8f39448b9d497dbb06"},
+    "bold": {"id":"dl_3ec2c8f1d6fe4044a58c"},
+    "duotone": {"id":"dl_8dfd66391fea47b6b8cf"},
+    "fill": {"id":"dl_405aad449f50486f8a02"},
+    "light": {"id":"dl_982f693de0aa4144981f"},
+    "thin": {"id":"dl_d827fb3ba9ab4b61bae1"}
+  }
+}

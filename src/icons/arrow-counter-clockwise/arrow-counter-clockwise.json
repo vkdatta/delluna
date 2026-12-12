@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow counter clockwise", "arrow icon", "arrow symbol", "arrow-counter-clockwise", "arrow_counter_clockwise", "clockwise", "clockwise icon", "clockwise symbol", "counter", "counter icon", "counter symbol", "direction", "hour", "line icon", "navigation arrow", "outline", "padlock", "pointer", "pointing", "protected", "schedule", "secure", "security", "time", "watch"],
+  "categories": ["Arrows", "Media", "Navigation", "Scheduling", "Security"],
+  "styles": {
+    "normal": {"id":"dl_24e97a7fd39945cba46c"},
+    "bold": {"id":"dl_a941cf36d1c84a429670"},
+    "duotone": {"id":"dl_5ce5f8a56e084fae9f1a"},
+    "fill": {"id":"dl_81fc4856073e4feb89b0"},
+    "light": {"id":"dl_2563cc043f7c48d7b213"},
+    "thin": {"id":"dl_0aa7794e7f2744c88d4b"}
+  }
+}

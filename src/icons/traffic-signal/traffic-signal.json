@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "signal", "signal icon", "signal symbol", "traffic", "traffic icon", "traffic signal", "traffic symbol", "traffic-signal", "traffic_signal"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_77e032510d90701f016d"},
+    "bold": {"id":"dl_a883ff99df5a303a3f7b"},
+    "duotone": {"id":"dl_9ab14572c1c0170c50ac"},
+    "fill": {"id":"dl_f210a013ebd9a08abeee"},
+    "light": {"id":"dl_b599a958a1d8af3f3f16"},
+    "thin": {"id":"dl_23c15259621295fbae96"}
+  }
+}

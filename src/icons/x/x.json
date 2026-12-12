@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "x variant 0", "x variant 1", "x variant 2", "x variant 3", "x variant 4", "x variant 5", "x variant 6", "x variant 7"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b381d6b75a2d10470864"},
+    "bold": {"id":"dl_0540d2da26786e755469"},
+    "duotone": {"id":"dl_fa1dfe629cb77a43bf74"},
+    "fill": {"id":"dl_2717713d39ae01a7f782"},
+    "light": {"id":"dl_dd0c3f7c68db5294ffa9"},
+    "thin": {"id":"dl_3ecd4b33fe8b356a18ed"}
+  }
+}

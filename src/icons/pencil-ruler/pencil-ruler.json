@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 pencil ruler", "lucid icon", "lucid symbol", "lucid-3-pencil-ruler", "lucid_3 pencil ruler", "lucid_3_pencil_ruler", "outline", "pencil", "pencil icon", "pencil symbol", "ruler", "ruler icon", "ruler symbol"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_82611782319b4b059fe3"},
+    "bold": {"id":"dl_92a6706751474439acc5"},
+    "duotone": {"id":"dl_1495596624cf40eca01d"},
+    "fill": {"id":"dl_40784b93aa984416a4db"},
+    "light": {"id":"dl_f349082b90684d7088c7"},
+    "thin": {"id":"dl_5f66c903bd064a0ebd9b"}
+  }
+}

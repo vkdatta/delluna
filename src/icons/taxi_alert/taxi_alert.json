@@ -1,0 +1,8 @@
+{
+  "tags": ["alert", "alert icon", "alert symbol", "cab", "line icon", "outline", "ride", "taxi", "taxi alert", "taxi icon", "taxi symbol", "taxi-alert", "taxi_alert", "transport"],
+  "categories": ["Notifications", "Transport", "UI", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_1af023bff5e65a018db3"},
+    "fill": {"id":"dl_3da5035b83ea58202fdd"}
+  }
+}

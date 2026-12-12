@@ -1,0 +1,8 @@
+{
+  "tags": ["call", "contact", "line icon", "locked", "locked icon", "locked symbol", "mobile phone", "outline", "padlock", "phone", "phone icon", "phone locked", "phone symbol", "phone-locked", "phone_locked", "protected", "secure", "security", "telephone"],
+  "categories": ["Devices", "Media", "Mobile", "Security", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3270883ceb81d794b78f"},
+    "fill": {"id":"dl_cca45976fe6d0f0eb2ad"}
+  }
+}

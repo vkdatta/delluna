@@ -1,0 +1,12 @@
+{
+  "tags": ["conversation", "discuss", "line icon", "logo", "logo icon", "logo symbol", "message", "outline", "talk", "wechat", "wechat icon", "wechat logo", "wechat symbol", "wechat-logo", "wechat_logo"],
+  "categories": ["Brands", "Communication", "Logos", "UI"],
+  "styles": {
+    "normal": {"id":"dl_2d4fc91a5b7f3e524bb1"},
+    "bold": {"id":"dl_75c09216f58a32f5f291"},
+    "duotone": {"id":"dl_236983959a1e2461a0cd"},
+    "fill": {"id":"dl_59403752ba9dceee1296"},
+    "light": {"id":"dl_f89e91b570b8f8efb041"},
+    "thin": {"id":"dl_404a6a51b7f427b0234a"}
+  }
+}

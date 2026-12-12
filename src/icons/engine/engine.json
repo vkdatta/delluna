@@ -1,0 +1,12 @@
+{
+  "tags": ["engine", "engine icon", "engine symbol", "line icon", "lucid", "lucid 2 engine", "lucid icon", "lucid symbol", "lucid-2-engine", "lucid_2 engine", "lucid_2_engine", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b228840a3f5e4bcf9892"},
+    "bold": {"id":"dl_de9ada43448740bfaf29"},
+    "duotone": {"id":"dl_4d3729705c5940cdaad5"},
+    "fill": {"id":"dl_fa7090198ae84fa5b873"},
+    "light": {"id":"dl_bf235ca793bc46f2ad38"},
+    "thin": {"id":"dl_a9a490150f194727b7c2"}
+  }
+}

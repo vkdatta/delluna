@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "three", "three icon", "three symbol", "vector icon", "vector symbol", "vector three", "vector-three", "vector_three"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_246d67292d80c6033051"},
+    "bold": {"id":"dl_aead03f4182da701ebe5"},
+    "duotone": {"id":"dl_acec3f773fbfd85cee2a"},
+    "fill": {"id":"dl_7f24907c45dfa575b880"},
+    "light": {"id":"dl_520022e74e279645c673"},
+    "thin": {"id":"dl_ccb4306d9e5a17c1c2f5"}
+  }
+}

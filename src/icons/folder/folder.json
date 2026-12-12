@@ -1,0 +1,12 @@
+{
+  "tags": ["directory", "files", "folder", "folder icon", "folder symbol", "line icon", "organize", "outline", "folder variant 0", "folder variant 1"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_18305818779e2027e38c"},
+    "bold": {"id":"dl_cec3d4e41261436f9d7d"},
+    "duotone": {"id":"dl_e8c20b74a6aa41158d05"},
+    "fill": {"id":"dl_49020dd03fe14d9d9d3b"},
+    "light": {"id":"dl_8fec3c7e89a1430ca4cf"},
+    "thin": {"id":"dl_b588840c96914f31abab"}
+  }
+}

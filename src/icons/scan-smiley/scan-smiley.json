@@ -1,0 +1,12 @@
+{
+  "tags": ["emoji", "emotion", "face", "happy", "line icon", "outline", "scan", "scan icon", "scan smiley", "scan symbol", "scan-smiley", "scan_smiley", "smiley", "smiley icon", "smiley symbol"],
+  "categories": ["Emoji", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_e9baf031d3cd778d96b9"},
+    "bold": {"id":"dl_0f2763f47732a306cc48"},
+    "duotone": {"id":"dl_ae7df89dcd38bc92b3aa"},
+    "fill": {"id":"dl_1509074e01ebb6cbffa0"},
+    "light": {"id":"dl_358c3dbd3c5bcba5ec20"},
+    "thin": {"id":"dl_17da79fdd684d1faa65c"}
+  }
+}

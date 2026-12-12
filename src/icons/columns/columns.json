@@ -1,0 +1,12 @@
+{
+  "tags": ["columns", "columns icon", "columns symbol", "line icon", "outline", "columns variant 0", "columns variant 1", "columns variant 2", "columns variant 3", "columns variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1a31197674584a16ab0d"},
+    "bold": {"id":"dl_3bed56803bfa435a8cc9"},
+    "duotone": {"id":"dl_d5c97f9f11ec443184f8"},
+    "fill": {"id":"dl_32d8161945d54656bbfc"},
+    "light": {"id":"dl_ef6ba0272cb048d59f4b"},
+    "thin": {"id":"dl_d4d44401ff214b5eaf37"}
+  }
+}

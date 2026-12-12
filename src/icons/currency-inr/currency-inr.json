@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "currency icon", "currency inr", "currency symbol", "currency-inr", "currency_inr", "inr", "line icon", "outline", "currency inr variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1e84d7eb16424d7a956e"},
+    "bold": {"id":"dl_2af8333488634982baf3"},
+    "duotone": {"id":"dl_b136d93c80254faa82a6"},
+    "fill": {"id":"dl_89b0194a2e5e4e97959d"},
+    "light": {"id":"dl_7134a856286143f79f7f"},
+    "thin": {"id":"dl_20213b4a217140b58cc7"}
+  }
+}

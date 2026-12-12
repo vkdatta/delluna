@@ -1,0 +1,12 @@
+{
+  "tags": ["about", "details", "help", "info", "info icon", "info symbol", "information", "line icon", "outline", "info variant 0"],
+  "categories": ["Alerts", "UI"],
+  "styles": {
+    "normal": {"id":"dl_308523e5cf143553e4fb"},
+    "bold": {"id":"dl_5ee9aa97abfa4514aa59"},
+    "duotone": {"id":"dl_e79bd17c2ab442eb826f"},
+    "fill": {"id":"dl_29d29a860c0d4cebaab4"},
+    "light": {"id":"dl_10b85caa0b3647088b62"},
+    "thin": {"id":"dl_5a6127fa4b7c40e0b0fe"}
+  }
+}

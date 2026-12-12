@@ -1,0 +1,12 @@
+{
+  "tags": ["emoji", "emotion", "face", "line icon", "mask", "mask icon", "mask sad", "mask symbol", "mask-sad", "mask_sad", "outline", "sad", "unhappy"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_f9ce8cde71664547bec3"},
+    "bold": {"id":"dl_1060a7db79d041d1bd23"},
+    "duotone": {"id":"dl_9c3bb235682348f3a54e"},
+    "fill": {"id":"dl_9687797b8a1346efa1a8"},
+    "light": {"id":"dl_edfcc3d7460e438fa6bb"},
+    "thin": {"id":"dl_a70a322240ba48c7936b"}
+  }
+}

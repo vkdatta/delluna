@@ -1,0 +1,12 @@
+{
+  "tags": ["chalkboard", "chalkboard icon", "chalkboard symbol", "line icon", "outline", "chalkboard variant 0", "chalkboard variant 1", "chalkboard variant 2", "chalkboard variant 3", "chalkboard variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_30acef9aed3248139e71"},
+    "bold": {"id":"dl_fa23dc4e5cd74333b5a0"},
+    "duotone": {"id":"dl_ee36ceda7f324ac2ab26"},
+    "fill": {"id":"dl_8fcfd7c269214d799542"},
+    "light": {"id":"dl_07e10d6d1cfd4e31a74b"},
+    "thin": {"id":"dl_9e1500d3f1964afdbb06"}
+  }
+}

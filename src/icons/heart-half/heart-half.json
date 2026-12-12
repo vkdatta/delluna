@@ -1,0 +1,12 @@
+{
+  "tags": ["favorite", "favourite", "half", "half icon", "half symbol", "heart", "heart half", "heart icon", "heart symbol", "heart-half", "heart_half", "like", "line icon", "love", "outline"],
+  "categories": ["Health", "Medical"],
+  "styles": {
+    "normal": {"id":"dl_af454886685545ef9313"},
+    "bold": {"id":"dl_af84151d31c14ced8765"},
+    "duotone": {"id":"dl_b321d81119844a57a5a1"},
+    "fill": {"id":"dl_44b0ec5bdb3e4513a14d"},
+    "light": {"id":"dl_e067b54456d946199150"},
+    "thin": {"id":"dl_23a6719c9d6d4609a9e6"}
+  }
+}

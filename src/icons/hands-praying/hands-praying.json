@@ -1,0 +1,12 @@
+{
+  "tags": ["balance", "hands", "hands icon", "hands praying", "hands symbol", "hands-praying", "hands_praying", "line icon", "outline", "praying", "praying icon", "praying symbol", "tao", "yang"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_4f0349bf116f49ca98ed"},
+    "bold": {"id":"dl_399890946537422aaa68"},
+    "duotone": {"id":"dl_3bda0eb30baa4e49a4d8"},
+    "fill": {"id":"dl_9f1f4befa7aa4cf09717"},
+    "light": {"id":"dl_c921d04478d146f88f07"},
+    "thin": {"id":"dl_583220ff35b445558afe"}
+  }
+}

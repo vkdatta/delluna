@@ -1,0 +1,12 @@
+{
+  "tags": ["guitar", "guitar icon", "guitar symbol", "line icon", "lucid", "lucid 2 guitar", "lucid icon", "lucid symbol", "lucid-2-guitar", "lucid_2 guitar", "lucid_2_guitar", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_63c8daf2b0bf479484ab"},
+    "bold": {"id":"dl_b30db119a1114f5384cc"},
+    "duotone": {"id":"dl_22fce0380f774373b77e"},
+    "fill": {"id":"dl_7084c5a0b58f43e98539"},
+    "light": {"id":"dl_f341b97548c6438ba3a5"},
+    "thin": {"id":"dl_cb9c76ad17614b639d7b"}
+  }
+}

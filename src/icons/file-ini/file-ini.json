@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "document", "file", "file icon", "file ini", "file symbol", "file-ini", "file_ini", "ini", "line icon", "outline", "paper"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_9474ce6ec30b4b688e66"},
+    "bold": {"id":"dl_51352d07ac26499188ca"},
+    "duotone": {"id":"dl_87b7c59adc9d40c6a95b"},
+    "fill": {"id":"dl_92628173f15d471ebe9f"},
+    "light": {"id":"dl_d2d867c741a84ef1a08a"},
+    "thin": {"id":"dl_fd66f614afb644e2ba56"}
+  }
+}

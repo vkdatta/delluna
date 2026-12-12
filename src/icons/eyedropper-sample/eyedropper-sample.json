@@ -1,0 +1,12 @@
+{
+  "tags": ["eyedropper", "eyedropper icon", "eyedropper sample", "eyedropper symbol", "eyedropper-sample", "eyedropper_sample", "line icon", "outline", "sample", "sample icon", "sample symbol", "see", "view", "visibility", "watch"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_c3cfcf647b9442c0a786"},
+    "bold": {"id":"dl_daae982cf1144a7fa173"},
+    "duotone": {"id":"dl_de31d2ae710f47aa95a6"},
+    "fill": {"id":"dl_c619eaa41c7a4b9cb41c"},
+    "light": {"id":"dl_9fc75366a5094f8baa34"},
+    "thin": {"id":"dl_ecbee96e88f949a4a16b"}
+  }
+}

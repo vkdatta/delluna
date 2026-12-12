@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "line icon", "marker", "marker circle", "marker icon", "marker symbol", "marker-circle", "marker_circle", "outline"],
+  "categories": ["Geometry", "Media", "Shapes", "Video"],
+  "styles": {
+    "normal": {"id":"dl_97f0c86f8b87483a9a1b"},
+    "bold": {"id":"dl_74b47458dd6f43a590f0"},
+    "duotone": {"id":"dl_17ef8c80d31c42f1b2f8"},
+    "fill": {"id":"dl_2585452e5f3f4532bb38"},
+    "light": {"id":"dl_d31072c370da41f6bb31"},
+    "thin": {"id":"dl_abc30b4a152d4de18ad0"}
+  }
+}

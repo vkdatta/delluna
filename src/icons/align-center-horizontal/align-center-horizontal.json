@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align center horizontal", "align icon", "align symbol", "align-center-horizontal", "align_center_horizontal", "center", "center icon", "center symbol", "horizontal", "horizontal icon", "horizontal symbol", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e2fb9bd5dac94eddb2e9"},
+    "bold": {"id":"dl_e8abe797c4ba433cb943"},
+    "duotone": {"id":"dl_343dd757691b4a0a8508"},
+    "fill": {"id":"dl_b43320f4da8142ca9493"},
+    "light": {"id":"dl_1033c33f1e434927bcdd"},
+    "thin": {"id":"dl_50e921f2747d41969f4e"}
+  }
+}

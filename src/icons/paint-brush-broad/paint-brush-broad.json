@@ -1,0 +1,12 @@
+{
+  "tags": ["broad", "broad icon", "broad symbol", "brush", "brush icon", "brush symbol", "line icon", "outline", "paint", "paint brush broad", "paint icon", "paint symbol", "paint-brush-broad", "paint_brush_broad"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9a22037aa7d84afb8ebe"},
+    "bold": {"id":"dl_2e77d5027b7f43bcbdfa"},
+    "duotone": {"id":"dl_edde7471edb14cfb9e2a"},
+    "fill": {"id":"dl_0542f182a1174f2fae0c"},
+    "light": {"id":"dl_454b50fe74694e4c8d0e"},
+    "thin": {"id":"dl_d7aade96d3e04675b181"}
+  }
+}

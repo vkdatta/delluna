@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "person", "person icon", "person simple snowboard", "person symbol", "person-simple-snowboard", "person_simple_snowboard", "simple", "simple icon", "simple symbol", "snowboard", "snowboard icon", "snowboard symbol"],
+  "categories": ["Media", "Nature", "UI", "Users", "Video"],
+  "styles": {
+    "normal": {"id":"dl_8bdcf1f49b1d42f39b4a"},
+    "bold": {"id":"dl_a73a4a73c62f4a4dba68"},
+    "duotone": {"id":"dl_6569a44512fa4e968a1d"},
+    "fill": {"id":"dl_42970ed39dbf492192d0"},
+    "light": {"id":"dl_167275694684439fb854"},
+    "thin": {"id":"dl_efcd7d40fe7c48f398c1"}
+  }
+}

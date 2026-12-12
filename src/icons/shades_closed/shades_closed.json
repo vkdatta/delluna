@@ -1,0 +1,8 @@
+{
+  "tags": ["cancel", "closed", "closed icon", "closed symbol", "dismiss", "exit", "line icon", "outline", "shades", "shades closed", "shades icon", "shades symbol", "shades-closed", "shades_closed"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_1a1d9f9051005804cdb8"},
+    "fill": {"id":"dl_b7311998cd63b6f074dc"}
+  }
+}

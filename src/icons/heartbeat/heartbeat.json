@@ -1,0 +1,12 @@
+{
+  "tags": ["favorite", "favourite", "heartbeat", "heartbeat icon", "heartbeat symbol", "like", "line icon", "love", "outline", "heartbeat variant 0"],
+  "categories": ["Health", "Medical"],
+  "styles": {
+    "normal": {"id":"dl_6ce9a2f7c746487aa5f8"},
+    "bold": {"id":"dl_79e04e960a3e4da9b11b"},
+    "duotone": {"id":"dl_8cd1dea33c1348e5b32c"},
+    "fill": {"id":"dl_4b5218f0a90f4350a969"},
+    "light": {"id":"dl_a45d6bf403004922843c"},
+    "thin": {"id":"dl_ae5e619b6b0a4cacb36e"}
+  }
+}

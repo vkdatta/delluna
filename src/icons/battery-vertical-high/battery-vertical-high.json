@@ -1,0 +1,12 @@
+{
+  "tags": ["battery", "battery icon", "battery symbol", "battery vertical high", "battery-vertical-high", "battery_vertical_high", "charge", "energy", "high", "high icon", "high symbol", "level", "line icon", "outline", "power", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "normal": {"id":"dl_6d61066b8d534f1e9955"},
+    "bold": {"id":"dl_c072bf757dcb481c9e0d"},
+    "duotone": {"id":"dl_e57ef3c6e12040338720"},
+    "fill": {"id":"dl_d72f00cd111a44f2a515"},
+    "light": {"id":"dl_1be1a391a1464e2ebff4"},
+    "thin": {"id":"dl_49af5d19c95d4508974d"}
+  }
+}

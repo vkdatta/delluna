@@ -1,0 +1,12 @@
+{
+  "tags": ["lifebuoy", "lifebuoy icon", "lifebuoy symbol", "line icon", "outline", "lifebuoy variant 0", "lifebuoy variant 1", "lifebuoy variant 2", "lifebuoy variant 3", "lifebuoy variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3e78961076c048a28390"},
+    "bold": {"id":"dl_bbbb5828cff5450383fd"},
+    "duotone": {"id":"dl_5d77ea680d2e45f99038"},
+    "fill": {"id":"dl_411630075ce54c878df6"},
+    "light": {"id":"dl_5ce75da68fe242f0b13b"},
+    "thin": {"id":"dl_7bb01f1a43414ad89ff9"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["horizontal", "horizontal icon", "horizontal symbol", "line icon", "outline", "split", "split horizontal", "split icon", "split symbol", "split-horizontal", "split_horizontal"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_de964bc26adcb75c78c3"},
+    "bold": {"id":"dl_d026e0e569317893fb47"},
+    "duotone": {"id":"dl_a6f3b1ed385d6aa3d669"},
+    "fill": {"id":"dl_d3efebdcec06e50f5c13"},
+    "light": {"id":"dl_1e7da4d8e184054e22c7"},
+    "thin": {"id":"dl_9868c1db28a758542a3d"}
+  }
+}

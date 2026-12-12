@@ -1,0 +1,12 @@
+{
+  "tags": ["camera", "camera icon", "camera symbol", "capture", "clip", "film", "line icon", "movie", "outline", "photo", "photography", "recording", "snapshot", "video", "video camera", "video icon", "video symbol", "video-camera", "video_camera"],
+  "categories": ["Media", "Photography", "Video"],
+  "styles": {
+    "normal": {"id":"dl_be2a79f4d1555e299e9b"},
+    "bold": {"id":"dl_a5fdee9cb9b3520dde86"},
+    "duotone": {"id":"dl_8fd8c40dc8059fa3efbd"},
+    "fill": {"id":"dl_be51377118d36b51c5e5"},
+    "light": {"id":"dl_e933658bd18f8a8cf757"},
+    "thin": {"id":"dl_c7930f1e7fda953d3c56"}
+  }
+}

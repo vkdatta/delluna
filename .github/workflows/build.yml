@@ -17,12 +17,14 @@ jobs:
         with:
           node-version: 20
       - run: npm test
+      # npm run build runs tooling/organise.sh first: it groups src/icons into family
+      # folders, merges metadata and normalises pointers.jsonl, then builds registry + dist.
       - run: npm run build
       - run: npm run validate
-      - name: Commit generated distribution
+      - name: Commit organised source and generated distribution
         run: |
           git config user.name "Delluna Builder"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add registry dist
-          git diff --cached --quiet || git commit -m "build: update Delluna generated artifacts [skip ci]"
+          git add src pointers.jsonl registry dist
+          git diff --cached --quiet || git commit -m "build: organise src and update Delluna generated artifacts [skip ci]"
           git push

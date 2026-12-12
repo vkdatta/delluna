@@ -1,0 +1,12 @@
+{
+  "tags": ["kanban", "kanban icon", "kanban symbol", "line icon", "outline", "kanban variant 0", "kanban variant 1", "kanban variant 2", "kanban variant 3", "kanban variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_b1495dad71694376b3d2"},
+    "bold": {"id":"dl_11d2754d038e461cb9b5"},
+    "duotone": {"id":"dl_2cddec4b16c749718f97"},
+    "fill": {"id":"dl_86d17025b72241649814"},
+    "light": {"id":"dl_00a09b9dd60a4c5db533"},
+    "thin": {"id":"dl_32e8cf52a8764dd4a209"}
+  }
+}

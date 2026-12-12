@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "placeholder", "placeholder icon", "placeholder symbol", "placeholder variant 0", "placeholder variant 1", "placeholder variant 2", "placeholder variant 3", "placeholder variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_5f2ce84ad16e419da8ea"},
+    "bold": {"id":"dl_ca252ce5880b447a8b96"},
+    "duotone": {"id":"dl_10dc46564cda40b1aa36"},
+    "fill": {"id":"dl_a1cfe2f71b4d48309253"},
+    "light": {"id":"dl_dce60049ae874a5693cf"},
+    "thin": {"id":"dl_68cfa4216a454f67bf90"}
+  }
+}

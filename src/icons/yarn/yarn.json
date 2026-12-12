@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "yarn", "yarn icon", "yarn symbol", "yarn variant 0", "yarn variant 1", "yarn variant 2", "yarn variant 3", "yarn variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_454b6f9cccf54a9eb9ca"},
+    "bold": {"id":"dl_588955b1c203d4610f15"},
+    "duotone": {"id":"dl_8ede964ba52c9168789b"},
+    "fill": {"id":"dl_c0f93fceabebd7155d00"},
+    "light": {"id":"dl_c319e2ef1fdfb1eab956"},
+    "thin": {"id":"dl_d01bcca6fe48e806e47e"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 shapes", "lucid icon", "lucid symbol", "lucid-3-shapes", "lucid_3 shapes", "lucid_3_shapes", "outline", "shapes", "shapes icon", "shapes symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_8fccafaf263e49379859"},
+    "bold": {"id":"dl_d3e4de287e9c0df4ff62"},
+    "duotone": {"id":"dl_7bbede9a813ed9f59f53"},
+    "fill": {"id":"dl_64db647482d4c9901839"},
+    "light": {"id":"dl_9458a07bdc6e7be58203"},
+    "thin": {"id":"dl_306ecefb9fd779cbc4c0"}
+  }
+}

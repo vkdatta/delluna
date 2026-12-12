@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "pentagram", "pentagram icon", "pentagram symbol", "pentagram variant 0", "pentagram variant 1", "pentagram variant 2", "pentagram variant 3", "pentagram variant 4"],
+  "categories": ["Commerce", "Shopping"],
+  "styles": {
+    "normal": {"id":"dl_6c606004cefc4d9092cb"},
+    "bold": {"id":"dl_5661f6563c3245bf8cd0"},
+    "duotone": {"id":"dl_ce6e788289a649b6af12"},
+    "fill": {"id":"dl_50716e029be74916a72a"},
+    "light": {"id":"dl_5f84ed05208a41d498ae"},
+    "thin": {"id":"dl_05f2926bfb644c6da49a"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["disk", "disk icon", "disk symbol", "floppy", "floppy disk", "floppy icon", "floppy symbol", "floppy-disk", "floppy_disk", "line icon", "outline"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_39fde0b952814fb0880d"},
+    "bold": {"id":"dl_3459783772d84e2ca811"},
+    "duotone": {"id":"dl_af13cb0211b4481594bd"},
+    "fill": {"id":"dl_6319b542b6e945bc9976"},
+    "light": {"id":"dl_e4d79cf716a74462937c"},
+    "thin": {"id":"dl_b5ab5936bafe4d768133"}
+  }
+}

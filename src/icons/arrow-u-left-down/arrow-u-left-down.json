@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow symbol", "arrow u left down", "arrow-u-left-down", "arrow_u_left_down", "direction", "down", "down icon", "down symbol", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_464b328dedc947f19e21"},
+    "bold": {"id":"dl_a0a625318373425c9e71"},
+    "duotone": {"id":"dl_823a0f3ac8e34e78bdcd"},
+    "fill": {"id":"dl_addb7e09bcc64bcea7ab"},
+    "light": {"id":"dl_c51b41f6dbf24809b022"},
+    "thin": {"id":"dl_97b3154b3bd1496fbf33"}
+  }
+}

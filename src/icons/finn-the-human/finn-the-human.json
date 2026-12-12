@@ -1,0 +1,12 @@
+{
+  "tags": ["adult", "finn", "finn icon", "finn symbol", "finn the human", "finn-the-human", "finn_the_human", "human", "human icon", "human symbol", "line icon", "male", "outline", "person", "the"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9d23827e48b54bb1b5e8"},
+    "bold": {"id":"dl_63ce9c51e2114c32a6a3"},
+    "duotone": {"id":"dl_ffaaafdf707c466fbb37"},
+    "fill": {"id":"dl_8f15478f866d421c9bfa"},
+    "light": {"id":"dl_0b8a01942fa04aea8971"},
+    "thin": {"id":"dl_efcdad03fa9a4cd688c0"}
+  }
+}

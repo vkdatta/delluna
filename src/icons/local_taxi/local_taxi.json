@@ -1,0 +1,8 @@
+{
+  "tags": ["cab", "line icon", "local", "local icon", "local symbol", "local taxi", "local-taxi", "local_taxi", "outline", "ride", "taxi", "taxi icon", "taxi symbol", "transport"],
+  "categories": ["Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_6d6d11dcd4690cce6884"},
+    "fill": {"id":"dl_d53495112d3f6c0cc9e6"}
+  }
+}

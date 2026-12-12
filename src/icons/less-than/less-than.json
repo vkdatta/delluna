@@ -1,0 +1,12 @@
+{
+  "tags": ["less", "less icon", "less symbol", "less than", "less-than", "less_than", "line icon", "outline", "than", "than icon", "than symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e6bbe4fcf95948dfabbd"},
+    "bold": {"id":"dl_6c256ae87fcb4678a997"},
+    "duotone": {"id":"dl_0822fdef8a70451ebef6"},
+    "fill": {"id":"dl_8af032ebf6f84892ad21"},
+    "light": {"id":"dl_976ecf6ba56243caab8c"},
+    "thin": {"id":"dl_d0fdfc6515434daca882"}
+  }
+}

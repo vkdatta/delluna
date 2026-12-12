@@ -1,0 +1,12 @@
+{
+  "tags": ["centered", "centered icon", "centered symbol", "chat", "chat centered slash", "chat icon", "chat symbol", "chat-centered-slash", "chat_centered_slash", "conversation", "discuss", "line icon", "message", "outline", "slash", "slash icon", "slash symbol", "talk"],
+  "categories": ["Communication", "UI"],
+  "styles": {
+    "normal": {"id":"dl_42ef453233cf4de19c40"},
+    "bold": {"id":"dl_0a182617461d48a0aa81"},
+    "duotone": {"id":"dl_300705eab54645e8bf41"},
+    "fill": {"id":"dl_3b68eb7f58414f0b856f"},
+    "light": {"id":"dl_12e16e6ba8a3441bad33"},
+    "thin": {"id":"dl_0ceea504c34149fbbb00"}
+  }
+}

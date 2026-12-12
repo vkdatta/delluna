@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow square up right", "arrow symbol", "arrow-square-up-right", "arrow_square_up_right", "direction", "line icon", "navigation arrow", "outline", "pointer", "pointing", "right", "right icon", "right symbol", "square", "square icon", "square symbol", "up"],
+  "categories": ["Arrows", "Direction", "Geometry", "Navigation", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_d69f4ef324f24536bf11"},
+    "bold": {"id":"dl_83c3416951d54d2d80ea"},
+    "duotone": {"id":"dl_756d50f7b9dc430b9207"},
+    "fill": {"id":"dl_beb9b39691474a7bb81e"},
+    "light": {"id":"dl_7c1d4924be9e4f8ba09f"},
+    "thin": {"id":"dl_bab11487e5134c3d933c"}
+  }
+}

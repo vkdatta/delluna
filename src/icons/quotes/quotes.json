@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "quotes", "quotes icon", "quotes symbol", "quotes variant 0", "quotes variant 1", "quotes variant 2", "quotes variant 3", "quotes variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_f11464280c7b48eeac5a"},
+    "bold": {"id":"dl_7d6890f21c2d475b84ff"},
+    "duotone": {"id":"dl_4cc977fa712f42508a2a"},
+    "fill": {"id":"dl_7b9f784f549e4c499669"},
+    "light": {"id":"dl_e8c1ec4ebf2946259493"},
+    "thin": {"id":"dl_607ddf085c0e45ba8bdc"}
+  }
+}

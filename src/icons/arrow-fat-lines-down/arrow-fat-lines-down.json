@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow fat lines down", "arrow icon", "arrow symbol", "arrow-fat-lines-down", "arrow_fat_lines_down", "chart", "direction", "down", "down icon", "down symbol", "fat", "graph", "line icon", "lines", "lines icon", "lines symbol", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_aa687f43b3fc42838e77"},
+    "bold": {"id":"dl_fd490ae0349a4b5b8c3b"},
+    "duotone": {"id":"dl_4df2bff269b44387ab6c"},
+    "fill": {"id":"dl_0cc59d3f68074393bca2"},
+    "light": {"id":"dl_3d1f29ed9091439d9c5a"},
+    "thin": {"id":"dl_dee93bbf77d34218bc1f"}
+  }
+}

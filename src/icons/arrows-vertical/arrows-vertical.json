@@ -1,0 +1,12 @@
+{
+  "tags": ["arrows", "arrows icon", "arrows symbol", "arrows vertical", "arrows-vertical", "arrows_vertical", "direction", "line icon", "navigation arrow", "outline", "pointer", "pointing", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Arrows", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_b4d89d8c7b454eb3ae48"},
+    "bold": {"id":"dl_19e0bc935a8a4b86a478"},
+    "duotone": {"id":"dl_bb19b40575ad476a865f"},
+    "fill": {"id":"dl_e1e1a1343035406bb628"},
+    "light": {"id":"dl_12631596749049bf94e7"},
+    "thin": {"id":"dl_5c279a302719432bbeb2"}
+  }
+}

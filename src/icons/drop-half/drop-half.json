@@ -1,0 +1,12 @@
+{
+  "tags": ["drop", "drop half", "drop icon", "drop symbol", "drop-half", "drop_half", "half", "half icon", "half symbol", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_88372fb2316d44b0b7d3"},
+    "bold": {"id":"dl_ee67f395d75e4342b6d7"},
+    "duotone": {"id":"dl_1052a18b69b1465a99c5"},
+    "fill": {"id":"dl_05a56e16598e4142ac63"},
+    "light": {"id":"dl_e5ac5dedfc8f4dbc9a31"},
+    "thin": {"id":"dl_6cb196f5d38e4252ba9b"}
+  }
+}

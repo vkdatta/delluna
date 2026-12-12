@@ -1,0 +1,8 @@
+{
+  "tags": ["access", "alert", "alert icon", "alert symbol", "key", "line icon", "outline", "password", "security key", "vpn", "vpn key alert", "vpn-key-alert", "vpn_key_alert"],
+  "categories": ["Media", "Notifications", "Security", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_5e4b157288fe65b43b6e"},
+    "fill": {"id":"dl_b24152d9e3e0fcb1f34e"}
+  }
+}

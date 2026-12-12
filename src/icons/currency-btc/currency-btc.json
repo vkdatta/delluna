@@ -1,0 +1,12 @@
+{
+  "tags": ["btc", "currency", "currency btc", "currency icon", "currency symbol", "currency-btc", "currency_btc", "line icon", "outline", "currency btc variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b4dfd2979d85444ea5e0"},
+    "bold": {"id":"dl_b76d4c9b813047048a54"},
+    "duotone": {"id":"dl_f2a9e7e673a54af5bdc1"},
+    "fill": {"id":"dl_b2d6fb887f60488e940b"},
+    "light": {"id":"dl_ab032de94de0480090c3"},
+    "thin": {"id":"dl_a419b7aa809a49adbd4f"}
+  }
+}

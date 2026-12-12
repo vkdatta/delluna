@@ -1,0 +1,8 @@
+{
+  "tags": ["animal", "kitten", "line icon", "location", "location icon", "location symbol", "move", "move icon", "move location", "move symbol", "move-location", "move_location", "outline", "pet"],
+  "categories": ["Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_6e658ebbd799120e9a85"},
+    "fill": {"id":"dl_337c31f662b33ebbd7cd"}
+  }
+}

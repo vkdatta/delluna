@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "caret", "caret double right", "caret icon", "caret symbol", "caret-double-right", "caret_double_right", "double", "double icon", "double symbol", "drive", "line icon", "outline", "right", "right icon", "right symbol", "vehicle"],
+  "categories": ["Arrows", "Direction", "Navigation", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_f6957b87bd0c4be69780"},
+    "bold": {"id":"dl_afb01dc7b25645449a18"},
+    "duotone": {"id":"dl_05180ee2b3004019b0af"},
+    "fill": {"id":"dl_ecc2c9c7d4e8497bbc78"},
+    "light": {"id":"dl_2cac7cad938e40b58332"},
+    "thin": {"id":"dl_f8677353f5294ceca99f"}
+  }
+}

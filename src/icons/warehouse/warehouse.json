@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "warehouse", "warehouse icon", "warehouse symbol", "warehouse variant 0", "warehouse variant 1", "warehouse variant 2", "warehouse variant 3", "warehouse variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_35a152a3fa25b7815619"},
+    "bold": {"id":"dl_3da7a52c09757c6407f2"},
+    "duotone": {"id":"dl_397a67a7923af01ebc34"},
+    "fill": {"id":"dl_e094505645b51a99d8f4"},
+    "light": {"id":"dl_b7d3a97df8326c362c2c"},
+    "thin": {"id":"dl_5e7fb999d8d7fc84f0b6"}
+  }
+}

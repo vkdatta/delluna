@@ -1,0 +1,12 @@
+{
+  "tags": ["battery", "battery empty", "battery icon", "battery symbol", "battery-empty", "battery_empty", "charge", "empty", "empty icon", "empty symbol", "energy", "level", "line icon", "outline", "power"],
+  "categories": ["Devices", "Media", "Power", "Video"],
+  "styles": {
+    "normal": {"id":"dl_6a78310e49bc483e93b6"},
+    "bold": {"id":"dl_8804b188b5e246a7aa3e"},
+    "duotone": {"id":"dl_b4a9974ef67d424aa672"},
+    "fill": {"id":"dl_b9686e4307d94e31bdad"},
+    "light": {"id":"dl_b90a0baf1de04ddb81cf"},
+    "thin": {"id":"dl_e03401de3a0a4eb1ae64"}
+  }
+}

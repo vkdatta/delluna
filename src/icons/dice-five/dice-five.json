@@ -1,0 +1,12 @@
+{
+  "tags": ["dice", "dice five", "dice icon", "dice symbol", "dice-five", "dice_five", "five", "five icon", "five symbol", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e69b90a1b504472cb6b3"},
+    "bold": {"id":"dl_8d8d1896184d4d1aaf6f"},
+    "duotone": {"id":"dl_fd2312a9ff6f430496ff"},
+    "fill": {"id":"dl_c4c740f46f1d4c8cb0bd"},
+    "light": {"id":"dl_5ace5a16efe1496eaa94"},
+    "thin": {"id":"dl_2346f9883b2a440e8f99"}
+  }
+}

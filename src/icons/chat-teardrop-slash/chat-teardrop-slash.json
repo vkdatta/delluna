@@ -1,0 +1,12 @@
+{
+  "tags": ["beverage", "chat", "chat icon", "chat symbol", "chat teardrop slash", "chat-teardrop-slash", "chat_teardrop_slash", "conversation", "cup", "discuss", "drink", "line icon", "message", "outline", "slash", "slash icon", "slash symbol", "talk", "teardrop", "teardrop icon", "teardrop symbol"],
+  "categories": ["Communication", "Drinks", "Food", "UI"],
+  "styles": {
+    "normal": {"id":"dl_228d30b4438f4f89959e"},
+    "bold": {"id":"dl_0ca17d6116b24bac96e5"},
+    "duotone": {"id":"dl_1f7fd345b81c4d2c96a1"},
+    "fill": {"id":"dl_fa4e833d57c44de9b013"},
+    "light": {"id":"dl_a56c4b2bb12243e4afab"},
+    "thin": {"id":"dl_1b19f2075dde4e37978f"}
+  }
+}

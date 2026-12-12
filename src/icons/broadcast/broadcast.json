@@ -1,0 +1,12 @@
+{
+  "tags": ["broadcast", "broadcast icon", "broadcast symbol", "line icon", "outline", "broadcast variant 0", "broadcast variant 1", "broadcast variant 2", "broadcast variant 3", "broadcast variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ec55c72aba3f4558b1ab"},
+    "bold": {"id":"dl_e5255b0970e04ed1a1a4"},
+    "duotone": {"id":"dl_29abcb573c20480e8f01"},
+    "fill": {"id":"dl_8cd0d562313647cda48d"},
+    "light": {"id":"dl_c80aa08f9b83491fbf68"},
+    "thin": {"id":"dl_e2faaf8dae2442bb88ee"}
+  }
+}

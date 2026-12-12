@@ -1,0 +1,12 @@
+{
+  "tags": ["barn", "barn icon", "barn symbol", "chart", "graph", "line icon", "outline", "barn variant 0", "barn variant 1", "barn variant 2"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e32ce97ba51641f69789"},
+    "bold": {"id":"dl_3c2e6eee6e184df2b68b"},
+    "duotone": {"id":"dl_cd18ef14b6164dc384fa"},
+    "fill": {"id":"dl_f77941bc1bf84781bb79"},
+    "light": {"id":"dl_8da140538cc94feeb085"},
+    "thin": {"id":"dl_a05e681f349d4fa6aed4"}
+  }
+}

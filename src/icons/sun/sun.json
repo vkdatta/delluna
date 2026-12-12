@@ -1,0 +1,12 @@
+{
+  "tags": ["brightness", "day", "light", "line icon", "outline", "sun", "weather sunny", "sun variant 0", "sun variant 1", "sun variant 2"],
+  "categories": ["Nature", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_aadacb0a0de66d3440d9"},
+    "bold": {"id":"dl_36a69c6b9f3b78c69595"},
+    "duotone": {"id":"dl_0e5c359ad688ae88cab8"},
+    "fill": {"id":"dl_a1452e6edaeb5f1815cb"},
+    "light": {"id":"dl_9d5b5bf9dcff047fdd60"},
+    "thin": {"id":"dl_8f096104c25c9ccd9b51"}
+  }
+}

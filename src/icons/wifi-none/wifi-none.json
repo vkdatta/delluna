@@ -1,0 +1,12 @@
+{
+  "tags": ["connection", "internet", "line icon", "network", "none", "none icon", "none symbol", "outline", "wifi", "wifi icon", "wifi none", "wifi symbol", "wifi-none", "wifi_none", "wireless"],
+  "categories": ["Devices", "Network"],
+  "styles": {
+    "normal": {"id":"dl_c3996afe3b20aeb77592"},
+    "bold": {"id":"dl_98e180529ef3e0790efa"},
+    "duotone": {"id":"dl_1cd671a6750e4c48854c"},
+    "fill": {"id":"dl_c451ccad31620e71231b"},
+    "light": {"id":"dl_40eb35d353041090fb6a"},
+    "thin": {"id":"dl_115dbee4e0275d63c152"}
+  }
+}

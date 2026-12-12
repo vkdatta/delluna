@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "line icon", "number", "number circle one", "number icon", "number symbol", "number-circle-one", "number_circle_one", "one", "outline"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_d2d40c3c5af64b1a960d"},
+    "bold": {"id":"dl_ac6f5cc601644354b1db"},
+    "duotone": {"id":"dl_c137ddfab7264fbb91ba"},
+    "fill": {"id":"dl_bd9eeb23a9704e2c95bc"},
+    "light": {"id":"dl_498b26637632471b8441"},
+    "thin": {"id":"dl_54c9839280eb4b73bc23"}
+  }
+}

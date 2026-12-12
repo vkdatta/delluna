@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow symbol", "direction", "down", "down icon", "down symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing", "tray", "tray arrow down", "tray icon", "tray symbol", "tray-arrow-down", "tray_arrow_down"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_94730756187ebaa5815c"},
+    "bold": {"id":"dl_89734c211bd2a54eb7de"},
+    "duotone": {"id":"dl_40cc52cb8cbdb630b8c2"},
+    "fill": {"id":"dl_20e32931679ce5898375"},
+    "light": {"id":"dl_98c5485ffb2f408b9dc7"},
+    "thin": {"id":"dl_fd73e1f96e00e90e7918"}
+  }
+}

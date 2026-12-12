@@ -1,0 +1,12 @@
+{
+  "tags": ["chain", "connection", "hyperlink", "line icon", "link", "link icon", "link symbol", "outline", "url", "link variant 0"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_2e34914f4c1a9cf9c705"},
+    "bold": {"id":"dl_41f03331d0c04def8e71"},
+    "duotone": {"id":"dl_a37b16cb97e74f03adee"},
+    "fill": {"id":"dl_c117d09a7a424b6698b7"},
+    "light": {"id":"dl_58377e4acf014ad6840e"},
+    "thin": {"id":"dl_fd622d0d456044df995b"}
+  }
+}

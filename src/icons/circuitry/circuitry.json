@@ -1,0 +1,12 @@
+{
+  "tags": ["circuitry", "circuitry icon", "circuitry symbol", "line icon", "outline", "circuitry variant 0", "circuitry variant 1", "circuitry variant 2", "circuitry variant 3", "circuitry variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_84f5fb9dfd9b44b790b1"},
+    "bold": {"id":"dl_de577c3b3009452383b3"},
+    "duotone": {"id":"dl_4cb49a444b4a47c7972e"},
+    "fill": {"id":"dl_91b247e687ea445ca92d"},
+    "light": {"id":"dl_a6d2c1602f3b4d56951f"},
+    "thin": {"id":"dl_a5f026dda3ec4a34975d"}
+  }
+}

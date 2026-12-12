@@ -1,0 +1,12 @@
+{
+  "tags": ["east", "east icon", "east symbol", "globe", "globe hemisphere east", "globe icon", "globe symbol", "globe-hemisphere-east", "globe_hemisphere_east", "hemisphere", "hemisphere icon", "hemisphere symbol", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_84087174e9a84fda83b3"},
+    "bold": {"id":"dl_42fa77dd113d42c4b768"},
+    "duotone": {"id":"dl_74aa2208a8fc4d46aa98"},
+    "fill": {"id":"dl_62ef21cdaeba4a4cba41"},
+    "light": {"id":"dl_53752567b3fc480f828e"},
+    "thin": {"id":"dl_3f0517d76c9845dcac80"}
+  }
+}

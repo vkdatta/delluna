@@ -1,0 +1,12 @@
+{
+  "tags": ["click", "click icon", "click symbol", "cursor", "cursor click", "cursor icon", "cursor symbol", "cursor-click", "cursor_click", "line icon", "outline"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_c43510ac03dc4461a54d"},
+    "bold": {"id":"dl_9956ee124b7c42fcaebc"},
+    "duotone": {"id":"dl_2360548192c14abea3dc"},
+    "fill": {"id":"dl_e9a977c09d8e4ab09f08"},
+    "light": {"id":"dl_7f09dce56a4d40789434"},
+    "thin": {"id":"dl_7f0081dbf81049598671"}
+  }
+}

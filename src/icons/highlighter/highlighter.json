@@ -1,0 +1,12 @@
+{
+  "tags": ["highlighter", "highlighter icon", "highlighter symbol", "line icon", "lucid", "lucid 2 highlighter", "lucid icon", "lucid symbol", "lucid-2-highlighter", "lucid_2 highlighter", "lucid_2_highlighter", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_7f9d97f3ccf24933a9b6"},
+    "bold": {"id":"dl_c2d6458ea00a4ff58b46"},
+    "duotone": {"id":"dl_12ed7ec3442a4bfab81d"},
+    "fill": {"id":"dl_01a36db6e2c64e79a92a"},
+    "light": {"id":"dl_7e844f8f50bc4f008d73"},
+    "thin": {"id":"dl_f91fe8b2f2454e519496"}
+  }
+}

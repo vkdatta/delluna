@@ -1,0 +1,12 @@
+{
+  "tags": ["bounding", "bounding box", "bounding icon", "bounding symbol", "bounding-box", "bounding_box", "box", "line icon", "outline", "bounding box variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3907ed2dbaf24eb788bb"},
+    "bold": {"id":"dl_134a9d38def045588264"},
+    "duotone": {"id":"dl_707931f93d444f0d9cde"},
+    "fill": {"id":"dl_28b87faf186d4812a97b"},
+    "light": {"id":"dl_541c0fc841d04909bc48"},
+    "thin": {"id":"dl_5ec530a693a54582976d"}
+  }
+}

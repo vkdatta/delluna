@@ -1,0 +1,12 @@
+{
+  "tags": ["beverage", "chat", "chat icon", "chat symbol", "chat teardrop dots", "chat-teardrop-dots", "chat_teardrop_dots", "conversation", "cup", "discuss", "dots", "dots icon", "dots symbol", "drink", "line icon", "message", "outline", "talk", "teardrop", "teardrop icon", "teardrop symbol"],
+  "categories": ["Communication", "Drinks", "Food", "UI"],
+  "styles": {
+    "normal": {"id":"dl_6f520e0401274052b34a"},
+    "bold": {"id":"dl_d4e10990ee034ae49fad"},
+    "duotone": {"id":"dl_1b15b97117184794b9c9"},
+    "fill": {"id":"dl_66a7a7f7a7c344119b0b"},
+    "light": {"id":"dl_3a2ee6648f7e49eaac82"},
+    "thin": {"id":"dl_2002a9bb3fa94956af29"}
+  }
+}

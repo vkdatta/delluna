@@ -1,0 +1,8 @@
+{
+  "tags": ["attachment", "directions", "document", "file", "file icon", "file map stack", "file symbol", "file-map-stack", "file_map_stack", "geography", "line icon", "location", "map", "navigation", "outline", "paper", "stack", "stack icon", "stack symbol"],
+  "categories": ["Documents", "Files", "Media", "Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_6b2f51b87d7d0a409ebc"},
+    "fill": {"id":"dl_8f816f85b31b461a86e2"}
+  }
+}

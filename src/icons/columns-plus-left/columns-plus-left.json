@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "columns", "columns icon", "columns plus left", "columns symbol", "columns-plus-left", "columns_plus_left", "create", "increase", "left", "left icon", "left symbol", "line icon", "new", "outline", "plus", "plus icon", "plus symbol"],
+  "categories": ["Actions", "Arrows", "Direction", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0685f1a9cfa54e63a068"},
+    "bold": {"id":"dl_4512818de9294c88b921"},
+    "duotone": {"id":"dl_28a9a9d7552c4733b3ec"},
+    "fill": {"id":"dl_b6a5f3e3dcff43d4a827"},
+    "light": {"id":"dl_c6f45d77baa641d0a674"},
+    "thin": {"id":"dl_56f1322c488e48abba42"}
+  }
+}

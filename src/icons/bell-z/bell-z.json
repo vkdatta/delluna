@@ -1,0 +1,12 @@
+{
+  "tags": ["alarm", "alert", "bell", "bell icon", "bell symbol", "bell z", "bell-z", "bell_z", "line icon", "notification", "outline", "reminder"],
+  "categories": ["Notifications", "UI"],
+  "styles": {
+    "normal": {"id":"dl_07e9e0cacbd94c24a434"},
+    "bold": {"id":"dl_25afe6de854047b88419"},
+    "duotone": {"id":"dl_57c9b58672334fc288a3"},
+    "fill": {"id":"dl_d5dc5faf17444d5881ad"},
+    "light": {"id":"dl_673f70a01a0544198417"},
+    "thin": {"id":"dl_ec1bedb67f9c424fb84f"}
+  }
+}

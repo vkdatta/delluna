@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow line up right", "arrow symbol", "arrow-line-up-right", "arrow_line_up_right", "chart", "direction", "graph", "line", "line icon", "line symbol", "navigation arrow", "outline", "pointer", "pointing", "right", "right icon", "right symbol", "up"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_737b821e43174a9a91be"},
+    "bold": {"id":"dl_b3f5746dea3947e7a9d4"},
+    "duotone": {"id":"dl_cf817d30969d4e8b9e83"},
+    "fill": {"id":"dl_5dea0e8a7f0c471cbb75"},
+    "light": {"id":"dl_82d922d472ab4ba3b98c"},
+    "thin": {"id":"dl_a40a9c4618344ba988cc"}
+  }
+}

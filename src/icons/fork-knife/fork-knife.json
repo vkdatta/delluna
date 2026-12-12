@@ -1,0 +1,12 @@
+{
+  "tags": ["cut", "dining", "fork", "fork icon", "fork knife", "fork symbol", "fork-knife", "fork_knife", "knife", "knife icon", "knife symbol", "line icon", "outline", "utensil"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_529bcc0d07104fbfbb86"},
+    "bold": {"id":"dl_4a98f5941e5548748a50"},
+    "duotone": {"id":"dl_054cc47c8a25439395df"},
+    "fill": {"id":"dl_78e1b7a60d74405fbef9"},
+    "light": {"id":"dl_8b2aeacbaed24afd816b"},
+    "thin": {"id":"dl_4bc8a1e443d64483b3cb"}
+  }
+}

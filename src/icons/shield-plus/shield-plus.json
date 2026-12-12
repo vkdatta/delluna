@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "create", "increase", "line icon", "lucid", "lucid 3 shield plus", "lucid icon", "lucid symbol", "lucid-3-shield-plus", "lucid_3 shield plus", "lucid_3_shield_plus", "new", "outline", "plus", "plus icon", "plus symbol", "protection", "safe", "security", "shield", "shield icon", "shield symbol"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_51205f51211b47caae4b"},
+    "bold": {"id":"dl_67bba5307c38580f4bbb"},
+    "duotone": {"id":"dl_cda1f17b9b5c697ae459"},
+    "fill": {"id":"dl_e0fabbf9b08bea0397e4"},
+    "light": {"id":"dl_1ae0b5365d3907e7e25b"},
+    "thin": {"id":"dl_f00d0becf6431e8c72c1"}
+  }
+}

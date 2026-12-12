@@ -1,0 +1,12 @@
+{
+  "tags": ["egg", "line icon", "lucid", "lucid 2 egg", "lucid icon", "lucid symbol", "lucid-2-egg", "lucid_2 egg", "lucid_2_egg", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e855aab83d554052aee7"},
+    "bold": {"id":"dl_36dbf2ca2d014fb89b4a"},
+    "duotone": {"id":"dl_11af2c1e214242aab1f3"},
+    "fill": {"id":"dl_388b06aeaaa941f49610"},
+    "light": {"id":"dl_af07d635c21f4fd09f00"},
+    "thin": {"id":"dl_bf4f193b47aa4ae1ad74"}
+  }
+}

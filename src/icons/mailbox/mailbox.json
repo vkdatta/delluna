@@ -1,0 +1,12 @@
+{
+  "tags": ["email", "inbox", "letter", "line icon", "lucid", "lucid 2 mailbox", "lucid icon", "lucid symbol", "lucid-2-mailbox", "lucid_2 mailbox", "lucid_2_mailbox", "mailbox", "mailbox icon", "mailbox symbol", "message", "outline"],
+  "categories": ["Communication", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ae31730e768446a9985f"},
+    "bold": {"id":"dl_72eb9bfe87aa43d79562"},
+    "duotone": {"id":"dl_a8bd1c10c8f7468ea3c6"},
+    "fill": {"id":"dl_b54662b15064427b912b"},
+    "light": {"id":"dl_232935cf031a458998a5"},
+    "thin": {"id":"dl_79c883ad751a46ed906c"}
+  }
+}

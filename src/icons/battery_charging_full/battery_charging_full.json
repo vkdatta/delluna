@@ -1,0 +1,8 @@
+{
+  "tags": ["battery", "battery charging full", "battery icon", "battery symbol", "battery-charging-full", "battery_charging_full", "charge", "charging", "charging icon", "charging symbol", "energy", "full", "full icon", "full symbol", "level", "line icon", "outline", "power"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "normal": {"id":"dl_e92dceeb003d3f3aa08a"},
+    "fill": {"id":"dl_512491c7b0a2ae2efabb"}
+  }
+}

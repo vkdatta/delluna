@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "rows", "rows icon", "rows symbol", "rows variant 0", "rows variant 1", "rows variant 2", "rows variant 3", "rows variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_7abaad558ca64f9aace5"},
+    "bold": {"id":"dl_604e3cd7634943cfab7e"},
+    "duotone": {"id":"dl_23b48c6eedfb46e7a3ab"},
+    "fill": {"id":"dl_946d89a25100484bb448"},
+    "light": {"id":"dl_a425d4c0d79345619b95"},
+    "thin": {"id":"dl_25694c8671214ea6b848"}
+  }
+}

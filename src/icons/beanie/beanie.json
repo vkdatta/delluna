@@ -1,0 +1,12 @@
+{
+  "tags": ["beanie", "beanie icon", "beanie symbol", "line icon", "outline", "beanie variant 0", "beanie variant 1", "beanie variant 2", "beanie variant 3", "beanie variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_129615a960c64e2b95aa"},
+    "bold": {"id":"dl_6455088c44dd484ea7cc"},
+    "duotone": {"id":"dl_94bb09d63c954699ad54"},
+    "fill": {"id":"dl_194e56ebf2f04cc0bf8a"},
+    "light": {"id":"dl_058bf0a8684a4ff39da1"},
+    "thin": {"id":"dl_c8fa661e3fe5460dbbd2"}
+  }
+}

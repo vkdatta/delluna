@@ -1,0 +1,12 @@
+{
+  "tags": ["barcode", "barcode icon", "barcode symbol", "chart", "developer", "graph", "line icon", "outline", "programming", "source"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_3231ed7ec3844d44a3d2"},
+    "bold": {"id":"dl_47d4c6285444487baa36"},
+    "duotone": {"id":"dl_24fe801fbfc4429b9bdc"},
+    "fill": {"id":"dl_e6fbe92c6a1745ed92b7"},
+    "light": {"id":"dl_74e870c45500403c9a66"},
+    "thin": {"id":"dl_d9c0459bba9b4ba7b6fb"}
+  }
+}

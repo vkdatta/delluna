@@ -1,0 +1,12 @@
+{
+  "tags": ["chrome", "chrome icon", "chrome symbol", "google", "google chrome logo", "google icon", "google symbol", "google-chrome-logo", "google_chrome_logo", "line icon", "logo", "logo icon", "logo symbol", "outline"],
+  "categories": ["Brands", "Logos", "Social"],
+  "styles": {
+    "normal": {"id":"dl_ad8120c7602f4c8b9abb"},
+    "bold": {"id":"dl_6907e819e1ac4523881f"},
+    "duotone": {"id":"dl_0a966e6d16fd400bb0ea"},
+    "fill": {"id":"dl_05ed6ccca70f4929b451"},
+    "light": {"id":"dl_954f41f21d7d4828bb37"},
+    "thin": {"id":"dl_727d8faa70aa45d7aa2d"}
+  }
+}

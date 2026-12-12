@@ -1,0 +1,12 @@
+{
+  "tags": ["achievement", "award", "line icon", "medal", "medal icon", "medal military", "medal symbol", "medal-military", "medal_military", "military", "military icon", "military symbol", "outline", "prize"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_211b4f001fde4e2da0d7"},
+    "bold": {"id":"dl_5cf1d3a93e74491490bf"},
+    "duotone": {"id":"dl_7c2d0446bf464278949b"},
+    "fill": {"id":"dl_e6c2fb5018cd4ed9bf7f"},
+    "light": {"id":"dl_2163b1fd6cb645ff8e59"},
+    "thin": {"id":"dl_5261579b861044f09694"}
+  }
+}

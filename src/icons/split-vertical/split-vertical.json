@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "split", "split icon", "split symbol", "split vertical", "split-vertical", "split_vertical", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_eb05eb805025d3a2c6d8"},
+    "bold": {"id":"dl_826e698ed010afcfc378"},
+    "duotone": {"id":"dl_7201ee1d67f9b022a2f8"},
+    "fill": {"id":"dl_9fa6cdf4da8de793f9d3"},
+    "light": {"id":"dl_b9cf1d4e8927a19fcd41"},
+    "thin": {"id":"dl_2866ec5b23f727389549"}
+  }
+}

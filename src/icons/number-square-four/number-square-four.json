@@ -1,0 +1,12 @@
+{
+  "tags": ["four", "four icon", "four symbol", "line icon", "number", "number icon", "number square four", "number symbol", "number-square-four", "number_square_four", "outline", "square", "square icon", "square symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_36c0ad10c1c940fd988e"},
+    "bold": {"id":"dl_b1b591250f4044c19483"},
+    "duotone": {"id":"dl_6895ddd064d341ffa193"},
+    "fill": {"id":"dl_e40931fc50cc406ea9b1"},
+    "light": {"id":"dl_de25a7984a3741819e67"},
+    "thin": {"id":"dl_ebefd27194b047c19418"}
+  }
+}

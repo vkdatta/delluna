@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "prescription", "prescription icon", "prescription symbol", "prescription variant 0", "prescription variant 1", "prescription variant 2", "prescription variant 3", "prescription variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b4e361e13b6d4364827d"},
+    "bold": {"id":"dl_0f403a71ea684ad4aa7d"},
+    "duotone": {"id":"dl_c6fa6c44ce3d44939058"},
+    "fill": {"id":"dl_87359fa667de4eb69e95"},
+    "light": {"id":"dl_d8483d69400946ad96c7"},
+    "thin": {"id":"dl_29a8e0dbf6584a259069"}
+  }
+}

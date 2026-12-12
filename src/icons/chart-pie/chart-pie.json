@@ -1,0 +1,12 @@
+{
+  "tags": ["analytics", "chart", "chart icon", "chart symbol", "data viz", "graph", "line icon", "lucid", "lucid 1 chart pie", "lucid icon", "lucid symbol", "lucid-1-chart-pie", "lucid_1 chart pie", "lucid_1_chart_pie", "outline", "pie", "statistics"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_cc5eb0c894814a97b144"},
+    "bold": {"id":"dl_035e6d6f544e47bfad81"},
+    "duotone": {"id":"dl_e4d800d68eee449db1a2"},
+    "fill": {"id":"dl_56d3c7a27c994b44aad5"},
+    "light": {"id":"dl_2fce1250c0bf4b2b9434"},
+    "thin": {"id":"dl_fdaaf415b22c435e8b24"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "shuffle", "shuffle icon", "shuffle simple", "shuffle symbol", "shuffle-simple", "shuffle_simple", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_4fd822c8e11ba79bf353"},
+    "bold": {"id":"dl_71e14f156592936ee558"},
+    "duotone": {"id":"dl_7ecff3940366ff1e3c73"},
+    "fill": {"id":"dl_a5cc590354eb6d85eeb9"},
+    "light": {"id":"dl_2f10baf5954b5c3f7f34"},
+    "thin": {"id":"dl_2182c79d689523b7731b"}
+  }
+}

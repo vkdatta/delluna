@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "watch", "watch icon", "watch symbol", "watch variant 0", "watch variant 1", "watch variant 2", "watch variant 3", "watch variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0c6e4d29e2e7438d96fc"},
+    "bold": {"id":"dl_5f847dbb3122f173d676"},
+    "duotone": {"id":"dl_4cda66c5283f19e3c5c3"},
+    "fill": {"id":"dl_b18a98ef64c1a62bec6e"},
+    "light": {"id":"dl_66c7eba439f323da5e11"},
+    "thin": {"id":"dl_7548b6206fb1e3709586"}
+  }
+}

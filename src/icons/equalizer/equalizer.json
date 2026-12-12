@@ -1,0 +1,12 @@
+{
+  "tags": ["equalizer", "equalizer icon", "equalizer symbol", "line icon", "outline", "equalizer variant 0", "equalizer variant 1", "equalizer variant 2", "equalizer variant 3", "equalizer variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_358bc9a91a1345528fc2"},
+    "bold": {"id":"dl_48dc58f41e024735bd30"},
+    "duotone": {"id":"dl_938ab762ed27419fbb30"},
+    "fill": {"id":"dl_75a40964da1b4adfb918"},
+    "light": {"id":"dl_d9e1a01c0ca447cc8a47"},
+    "thin": {"id":"dl_d29bec450eaa4473b722"}
+  }
+}

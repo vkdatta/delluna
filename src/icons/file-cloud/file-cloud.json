@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "cloud", "cloud icon", "cloud symbol", "document", "file", "file cloud", "file icon", "file symbol", "file-cloud", "file_cloud", "line icon", "outline", "paper", "sky", "storage", "upload", "weather cloud"],
+  "categories": ["Documents", "Files", "Nature", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_379b64b0a3c845c189e6"},
+    "bold": {"id":"dl_9dac32f0f0c848838bba"},
+    "duotone": {"id":"dl_34021d70f16243399047"},
+    "fill": {"id":"dl_5b0a4b98afe64ceeb5fd"},
+    "light": {"id":"dl_94521b415892407db452"},
+    "thin": {"id":"dl_103b7478b4c34632b247"}
+  }
+}

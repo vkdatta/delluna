@@ -17,13 +17,16 @@ delluna.js
 | Location | Purpose |
 |---|---|
 | `src/icons/**/*.svg` | Canonical SVG artwork |
-| `src/metadata/<name>.json` | Human-maintained metadata |
+| `src/icons/**/<family>/<family>.json` | Human-maintained metadata, one file per icon family (all styles) |
+| `general_suffix.txt` | Which suffixes are styles (`bold`, `fill` ...) and which names are exceptions |
+| `pointers.jsonl` | Many-to-one pointers from deleted/renamed names to existing icons |
+| `tooling/organise.sh` | Groups `src/icons` into family folders, merges metadata, normalises pointers |
 | `runtime/` | Runtime source |
 | `delluna-full.js` | Full runtime source |
 | `delluna.css` | CSS source |
 | `delluna.js` | JavaScript source |
 
-> **Important:** `src/icons/` and `src/metadata/` are the source of truth. Everything under `registry/` and `dist/` is generated.
+> **Important:** `src/icons/`, `general_suffix.txt` and `pointers.jsonl` are the source of truth. Everything under `registry/` and `dist/` is generated.
 
 ### Public Icon Names
 
@@ -100,26 +103,28 @@ The builder derives those values automatically.
 
 The builder generates the searchable tag index from `tags`.
 
-### Metadata Migration
+### Families, styles and metadata files
 
-The repository contains a small set of metadata examples under:
+Each icon family has its own folder, `src/icons/<family>/` (optionally nested under manual folders such as
+`src/icons/animals/cat/`), holding every style plus one metadata file:
 
-```text
-src/metadata/
+```json
+{
+  "tags": ["alien", "ufo"],
+  "categories": ["Symbols"],
+  "styles": { "normal": {"id": "dl_..."}, "bold": {"id": "dl_..."} }
+}
 ```
 
-Existing libraries can bootstrap metadata for all icons from a legacy registry:
+`tooling/organise.sh` (run automatically by `npm run build`) migrates flat files and the legacy `src/metadata/`
+folder into this layout. It is idempotent. The normal style's tags and categories win when legacy files disagree.
 
-```bash
-npm run bootstrap-metadata -- --registry=/path/to/old/registry/icons.json
-```
+### Pointers and style fallback
 
-The migration utility:
-
-- preserves existing IDs when available;
-- preserves existing tags when available;
-- creates metadata for icons that do not have it;
-- never modifies SVG artwork.
+`pointers.jsonl` holds `{"target": "...", "sources": [...]}` lines. A source has one target; pointers accumulate
+when a target itself is re-pointed; a real icon named like a source removes that pointer. The registry shards carry
+them as `aliases`, and the runtime resolves: exact icon, exact pointer, other style of the same family
+(requested, normal, fill, nearest weight), then family pointer keeping the requested style.
 
 ---
 
@@ -136,7 +141,8 @@ The builder recreates them from:
 
 ```text
 src/icons/
-src/metadata/
+general_suffix.txt
+pointers.jsonl
 ```
 
 They may therefore be absent from a source-only checkout and are produced by the build or Action workflow.
@@ -267,7 +273,7 @@ The overall architecture is:
                           │
              ┌────────────┴────────────┐
              │                         │
-      src/icons/**/*.svg      src/metadata/*.json
+      src/icons/**/*.svg      <family>/<family>.json
              │                         │
              └────────────┬────────────┘
                           │

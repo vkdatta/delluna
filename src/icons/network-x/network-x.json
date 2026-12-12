@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "network", "network icon", "network symbol", "network x", "network-x", "network_x", "outline", "network x variant 0", "network x variant 1"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_1422a055fbf24f8f8cbb"},
+    "bold": {"id":"dl_ed7403358a2047408ee2"},
+    "duotone": {"id":"dl_7867ac067abd4842a7c5"},
+    "fill": {"id":"dl_338bfdc0a0714e889968"},
+    "light": {"id":"dl_4a70caf25978447e8b84"},
+    "thin": {"id":"dl_c5350a06037747b29bfb"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["bookmark", "dark mode", "favorite", "important", "line icon", "lunar", "moon", "moon icon", "moon stars", "moon symbol", "moon-stars", "moon_stars", "night", "outline", "rating", "stars", "stars icon", "stars symbol"],
+  "categories": ["Nature", "Ratings", "Symbols", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_1b67b415954e445881c5"},
+    "bold": {"id":"dl_ca8def4f732142ee8267"},
+    "duotone": {"id":"dl_163252f004104763ab82"},
+    "fill": {"id":"dl_fae15bbdbf3b49128d47"},
+    "light": {"id":"dl_4636ce88d220456c9782"},
+    "thin": {"id":"dl_77a6d25b39554ed0b2cd"}
+  }
+}

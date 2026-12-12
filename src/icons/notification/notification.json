@@ -1,0 +1,12 @@
+{
+  "tags": ["animal", "kitten", "line icon", "notification", "notification icon", "notification symbol", "outline", "pet", "notification variant 0", "notification variant 1"],
+  "categories": ["Notifications", "UI"],
+  "styles": {
+    "normal": {"id":"dl_9c259aa9f0534653a5ab"},
+    "bold": {"id":"dl_bbcbc790b7c44c7ba15f"},
+    "duotone": {"id":"dl_97a45a3b76ad4f64a869"},
+    "fill": {"id":"dl_4a0b7cc523c24e529a85"},
+    "light": {"id":"dl_bddc9cf34c1f4e85bd92"},
+    "thin": {"id":"dl_e01c8b934425406691f3"}
+  }
+}

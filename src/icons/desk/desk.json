@@ -1,0 +1,12 @@
+{
+  "tags": ["desk", "desk icon", "desk symbol", "line icon", "outline", "desk variant 0", "desk variant 1", "desk variant 2", "desk variant 3", "desk variant 4"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_6c7bc253188d4c92b33d"},
+    "bold": {"id":"dl_861507f2856e4b70b807"},
+    "duotone": {"id":"dl_b9ece332600746838f0c"},
+    "fill": {"id":"dl_ae4d9aa89c804dae9470"},
+    "light": {"id":"dl_b8dc47a58fd143009196"},
+    "thin": {"id":"dl_86baf7cec1904b9bb36d"}
+  }
+}

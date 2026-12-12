@@ -1,0 +1,12 @@
+{
+  "tags": ["lamp", "lamp icon", "lamp symbol", "line icon", "lucid", "lucid 2 lamp", "lucid icon", "lucid symbol", "lucid-2-lamp", "lucid_2 lamp", "lucid_2_lamp", "outline"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_a680ce91714e4c719be8"},
+    "bold": {"id":"dl_86d2650ebca849af825b"},
+    "duotone": {"id":"dl_7f8b32369348462ca101"},
+    "fill": {"id":"dl_9e9fa4973e704475b91b"},
+    "light": {"id":"dl_9dc3f0241f5f4ce7b406"},
+    "thin": {"id":"dl_5374a0d9fb974d91a8c1"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "circles", "circles icon", "circles symbol", "circles three plus", "circles-three-plus", "circles_three_plus", "create", "increase", "line icon", "new", "outline", "plus", "plus icon", "plus symbol", "three", "three icon", "three symbol"],
+  "categories": ["Actions", "Geometry", "Shapes", "UI"],
+  "styles": {
+    "normal": {"id":"dl_5d370a495ced4d459a18"},
+    "bold": {"id":"dl_ff93c1899d4046cfb73e"},
+    "duotone": {"id":"dl_ee38232649b54373bc31"},
+    "fill": {"id":"dl_aea51acd77dc43e782e5"},
+    "light": {"id":"dl_bf88a26e90374fdaa8be"},
+    "thin": {"id":"dl_0df3c54eeb2841ff8713"}
+  }
+}

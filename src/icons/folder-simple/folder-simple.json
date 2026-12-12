@@ -1,0 +1,12 @@
+{
+  "tags": ["directory", "files", "folder", "folder icon", "folder simple", "folder symbol", "folder-simple", "folder_simple", "line icon", "organize", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Documents", "Files", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_a1ff8273c3eb493f9b42"},
+    "bold": {"id":"dl_7ed267c32d83496d8c01"},
+    "duotone": {"id":"dl_e7319654ca944f638b8e"},
+    "fill": {"id":"dl_8b6ce2fa91a146a08d85"},
+    "light": {"id":"dl_4cef02cea99749139d8d"},
+    "thin": {"id":"dl_0193871c846a44bdbac2"}
+  }
+}

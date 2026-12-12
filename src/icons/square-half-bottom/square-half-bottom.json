@@ -1,0 +1,12 @@
+{
+  "tags": ["bottom", "bottom icon", "bottom symbol", "half", "half icon", "half symbol", "line icon", "outline", "square", "square half bottom", "square icon", "square symbol", "square-half-bottom", "square_half_bottom"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_a3b4ef0a0807849c3b16"},
+    "bold": {"id":"dl_e494f27d924760c0600e"},
+    "duotone": {"id":"dl_c13611ea958bf0f72bd5"},
+    "fill": {"id":"dl_38ac623dcdf7a493ac27"},
+    "light": {"id":"dl_9651167e87750da19c62"},
+    "thin": {"id":"dl_7f2524bad9127dcbb9da"}
+  }
+}

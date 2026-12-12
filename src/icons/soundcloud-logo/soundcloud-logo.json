@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "sky", "soundcloud", "soundcloud icon", "soundcloud logo", "soundcloud symbol", "soundcloud-logo", "soundcloud_logo", "storage", "upload", "weather cloud"],
+  "categories": ["Brands", "Logos", "Nature", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_cf597ed3c0d7d7ce7568"},
+    "bold": {"id":"dl_f6df83e0dbeb7c45508d"},
+    "duotone": {"id":"dl_98fc39a3b92e2a915f87"},
+    "fill": {"id":"dl_b9e19c5876bf6731e2d2"},
+    "light": {"id":"dl_0904d007441eb96faddc"},
+    "thin": {"id":"dl_1c808156e5f18121d3cc"}
+  }
+}

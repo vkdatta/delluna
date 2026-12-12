@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "rug", "rug variant 0", "rug variant 1", "rug variant 2", "rug variant 3", "rug variant 4", "rug variant 5", "rug variant 6"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_97159992f7c04860acef"},
+    "bold": {"id":"dl_3e93942c35154d269f6e"},
+    "duotone": {"id":"dl_bb07e13596794ba5b213"},
+    "fill": {"id":"dl_73f274ac614349698988"},
+    "light": {"id":"dl_54e594140a244a4c94c4"},
+    "thin": {"id":"dl_c49871d566b146b0be97"}
+  }
+}

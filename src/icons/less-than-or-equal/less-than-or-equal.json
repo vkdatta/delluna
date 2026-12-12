@@ -1,0 +1,12 @@
+{
+  "tags": ["equal", "equal icon", "equal symbol", "less", "less icon", "less symbol", "less than or equal", "less-than-or-equal", "less_than_or_equal", "line icon", "or", "outline", "than", "than icon", "than symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d5c8f2a10fa24f5c803a"},
+    "bold": {"id":"dl_ceee8d7a6fff44848137"},
+    "duotone": {"id":"dl_934d72f8e355471d8a05"},
+    "fill": {"id":"dl_b7812a039e29443c9b38"},
+    "light": {"id":"dl_348a27005563420eb125"},
+    "thin": {"id":"dl_7e63014de59e482cb9c3"}
+  }
+}

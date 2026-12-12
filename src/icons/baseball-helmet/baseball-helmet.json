@@ -1,0 +1,12 @@
+{
+  "tags": ["baseball", "baseball helmet", "baseball icon", "baseball symbol", "baseball-helmet", "baseball_helmet", "game", "helmet", "helmet icon", "helmet symbol", "line icon", "outline", "sport"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_53195ab96bf04c949223"},
+    "bold": {"id":"dl_4d556c7e345f472ca427"},
+    "duotone": {"id":"dl_ad860f6d0be84d1da9ef"},
+    "fill": {"id":"dl_f36c3ececa6b4ecb9e12"},
+    "light": {"id":"dl_6d34bd38a092452d8cfa"},
+    "thin": {"id":"dl_6808f35414dc4732bd14"}
+  }
+}

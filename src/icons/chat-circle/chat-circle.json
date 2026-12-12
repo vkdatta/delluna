@@ -1,0 +1,12 @@
+{
+  "tags": ["chat", "chat circle", "chat icon", "chat symbol", "chat-circle", "chat_circle", "circle", "circle icon", "circle symbol", "conversation", "discuss", "line icon", "message", "outline", "talk"],
+  "categories": ["Communication", "Geometry", "Shapes", "UI"],
+  "styles": {
+    "normal": {"id":"dl_14943cd1570143c69c64"},
+    "bold": {"id":"dl_cec50afca4b343288841"},
+    "duotone": {"id":"dl_3a646999ae6b46e4ab6c"},
+    "fill": {"id":"dl_aca85f8cac2440b0bf0a"},
+    "light": {"id":"dl_20989725c3d6432a8ce3"},
+    "thin": {"id":"dl_286f30c85f474e428b16"}
+  }
+}

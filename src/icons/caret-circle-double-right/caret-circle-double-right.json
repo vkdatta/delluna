@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "caret", "caret circle double right", "caret icon", "caret symbol", "caret-circle-double-right", "caret_circle_double_right", "circle", "circle icon", "circle symbol", "double", "double icon", "double symbol", "drive", "line icon", "outline", "right", "right icon", "right symbol", "vehicle"],
+  "categories": ["Arrows", "Direction", "Geometry", "Navigation", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_ad61049a6c554385ac91"},
+    "bold": {"id":"dl_4422c6b52a644b95b143"},
+    "duotone": {"id":"dl_1ad617691153480ebd5a"},
+    "fill": {"id":"dl_4b8616a9233b4f63a874"},
+    "light": {"id":"dl_b26a36e571b849649088"},
+    "thin": {"id":"dl_cd6a0a417596447891f8"}
+  }
+}

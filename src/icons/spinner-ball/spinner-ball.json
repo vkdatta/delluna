@@ -1,0 +1,12 @@
+{
+  "tags": ["ball", "ball icon", "ball symbol", "game", "line icon", "outline", "spinner", "spinner ball", "spinner icon", "spinner symbol", "spinner-ball", "spinner_ball", "sport"],
+  "categories": ["Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_0b0b05956434dca8b828"},
+    "bold": {"id":"dl_a9f4bbd71ced23c6ee84"},
+    "duotone": {"id":"dl_646fd5468ad9e69f8d9c"},
+    "fill": {"id":"dl_4194d58da9bbcf7e75a0"},
+    "light": {"id":"dl_782eb6e5a914839c7803"},
+    "thin": {"id":"dl_1764c6b3d35db80aac7f"}
+  }
+}

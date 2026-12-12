@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 receipt", "lucid icon", "lucid symbol", "lucid-3-receipt", "lucid_3 receipt", "lucid_3_receipt", "outline", "receipt", "receipt icon", "receipt symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_509c6664f36c44ac84df"},
+    "bold": {"id":"dl_b72ba72103484398b85a"},
+    "duotone": {"id":"dl_7cd77b195e5e4a0baaf5"},
+    "fill": {"id":"dl_6d5cdc20785840b59284"},
+    "light": {"id":"dl_c94b2b711e78498ea4f6"},
+    "thin": {"id":"dl_61814b69cb5147bcbbea"}
+  }
+}

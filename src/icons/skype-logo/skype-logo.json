@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "logo", "logo icon", "logo symbol", "outline", "skype", "skype icon", "skype logo", "skype symbol", "skype-logo", "skype_logo"],
+  "categories": ["Brands", "Logos", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_6e1c1195b80bbd8b73d4"},
+    "bold": {"id":"dl_5c44cbb48a41376516e0"},
+    "duotone": {"id":"dl_dc024fdd6fa95b271c2b"},
+    "fill": {"id":"dl_428d7620d9ca93030d19"},
+    "light": {"id":"dl_76d7dd67c64292a938cd"},
+    "thin": {"id":"dl_32588997e67ee20c62cb"}
+  }
+}

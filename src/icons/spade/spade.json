@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "spade", "spade icon", "spade symbol", "spade variant 0", "spade variant 1", "spade variant 2", "spade variant 3", "spade variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_e7835b22e58099fbb3a4"},
+    "bold": {"id":"dl_42cd6bc63055d7ee1ff1"},
+    "duotone": {"id":"dl_00d838083fcfa97c8c0b"},
+    "fill": {"id":"dl_25838fcddbcd830f1b1b"},
+    "light": {"id":"dl_306b4bbfff906247d445"},
+    "thin": {"id":"dl_06798c94a352f752438f"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow fat left", "arrow icon", "arrow symbol", "arrow-fat-left", "arrow_fat_left", "direction", "fat", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_7b8c5e66ac3e499388be"},
+    "bold": {"id":"dl_e3143c3ef05c4e5c93c5"},
+    "duotone": {"id":"dl_655a88bddad644d195ab"},
+    "fill": {"id":"dl_fb380522b65e4b64bfbf"},
+    "light": {"id":"dl_3a64aadf0fcc41619815"},
+    "thin": {"id":"dl_96de9cb464b04cf7832a"}
+  }
+}

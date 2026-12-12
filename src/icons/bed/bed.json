@@ -1,0 +1,12 @@
+{
+  "tags": ["bed", "line icon", "lucid", "lucid 1 bed", "lucid icon", "lucid symbol", "lucid-1-bed", "lucid_1 bed", "lucid_1_bed", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_f336cc0b84144c529b3e"},
+    "bold": {"id":"dl_d8187d7e7f4b486ca2a7"},
+    "duotone": {"id":"dl_26d0b4f6ebc04a868725"},
+    "fill": {"id":"dl_09418dbaf3084688972c"},
+    "light": {"id":"dl_58c0f1306b774c838e8d"},
+    "thin": {"id":"dl_d7d7fdd945b04c018569"}
+  }
+}

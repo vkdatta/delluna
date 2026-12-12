@@ -1,0 +1,12 @@
+{
+  "tags": ["compass", "compass icon", "compass symbol", "line icon", "lucid", "lucid 1 compass", "lucid icon", "lucid symbol", "lucid-1-compass", "lucid_1 compass", "lucid_1_compass", "outline"],
+  "categories": ["Media", "Navigation", "Transport", "Video"],
+  "styles": {
+    "normal": {"id":"dl_2685ce46ba2746bdabf7"},
+    "bold": {"id":"dl_9af24588d6f741818e53"},
+    "duotone": {"id":"dl_d110075939f24b5e9775"},
+    "fill": {"id":"dl_1eb86ea8312f43759aaa"},
+    "light": {"id":"dl_8fafb5dca81e476e9b12"},
+    "thin": {"id":"dl_017729f9b50745b3b068"}
+  }
+}

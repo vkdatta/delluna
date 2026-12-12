@@ -1,0 +1,12 @@
+{
+  "tags": ["airplane", "airport", "flight", "line icon", "outline", "planet", "planet icon", "planet symbol", "travel", "planet variant 0"],
+  "categories": ["Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_ba4f5ae8fc19188c474a"},
+    "bold": {"id":"dl_ec78b4af416c4a01bd43"},
+    "duotone": {"id":"dl_0d7ff7f61cf14d4086f2"},
+    "fill": {"id":"dl_22dd56d04b41ccb3901b"},
+    "light": {"id":"dl_6cf89efc13824d248ab4"},
+    "thin": {"id":"dl_cafa5ed82c4c429987bf"}
+  }
+}

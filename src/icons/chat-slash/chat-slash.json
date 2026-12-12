@@ -1,0 +1,12 @@
+{
+  "tags": ["chat", "chat icon", "chat slash", "chat symbol", "chat-slash", "chat_slash", "conversation", "discuss", "line icon", "message", "outline", "slash", "slash icon", "slash symbol", "talk"],
+  "categories": ["Communication", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b9af0bec718143229fc7"},
+    "bold": {"id":"dl_e3401f3fb96a4b759231"},
+    "duotone": {"id":"dl_0d6ba7be4624401ead6f"},
+    "fill": {"id":"dl_6e7d81cb47b14deeb48f"},
+    "light": {"id":"dl_e2a58036d98042e38bfe"},
+    "thin": {"id":"dl_cea7b2fbffe543caa4e2"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["alcohol", "beer", "beer icon", "beer stein", "beer symbol", "beer-stein", "beer_stein", "drink", "line icon", "mug", "outline", "stein", "stein icon", "stein symbol"],
+  "categories": ["Drinks", "Food"],
+  "styles": {
+    "normal": {"id":"dl_e31c5fc424c4450bbebb"},
+    "bold": {"id":"dl_4ffc7ca1266046c2a722"},
+    "duotone": {"id":"dl_6bcbe20f702d419e97a4"},
+    "fill": {"id":"dl_8a7fa307ea6a48bea322"},
+    "light": {"id":"dl_3911307735c74e1aad10"},
+    "thin": {"id":"dl_807a3aa6de324fb19685"}
+  }
+}

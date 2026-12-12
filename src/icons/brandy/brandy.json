@@ -1,0 +1,12 @@
+{
+  "tags": ["brandy", "brandy icon", "brandy symbol", "line icon", "outline", "brandy variant 0", "brandy variant 1", "brandy variant 2", "brandy variant 3", "brandy variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d1b5b336d9584c2289d2"},
+    "bold": {"id":"dl_53b98cb1d1894c12bf67"},
+    "duotone": {"id":"dl_1f92b49bafc2445daf4e"},
+    "fill": {"id":"dl_6aac5ae5042b4f5fbf4d"},
+    "light": {"id":"dl_471320c1f94445a6ad03"},
+    "thin": {"id":"dl_59b5ea51df144d9bb591"}
+  }
+}

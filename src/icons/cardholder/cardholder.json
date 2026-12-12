@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "cardholder", "cardholder icon", "cardholder symbol", "drive", "line icon", "outline", "vehicle", "cardholder variant 0"],
+  "categories": ["Finance", "Shopping", "Transport", "Vehicles"],
+  "styles": {
+    "normal": {"id":"dl_1a1ab9528a4d49d6837e"},
+    "bold": {"id":"dl_9996fd3f48bc45f58f27"},
+    "duotone": {"id":"dl_60bb83cb6ef540a882a1"},
+    "fill": {"id":"dl_67afd256be36462485aa"},
+    "light": {"id":"dl_73498d91617741b39d0a"},
+    "thin": {"id":"dl_9ae136b86ee54572aa6a"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 presentation", "lucid icon", "lucid symbol", "lucid-3-presentation", "lucid_3 presentation", "lucid_3_presentation", "outline", "presentation", "presentation icon", "presentation symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_f90f2b482c964f8cadd2"},
+    "bold": {"id":"dl_fdd08654aff24a2292a4"},
+    "duotone": {"id":"dl_115adb9b4ff740498e7b"},
+    "fill": {"id":"dl_e7e79fc3be3949d9952f"},
+    "light": {"id":"dl_175552113af34bcf8339"},
+    "thin": {"id":"dl_b095ff9726834cbfb7f7"}
+  }
+}

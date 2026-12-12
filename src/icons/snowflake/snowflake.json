@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 snowflake", "lucid icon", "lucid symbol", "lucid-3-snowflake", "lucid_3 snowflake", "lucid_3_snowflake", "outline", "snowflake", "snowflake icon", "snowflake symbol"],
+  "categories": ["Media", "Nature", "Video", "Weather"],
+  "styles": {
+    "normal": {"id":"dl_e0b61b578b944c8c9876"},
+    "bold": {"id":"dl_b5ec74e109825d89f32e"},
+    "duotone": {"id":"dl_c778f6ded4d7ff60a783"},
+    "fill": {"id":"dl_189f20cedfcf941a4de4"},
+    "light": {"id":"dl_9f88175995e117684a7f"},
+    "thin": {"id":"dl_a1330f85b44f00b5fb5c"}
+  }
+}

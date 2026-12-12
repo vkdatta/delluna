@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "triangle", "triangle icon", "triangle symbol", "wave", "wave icon", "wave symbol", "wave triangle", "wave-triangle", "wave_triangle"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_1d16d8d8f6308ba2d184"},
+    "bold": {"id":"dl_7e98f049152b5e0c9924"},
+    "duotone": {"id":"dl_fc6ea0700db67b0f51dd"},
+    "fill": {"id":"dl_5dbce228541e31825222"},
+    "light": {"id":"dl_2deb3fe869f395e2f6c7"},
+    "thin": {"id":"dl_3068c761d68fd3ffb7a7"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "receipt", "receipt icon", "receipt symbol", "receipt x", "receipt-x", "receipt_x", "receipt x variant 0", "receipt x variant 1"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ccedff324b234f40a0e2"},
+    "bold": {"id":"dl_2734544ba71e491b81ec"},
+    "duotone": {"id":"dl_1a1c7ec6fb274a4e92a8"},
+    "fill": {"id":"dl_8a4c2f5ef33240fa809a"},
+    "light": {"id":"dl_6f2b1d87c42f44518fb7"},
+    "thin": {"id":"dl_0393d60f7bc740dfb843"}
+  }
+}

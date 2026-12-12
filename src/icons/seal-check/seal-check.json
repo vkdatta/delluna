@@ -1,0 +1,12 @@
+{
+  "tags": ["check", "check icon", "check symbol", "complete", "done", "line icon", "ok", "outline", "seal", "seal check", "seal icon", "seal symbol", "seal-check", "seal_check", "success", "tick"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_1bb23074059e439bc66d"},
+    "bold": {"id":"dl_aefe445ee83f98fb275b"},
+    "duotone": {"id":"dl_7d86394a2bcfe6eb54ee"},
+    "fill": {"id":"dl_e56d0764d83ac603756d"},
+    "light": {"id":"dl_085211799d5c0cdda085"},
+    "thin": {"id":"dl_f62101fd562205aca842"}
+  }
+}

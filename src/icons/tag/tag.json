@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "tag", "tag variant 0", "tag variant 1", "tag variant 2", "tag variant 3", "tag variant 4", "tag variant 5", "tag variant 6"],
+  "categories": ["Commerce", "Shopping"],
+  "styles": {
+    "normal": {"id":"dl_22c5d43ef23249698bd2"},
+    "bold": {"id":"dl_0f47c1d8289290675f69"},
+    "duotone": {"id":"dl_19faa37ca525cbb66b2d"},
+    "fill": {"id":"dl_aad770e0222d2468980e"},
+    "light": {"id":"dl_c675b0e280f04dd04383"},
+    "thin": {"id":"dl_506710c7d24db913d498"}
+  }
+}

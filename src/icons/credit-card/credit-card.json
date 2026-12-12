@@ -1,0 +1,12 @@
+{
+  "tags": ["auto", "automobile", "card", "card icon", "card symbol", "change", "credit", "credit card", "credit icon", "credit symbol", "credit-card", "credit_card", "drive", "line icon", "modify", "outline", "pencil", "vehicle", "write"],
+  "categories": ["Actions", "Finance", "Shopping", "Transport", "UI"],
+  "styles": {
+    "normal": {"id":"dl_30fe094e0a0f43d6b8ce"},
+    "bold": {"id":"dl_abe7ca05106f47e68ee5"},
+    "duotone": {"id":"dl_5b2292f0bde0403590ef"},
+    "fill": {"id":"dl_fc0e340ac73a4eb4b4de"},
+    "light": {"id":"dl_a264882a053f4ae0893c"},
+    "thin": {"id":"dl_9491f9ec7308426c8ccf"}
+  }
+}

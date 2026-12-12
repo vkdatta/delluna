@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "bottom", "bottom icon", "bottom symbol", "create", "increase", "line icon", "new", "outline", "plus", "plus icon", "plus symbol", "rows", "rows icon", "rows plus bottom", "rows symbol", "rows-plus-bottom", "rows_plus_bottom"],
+  "categories": ["Actions", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b811c5027ee04713901c"},
+    "bold": {"id":"dl_afd3490119244fce8f7b"},
+    "duotone": {"id":"dl_ddce48accd604921b2af"},
+    "fill": {"id":"dl_5f5122880d1e4d619ed3"},
+    "light": {"id":"dl_014c52ec75fb48f3ab5d"},
+    "thin": {"id":"dl_2a6d6265df124663b16a"}
+  }
+}

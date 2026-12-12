@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "nine", "nine icon", "nine symbol", "number", "number icon", "number nine", "number symbol", "number-nine", "number_nine", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_eaa5d179fd2e4c919fb3"},
+    "bold": {"id":"dl_547104ff665440fb8d35"},
+    "duotone": {"id":"dl_1d9a35aa53c94957953c"},
+    "fill": {"id":"dl_e86866f3b93e4b50b2ca"},
+    "light": {"id":"dl_5dcd6af46bea4e2ea0a8"},
+    "thin": {"id":"dl_33fd5542c0104dd492d2"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "vignette", "vignette icon", "vignette symbol", "vignette variant 0", "vignette variant 1", "vignette variant 2", "vignette variant 3", "vignette variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b61ca57f90f07efc6e69"},
+    "bold": {"id":"dl_1a75321e599d48d6c8c6"},
+    "duotone": {"id":"dl_867cc7fbb40727a1548a"},
+    "fill": {"id":"dl_422f743ebe28c7b6a3aa"},
+    "light": {"id":"dl_7a46dd09665804ee954b"},
+    "thin": {"id":"dl_935b6dadd643df3932d9"}
+  }
+}

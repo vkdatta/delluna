@@ -1,0 +1,8 @@
+{
+  "tags": ["box", "check", "check icon", "check symbol", "complete", "done", "indeterminate", "indeterminate check box", "indeterminate icon", "indeterminate symbol", "indeterminate-check-box", "indeterminate_check_box", "line icon", "ok", "outline", "success", "tick"],
+  "categories": ["Actions", "Media", "UI", "Video"],
+  "styles": {
+    "normal": {"id":"dl_a5f47257758f12c43c56"},
+    "fill": {"id":"dl_b6f003b9af4de78f6f21"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["battery", "battery charging vertical", "battery icon", "battery symbol", "battery-charging-vertical", "battery_charging_vertical", "charge", "charging", "charging icon", "charging symbol", "energy", "level", "line icon", "outline", "power", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "normal": {"id":"dl_8780c13795364063aef7"},
+    "bold": {"id":"dl_b581ae16f66348c89aa3"},
+    "duotone": {"id":"dl_9aaedce1a5e443ae94c9"},
+    "fill": {"id":"dl_f2de4d0314e848b4b304"},
+    "light": {"id":"dl_ab4d5484b8e64f84b07b"},
+    "thin": {"id":"dl_f612daad4ac147ca883f"}
+  }
+}

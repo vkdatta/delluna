@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "arrow icon", "arrow left", "arrow symbol", "arrow-left", "arrow_left", "direction", "left", "left icon", "left symbol", "line icon", "navigation arrow", "outline", "pointer", "pointing"],
+  "categories": ["Arrows", "Direction", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_9d9b8d4d5cca47ab8649"},
+    "bold": {"id":"dl_d5bb7e4248df4a8aa0b2"},
+    "duotone": {"id":"dl_2c98246063764a729a49"},
+    "fill": {"id":"dl_52c54e2fc5d94c85b264"},
+    "light": {"id":"dl_a92e48d4cf65420290e2"},
+    "thin": {"id":"dl_b5286af2efee43548611"}
+  }
+}

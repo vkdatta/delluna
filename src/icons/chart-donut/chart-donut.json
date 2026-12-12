@@ -1,0 +1,12 @@
+{
+  "tags": ["analytics", "chart", "chart donut", "chart icon", "chart symbol", "chart-donut", "chart_donut", "data viz", "donut", "donut icon", "donut symbol", "graph", "line icon", "outline", "statistics"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_2178753e95194488b28b"},
+    "bold": {"id":"dl_fb8035e062554775b19a"},
+    "duotone": {"id":"dl_03f34a473c1f4238959a"},
+    "fill": {"id":"dl_32e63fcc267a46b09078"},
+    "light": {"id":"dl_966c086572a34837a08b"},
+    "thin": {"id":"dl_27974af4aa0d4800ad3d"}
+  }
+}

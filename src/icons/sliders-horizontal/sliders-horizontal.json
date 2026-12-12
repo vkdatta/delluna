@@ -1,0 +1,12 @@
+{
+  "tags": ["horizontal", "horizontal icon", "horizontal symbol", "line icon", "outline", "sliders", "sliders horizontal", "sliders icon", "sliders symbol", "sliders-horizontal", "sliders_horizontal"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_cb26de5bcb1ace9c7fc9"},
+    "bold": {"id":"dl_69844bebdd8657df5781"},
+    "duotone": {"id":"dl_45f7f6de67251f07437b"},
+    "fill": {"id":"dl_844f553e4d03cdbad588"},
+    "light": {"id":"dl_2ada9ad7025467e84966"},
+    "thin": {"id":"dl_9ed382c1f9412aadee6b"}
+  }
+}

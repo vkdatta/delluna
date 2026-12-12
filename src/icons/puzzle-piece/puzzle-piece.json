@@ -1,0 +1,12 @@
+{
+  "tags": ["chart", "line icon", "outline", "piece", "piece icon", "piece symbol", "puzzle", "puzzle icon", "puzzle piece", "puzzle symbol", "puzzle-piece", "puzzle_piece", "statistics"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_6ced78f09ef3494a93c5"},
+    "bold": {"id":"dl_85447ea816b144a78646"},
+    "duotone": {"id":"dl_8734f6033d61462996c9"},
+    "fill": {"id":"dl_112c8fdc0a224f40bdd0"},
+    "light": {"id":"dl_8714e76b593f468581d3"},
+    "thin": {"id":"dl_6217985940b14db4ae0b"}
+  }
+}

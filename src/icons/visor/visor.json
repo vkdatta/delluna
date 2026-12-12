@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "visor", "visor icon", "visor symbol", "visor variant 0", "visor variant 1", "visor variant 2", "visor variant 3", "visor variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_880d7f5473ea67a96f5f"},
+    "bold": {"id":"dl_6c5f62755a7fec9be092"},
+    "duotone": {"id":"dl_4ef79fa8fb33d45f41c0"},
+    "fill": {"id":"dl_047a1d5b2a7a70d45282"},
+    "light": {"id":"dl_d0543e41369dfe8d4dec"},
+    "thin": {"id":"dl_718eaa9799159bfd6caa"}
+  }
+}

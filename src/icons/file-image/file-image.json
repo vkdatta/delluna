@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "document", "file", "file icon", "file symbol", "image icon", "image symbol", "line icon", "lucid", "lucid 2 file image", "lucid icon", "lucid symbol", "lucid-2-file-image", "lucid_2 file image", "lucid_2_file_image", "outline", "paper"],
+  "categories": ["Documents", "Files", "Media", "Photography"],
+  "styles": {
+    "normal": {"id":"dl_b9e00dd4887147c3a595"},
+    "bold": {"id":"dl_3d2e86c81077493da408"},
+    "duotone": {"id":"dl_32f97d4af89f4b97aef5"},
+    "fill": {"id":"dl_a5f517dad7a649f0ba3c"},
+    "light": {"id":"dl_6855bf60552c4620a317"},
+    "thin": {"id":"dl_d66c4f65e8174a8082e0"}
+  }
+}

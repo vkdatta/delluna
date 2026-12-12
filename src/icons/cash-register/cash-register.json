@@ -1,0 +1,12 @@
+{
+  "tags": ["cash", "cash icon", "cash register", "cash symbol", "cash-register", "cash_register", "line icon", "outline", "register", "register icon", "register symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_ce7506fe0cca4ed8b6dd"},
+    "bold": {"id":"dl_0881d2aec3e749c297c6"},
+    "duotone": {"id":"dl_0e0d89f956454cbaa21b"},
+    "fill": {"id":"dl_aa248b91be2d41bcbd6b"},
+    "light": {"id":"dl_308730f3b9314c7e8dfa"},
+    "thin": {"id":"dl_b9a18f43dd3a45558ced"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "subscript", "subscript icon", "subscript symbol", "text", "text icon", "text subscript", "text symbol", "text-subscript", "text_subscript"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_2da5bccbb8a24dbd76af"},
+    "bold": {"id":"dl_611d0b5c9c11c6bbed66"},
+    "duotone": {"id":"dl_92fb142f1c6643e969a3"},
+    "fill": {"id":"dl_990f8ab3eec1392dc65f"},
+    "light": {"id":"dl_f2840a108a9adde533ea"},
+    "thin": {"id":"dl_b34a251610c7b8d47399"}
+  }
+}

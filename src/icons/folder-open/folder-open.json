@@ -1,0 +1,12 @@
+{
+  "tags": ["directory", "files", "folder", "folder icon", "folder symbol", "line icon", "lucid", "lucid 2 folder open", "lucid icon", "lucid symbol", "lucid-2-folder-open", "lucid_2 folder open", "lucid_2_folder_open", "open", "open icon", "open symbol", "organize", "outline"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_fdf9e76875f74e1b83a2"},
+    "bold": {"id":"dl_ac8fe4bb4e3648ecb62f"},
+    "duotone": {"id":"dl_7c27b32d0afe4981aaa7"},
+    "fill": {"id":"dl_06c74b0cb3af4c95a10c"},
+    "light": {"id":"dl_43e8cf7b275047db8ad0"},
+    "thin": {"id":"dl_d261afbafe394543b305"}
+  }
+}

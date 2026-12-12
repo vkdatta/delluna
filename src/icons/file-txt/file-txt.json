@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "document", "file", "file icon", "file symbol", "file txt", "file-txt", "file_txt", "line icon", "outline", "paper", "txt"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_1a10b15c92714a3dbb55"},
+    "bold": {"id":"dl_715972e522d64e2a9e75"},
+    "duotone": {"id":"dl_da13f64d0e9f4eb09bc6"},
+    "fill": {"id":"dl_d31a41b3f5144688bace"},
+    "light": {"id":"dl_20c1878074a045a581c8"},
+    "thin": {"id":"dl_06b73ee8bbf641e4890a"}
+  }
+}

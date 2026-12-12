@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 palette", "lucid icon", "lucid symbol", "lucid-3-palette", "lucid_3 palette", "lucid_3_palette", "outline", "palette", "palette icon", "palette symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_a482b06081964538af4d"},
+    "bold": {"id":"dl_63ae6b4bafb94efea878"},
+    "duotone": {"id":"dl_8383c56419724c64ba92"},
+    "fill": {"id":"dl_0eb76826866044a097b7"},
+    "light": {"id":"dl_9213e1905d0642818328"},
+    "thin": {"id":"dl_b752d1c8c0fb4f59b47d"}
+  }
+}

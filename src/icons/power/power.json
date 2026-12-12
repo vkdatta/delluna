@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 power", "lucid icon", "lucid symbol", "lucid-3-power", "lucid_3 power", "lucid_3_power", "outline", "power", "power icon", "power symbol"],
+  "categories": ["Devices", "Power"],
+  "styles": {
+    "normal": {"id":"dl_4559f4e6212549589861"},
+    "bold": {"id":"dl_0c6838c7db9f4581b077"},
+    "duotone": {"id":"dl_5b5721daf5c648078658"},
+    "fill": {"id":"dl_1f33a422e6d6461583c4"},
+    "light": {"id":"dl_a22f7f352e6d4cb3af89"},
+    "thin": {"id":"dl_aa521b10a0b44eb5b93c"}
+  }
+}

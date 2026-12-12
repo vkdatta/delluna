@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "memory", "memory icon", "memory symbol", "outline", "memory variant 0", "memory variant 1", "memory variant 2", "memory variant 3", "memory variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_179e64cc9bcdd256e1fe"},
+    "bold": {"id":"dl_3330cddb60aa47bc9bb0"},
+    "duotone": {"id":"dl_38e1b6d7c7614ccfa655"},
+    "fill": {"id":"dl_4575ba34b5247a632774"},
+    "light": {"id":"dl_10936428b5104dff84bc"},
+    "thin": {"id":"dl_c2c8334434634e71a958"}
+  }
+}

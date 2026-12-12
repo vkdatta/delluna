@@ -1,0 +1,12 @@
+{
+  "tags": ["drop", "drop icon", "drop simple", "drop symbol", "drop-simple", "drop_simple", "line icon", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_d4cd8fe355f549159953"},
+    "bold": {"id":"dl_0d3f15e4314f4970af7d"},
+    "duotone": {"id":"dl_b5f5867d47d24be382c6"},
+    "fill": {"id":"dl_c4fe71fcafa548c99ade"},
+    "light": {"id":"dl_cd2c83d1c0864320a188"},
+    "thin": {"id":"dl_1808ca0c88754f3c8d21"}
+  }
+}

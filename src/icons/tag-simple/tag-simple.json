@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "simple", "simple icon", "simple symbol", "tag", "tag simple", "tag-simple", "tag_simple", "tag simple variant 0"],
+  "categories": ["Commerce", "Media", "Shopping", "Video"],
+  "styles": {
+    "normal": {"id":"dl_ef0c9726728712fe678e"},
+    "bold": {"id":"dl_5853da9a84d33197cdd9"},
+    "duotone": {"id":"dl_cf2b544df5a837e8b509"},
+    "fill": {"id":"dl_2398183dcd51a46018b5"},
+    "light": {"id":"dl_6aa0e0ce392d404024d0"},
+    "thin": {"id":"dl_820456de27f448c09c55"}
+  }
+}

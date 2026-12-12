@@ -1,0 +1,12 @@
+{
+  "tags": ["globe", "globe hemisphere west", "globe icon", "globe symbol", "globe-hemisphere-west", "globe_hemisphere_west", "hemisphere", "hemisphere icon", "hemisphere symbol", "line icon", "outline", "west", "west icon", "west symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b1ee50cb576d4edd95aa"},
+    "bold": {"id":"dl_bebc114615c84a05b233"},
+    "duotone": {"id":"dl_6fe36e3dc5f941b89fd2"},
+    "fill": {"id":"dl_57f8da70916b42e68446"},
+    "light": {"id":"dl_8a196b4761e247f3a909"},
+    "thin": {"id":"dl_73dbd7349e404967b6cc"}
+  }
+}

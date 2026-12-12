@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "lucid", "lucid 3 sailboat", "lucid icon", "lucid symbol", "lucid-3-sailboat", "lucid_3 sailboat", "lucid_3_sailboat", "outline", "sailboat", "sailboat icon", "sailboat symbol"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_a7564e1b67d84cb6befc"},
+    "bold": {"id":"dl_89d6ef35093314e0067b"},
+    "duotone": {"id":"dl_3f56e49f52468e293de2"},
+    "fill": {"id":"dl_0ba4980c6915dc8cbbb0"},
+    "light": {"id":"dl_8ad829d929fbd29a977e"},
+    "thin": {"id":"dl_ca9b7d4438ad5fe91f8a"}
+  }
+}

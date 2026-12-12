@@ -1,0 +1,12 @@
+{
+  "tags": ["country", "finish", "flag", "flag icon", "flag pennant", "flag symbol", "flag-pennant", "flag_pennant", "goal", "line icon", "outline", "pennant", "pennant icon", "pennant symbol"],
+  "categories": ["Markers", "Symbols"],
+  "styles": {
+    "normal": {"id":"dl_61fe040a7055474abab7"},
+    "bold": {"id":"dl_dd34f8c7ad3549858156"},
+    "duotone": {"id":"dl_df93ca87da124f87a1eb"},
+    "fill": {"id":"dl_d3a1597b9ee0466fbb34"},
+    "light": {"id":"dl_c14b0f3bc6f14593a748"},
+    "thin": {"id":"dl_3f5e68c7bccd4139bc8f"}
+  }
+}

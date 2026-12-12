@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "pulse", "pulse icon", "pulse symbol", "pulse variant 0", "pulse variant 1", "pulse variant 2", "pulse variant 3", "pulse variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0b7b1a73c5c445d58214"},
+    "bold": {"id":"dl_93330a621aa547128192"},
+    "duotone": {"id":"dl_42ce226f415f434ab82c"},
+    "fill": {"id":"dl_ab6a8f675024456a977a"},
+    "light": {"id":"dl_e1e7a3a679294a3f836a"},
+    "thin": {"id":"dl_3b323cd694de43bf8efe"}
+  }
+}

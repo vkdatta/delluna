@@ -1,0 +1,12 @@
+{
+  "tags": ["align", "align icon", "align left", "align symbol", "align-left", "align_left", "left", "left icon", "left symbol", "line icon", "outline"],
+  "categories": ["Arrows", "Direction"],
+  "styles": {
+    "normal": {"id":"dl_540c27efb9b54b0bae42"},
+    "bold": {"id":"dl_a5e8f3742f7b4f1daa82"},
+    "duotone": {"id":"dl_c74ebfb920804023b950"},
+    "fill": {"id":"dl_e456f98b8c964c51bbdb"},
+    "light": {"id":"dl_6551c8876fda45fc90fb"},
+    "thin": {"id":"dl_3c23fd36b2384723bff7"}
+  }
+}

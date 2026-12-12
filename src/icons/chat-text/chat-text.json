@@ -1,0 +1,12 @@
+{
+  "tags": ["chat", "chat icon", "chat symbol", "chat text", "chat-text", "chat_text", "conversation", "discuss", "line icon", "message", "outline", "talk", "text", "text icon", "text symbol"],
+  "categories": ["Communication", "Documents", "Files", "UI"],
+  "styles": {
+    "normal": {"id":"dl_2c4412ea4b4b431ba17d"},
+    "bold": {"id":"dl_b7f780f1294340c39b1f"},
+    "duotone": {"id":"dl_939dba10376c4e20a0fc"},
+    "fill": {"id":"dl_5d96d2ca82df4e288332"},
+    "light": {"id":"dl_a0fe5206979a4844be49"},
+    "thin": {"id":"dl_14dc5c482ec94d849483"}
+  }
+}

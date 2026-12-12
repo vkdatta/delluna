@@ -1,0 +1,12 @@
+{
+  "tags": ["alarm", "alert", "bell", "bell icon", "bell symbol", "line icon", "lucid", "lucid 1 bell", "lucid icon", "lucid symbol", "lucid-1-bell", "lucid_1 bell", "lucid_1_bell", "notification", "outline", "reminder"],
+  "categories": ["Notifications", "UI"],
+  "styles": {
+    "normal": {"id":"dl_521a72aff5d74cc5b20d"},
+    "bold": {"id":"dl_7e3b896a7bef4fe7ac1a"},
+    "duotone": {"id":"dl_c76788f0e59f4a20b190"},
+    "fill": {"id":"dl_1134ccaca2704c51ba27"},
+    "light": {"id":"dl_4dd3841f26ef47c3b442"},
+    "thin": {"id":"dl_597f42b5d1ad4aadb2ca"}
+  }
+}

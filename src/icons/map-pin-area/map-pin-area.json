@@ -1,0 +1,12 @@
+{
+  "tags": ["area", "area icon", "area symbol", "directions", "geography", "line icon", "location", "map", "map pin area", "map-pin-area", "map_pin_area", "navigation", "outline", "pin"],
+  "categories": ["Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_fd786975a4b9460c892f"},
+    "bold": {"id":"dl_7ff7d47579394ce08320"},
+    "duotone": {"id":"dl_c3d23d4ff3bb4d5684ad"},
+    "fill": {"id":"dl_78e3506e86a54d7ba46c"},
+    "light": {"id":"dl_a565fc15aeaf4eda8280"},
+    "thin": {"id":"dl_a06795e69df047e0b05f"}
+  }
+}

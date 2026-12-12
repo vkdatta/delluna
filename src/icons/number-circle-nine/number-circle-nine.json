@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "line icon", "nine", "nine icon", "nine symbol", "number", "number circle nine", "number icon", "number symbol", "number-circle-nine", "number_circle_nine", "outline"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_f37cdc4fe69f441194fc"},
+    "bold": {"id":"dl_12ee073e949b461aaeca"},
+    "duotone": {"id":"dl_e3f1c8f882274225a24b"},
+    "fill": {"id":"dl_f09a9643f3e34dafa4e4"},
+    "light": {"id":"dl_e7c5d636e5be4ead9b25"},
+    "thin": {"id":"dl_19994ae6686745b1a015"}
+  }
+}

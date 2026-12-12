@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "speaker", "speaker icon", "speaker symbol", "speaker x", "speaker-x", "speaker_x", "speaker x variant 0", "speaker x variant 1"],
+  "categories": ["Audio", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_0c178e870ab7e0e57911"},
+    "bold": {"id":"dl_0707aabf2d273e1f7e31"},
+    "duotone": {"id":"dl_7d0e772b9abc9454640a"},
+    "fill": {"id":"dl_bc6881ddbeba746a7f4f"},
+    "light": {"id":"dl_beca745b989a864512aa"},
+    "thin": {"id":"dl_2ce76b04d47be079be64"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["infinity", "infinity icon", "infinity symbol", "line icon", "lucid", "lucid 2 infinity", "lucid icon", "lucid symbol", "lucid-2-infinity", "lucid_2 infinity", "lucid_2_infinity", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_7fabe8b697f140b5a5ea"},
+    "bold": {"id":"dl_d80ccf5a0b074477a4fb"},
+    "duotone": {"id":"dl_965b991d21064fe09845"},
+    "fill": {"id":"dl_b1ddef7fb66346b6863a"},
+    "light": {"id":"dl_f9656623799f4a27a4b9"},
+    "thin": {"id":"dl_7d37b46e6d3149228b8e"}
+  }
+}

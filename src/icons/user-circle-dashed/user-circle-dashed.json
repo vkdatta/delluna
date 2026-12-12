@@ -1,0 +1,12 @@
+{
+  "tags": ["account", "avatar", "circle", "circle icon", "circle symbol", "dashed", "dashed icon", "dashed symbol", "line icon", "outline", "person", "profile", "user", "user circle dashed", "user icon", "user symbol", "user-circle-dashed", "user_circle_dashed"],
+  "categories": ["Geometry", "Shapes", "UI", "Users"],
+  "styles": {
+    "normal": {"id":"dl_eee5460a81ba9a658819"},
+    "bold": {"id":"dl_8c54b27a6c313d092066"},
+    "duotone": {"id":"dl_5a39b752cb172c2de2fb"},
+    "fill": {"id":"dl_c0cc1b32198f6a19cfe8"},
+    "light": {"id":"dl_c1ab0c34af6a32ea117c"},
+    "thin": {"id":"dl_618d3118c2fbd3d62df6"}
+  }
+}

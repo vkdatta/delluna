@@ -1,0 +1,12 @@
+{
+  "tags": ["lightning", "lightning icon", "lightning symbol", "line icon", "outline", "lightning variant 0", "lightning variant 1", "lightning variant 2", "lightning variant 3", "lightning variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b262026c923a42299e0b"},
+    "bold": {"id":"dl_074a2928b148497d8351"},
+    "duotone": {"id":"dl_0fed22bc5e5a489381e6"},
+    "fill": {"id":"dl_436113205fa24ad4bd0d"},
+    "light": {"id":"dl_3a7092f378a24289952a"},
+    "thin": {"id":"dl_f30ee5122fb64707a2cf"}
+  }
+}

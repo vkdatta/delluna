@@ -1,0 +1,12 @@
+{
+  "tags": ["buildings", "buildings icon", "buildings symbol", "line icon", "outline", "buildings variant 0", "buildings variant 1", "buildings variant 2", "buildings variant 3", "buildings variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_fa2a6cca20814b51ad0d"},
+    "bold": {"id":"dl_1fd448e7477e432099b0"},
+    "duotone": {"id":"dl_1c5bba615ba3412b9f6a"},
+    "fill": {"id":"dl_7e647561b3334720b230"},
+    "light": {"id":"dl_1f0cd87d05f746cb82f1"},
+    "thin": {"id":"dl_0189584b5d2d4efabf13"}
+  }
+}

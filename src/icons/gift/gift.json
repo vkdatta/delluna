@@ -1,0 +1,12 @@
+{
+  "tags": ["box", "gift", "gift icon", "gift symbol", "line icon", "lucid", "lucid 2 gift", "lucid icon", "lucid symbol", "lucid-2-gift", "lucid_2 gift", "lucid_2_gift", "outline", "present", "reward", "surprise"],
+  "categories": ["Commerce", "Shopping"],
+  "styles": {
+    "normal": {"id":"dl_c308e3a8301a4b9b8b77"},
+    "bold": {"id":"dl_64bbeea3bb3045f39986"},
+    "duotone": {"id":"dl_63aae71faf2e4d0180ba"},
+    "fill": {"id":"dl_d41d5de8032e4250a79b"},
+    "light": {"id":"dl_fe17e3214f89478f81bb"},
+    "thin": {"id":"dl_a003b64c76d84b8ebab7"}
+  }
+}

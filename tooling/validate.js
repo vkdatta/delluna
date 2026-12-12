@@ -1,10 +1,11 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const fam = require('./lib/families');
 
 const root = path.resolve(__dirname, '..');
 const src = path.join(root, 'src/icons');
-const metadataDir = path.join(root, 'src/metadata');
+const cfg = fam.loadConfig(root);
 const registryDir = path.join(root, 'registry');
 
 function walk(dir) {
@@ -55,13 +56,16 @@ for (const file of files) {
   assert(/^\s*<svg\b/i.test(raw) && /<\/svg>\s*$/i.test(raw), `Invalid SVG: ${rel}`);
   assert(item.hash === hash(raw), `Registry hash mismatch for ${name}`);
 
-  const metaPath = path.join(metadataDir, `${name}.json`);
-  if (fs.existsSync(metaPath)) {
-    const meta = readJSON(metaPath);
-    assert(meta && typeof meta === 'object' && !Array.isArray(meta), `Invalid metadata: ${name}`);
-    if (meta.id) assert(meta.id === item.id, `Metadata ID mismatch for ${name}`);
-    if (meta.tags) assert(JSON.stringify([...new Set(meta.tags.map(String))]) === JSON.stringify(item.tags), `Metadata tags mismatch for ${name}`);
-  }
+  // Organised layout: <container>/<family>/<name>.svg with a shared <family>.json beside it.
+  const parsed = fam.parseName(name, cfg);
+  assert(item.family === parsed.family && item.style === parsed.style, `Registry family/style mismatch for ${name}`);
+  assert(path.posix.basename(path.posix.dirname(rel)) === parsed.family, `Icon ${rel} is not inside its family folder "${parsed.family}/". Run npm run organise.`);
+  const metaPath = path.join(path.dirname(file), `${parsed.family}.json`);
+  assert(fs.existsSync(metaPath), `Missing family metadata ${path.posix.dirname(rel)}/${parsed.family}.json. Run npm run organise.`);
+  const meta = readJSON(metaPath);
+  assert(meta && typeof meta === 'object' && !Array.isArray(meta), `Invalid metadata: ${parsed.family}`);
+  if (meta.styles && meta.styles[parsed.style] && meta.styles[parsed.style].id) assert(meta.styles[parsed.style].id === item.id, `Metadata ID mismatch for ${name}`);
+  if (meta.tags) assert(JSON.stringify([...new Set(meta.tags.map(String))]) === JSON.stringify(item.tags), `Metadata tags mismatch for ${name}`);
 
   const distIcon = path.join(root, 'dist/icons', ...rel.split('/'));
   assert(fs.existsSync(distIcon), `Missing dist icon: ${rel}`);
@@ -89,6 +93,30 @@ for (const [tag, names] of Object.entries(tags.tags || {})) {
   for (const name of names) assert(indexByName.has(name), `Tag ${tag} references unknown icon ${name}`);
 }
 
+assert(!fs.existsSync(path.join(root, 'src/metadata')), 'src/metadata must not exist: metadata lives in <family>/<family>.json. Run npm run organise.');
+const familiesFile = path.join(registryDir, 'families.json');
+assert(fs.existsSync(familiesFile), 'Generated registry is missing: registry/families.json');
+const familiesData = readJSON(familiesFile).families;
+for (const [family, entry] of Object.entries(familiesData)) {
+  for (const [style, fileName] of Object.entries(entry.styles)) {
+    assert(indexByName.has(fileName), `Family ${family} lists unknown icon ${fileName}`);
+    assert(fileName === fam.fileName(family, style), `Family ${family} lists ${fileName} for style ${style}`);
+  }
+}
+assert(JSON.stringify(manifest.styleSuffixes) === JSON.stringify(cfg.styles), 'Manifest style suffixes do not match general_suffix.txt');
+
+// pointers: one target per source, real icons are never sources, every target exists.
+const pointersPath = path.join(root, 'pointers.jsonl');
+const pointerMap = fam.parsePointers(fs.existsSync(pointersPath) ? fs.readFileSync(pointersPath, 'utf8') : '');
+const ctx = { cfg, hasFile: n => indexByName.has(n), hasFamily: n => Object.prototype.hasOwnProperty.call(familiesData, n), pointers: pointerMap };
+for (const [source, target] of pointerMap) {
+  assert(!indexByName.has(source), `pointers.jsonl: "${source}" is a real icon and cannot also be a pointer source`);
+  assert(fam.targetExists(target, ctx), `pointers.jsonl: "${source}" points to missing icon "${target}"`);
+  assert(fam.resolveName(source, ctx), `pointers.jsonl: "${source}" does not resolve to an icon`);
+  assert(!pointerMap.has(target), `pointers.jsonl: "${source}" points to "${target}" which is itself a pointer (chains must be collapsed)`);
+}
+assert(manifest.pointerCount === pointerMap.size, 'Manifest pointer count does not match pointers.jsonl');
+
 assert(!fs.existsSync(path.join(root, 'registry.json')), 'Legacy root registry.json must not exist');
 assert(!fs.existsSync(path.join(registryDir, 'icons.json')), 'Legacy registry/icons.json must not exist');
 assert(!fs.existsSync(path.join(root, 'dist/registry.json')), 'Legacy dist/registry.json must not exist');
@@ -99,9 +127,9 @@ assert(fs.existsSync(fullPath), 'Missing dist/delluna-full.js');
 const full = fs.readFileSync(fullPath, 'utf8');
 const marker = 'var ICONS_RAW = ';
 const start = full.indexOf(marker);
-const geometry = full.indexOf('\n  // ---- geometry', start);
-const end = geometry >= 0 ? full.lastIndexOf('};', geometry) + 1 : -1;
-assert(start >= 0 && end >= 0, 'Full bundle marker is malformed');
+const end = full.indexOf(';\n  var ALIASES = {};', start);
+assert(start >= 0 && end >= 0, 'Full bundle marker is malformed (ICONS_RAW / ALIASES)');
+assert(/var POINTERS = \{/.test(full) && /var STYLE_SUFFIXES = \[/.test(full), 'Full bundle is missing POINTERS / STYLE_SUFFIXES');
 const embedded = JSON.parse(full.slice(start + marker.length, end));
 assert(Object.keys(embedded).length === files.length, `Full bundle count ${Object.keys(embedded).length} != source count ${files.length}`);
 

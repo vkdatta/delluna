@@ -1,0 +1,12 @@
+{
+  "tags": ["calculator", "calculator icon", "calculator symbol", "line icon", "lucid", "lucid 1 calculator", "lucid icon", "lucid symbol", "lucid-1-calculator", "lucid_1 calculator", "lucid_1_calculator", "outline"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_4b87c1eda3f444ac9578"},
+    "bold": {"id":"dl_67d9b62580be412fa266"},
+    "duotone": {"id":"dl_0448a2bf88974f828dce"},
+    "fill": {"id":"dl_143f74ceedcf457f869f"},
+    "light": {"id":"dl_f85ec27f37d04c3192f8"},
+    "thin": {"id":"dl_9c9cbc822ddf42718485"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "tipi", "tipi icon", "tipi symbol", "tipi variant 0", "tipi variant 1", "tipi variant 2", "tipi variant 3", "tipi variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_b8d8d1e2853db67f9f6e"},
+    "bold": {"id":"dl_451ee6fe425b78b939f6"},
+    "duotone": {"id":"dl_f3d75db531d710497201"},
+    "fill": {"id":"dl_c1e33288bfdb295bf9c0"},
+    "light": {"id":"dl_cfa68954f03490bc0621"},
+    "thin": {"id":"dl_8b60c78c673ceb97536d"}
+  }
+}

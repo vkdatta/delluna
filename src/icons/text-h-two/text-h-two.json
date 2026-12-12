@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "text", "text h two", "text icon", "text symbol", "text-h-two", "text_h_two", "two", "text h two variant 0"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_379c93ba9a157d56a807"},
+    "bold": {"id":"dl_28cfec7bef3bb627cef4"},
+    "duotone": {"id":"dl_2eaec59411e8d68dadcd"},
+    "fill": {"id":"dl_bdcf7eea271807ca6604"},
+    "light": {"id":"dl_b7518c5667ac16d42bf4"},
+    "thin": {"id":"dl_d9484b7d642c3fa4d93c"}
+  }
+}

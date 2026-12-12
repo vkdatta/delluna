@@ -1,0 +1,12 @@
+{
+  "tags": ["add", "create", "directory", "files", "folder", "folder icon", "folder simple plus", "folder symbol", "folder-simple-plus", "folder_simple_plus", "increase", "line icon", "new", "organize", "outline", "plus", "plus icon", "plus symbol", "simple", "simple icon", "simple symbol"],
+  "categories": ["Actions", "Documents", "Files", "Media", "UI"],
+  "styles": {
+    "normal": {"id":"dl_de4c80fecb2b434fa34a"},
+    "bold": {"id":"dl_cc9ccd66d174419c805c"},
+    "duotone": {"id":"dl_ce9ac2779bea46a48e71"},
+    "fill": {"id":"dl_10f7faceafc44db28999"},
+    "light": {"id":"dl_2df631921af7470f9356"},
+    "thin": {"id":"dl_51db32cdc2004c4cb348"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["dashed", "dashed icon", "dashed symbol", "directory", "files", "folder", "folder icon", "folder simple dashed", "folder symbol", "folder-simple-dashed", "folder_simple_dashed", "line icon", "organize", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Documents", "Files", "Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_8a89d29cb964493cb5a9"},
+    "bold": {"id":"dl_79406ed8df044443866b"},
+    "duotone": {"id":"dl_892683d7f7f34d2ca5d6"},
+    "fill": {"id":"dl_807f8d8488a449329246"},
+    "light": {"id":"dl_5e7b9eae24f64ef7bc96"},
+    "thin": {"id":"dl_fbccedaa3092412fae67"}
+  }
+}

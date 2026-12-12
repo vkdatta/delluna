@@ -20,6 +20,49 @@
 if (!window.IC) {
   var ICONS_RAW = {};
   var ALIASES = {};
+  // POINTERS: deleted/renamed icon -> replacement (from pointers.jsonl, generated at build time).
+  var POINTERS = {};
+  // STYLE_SUFFIXES: generated from general_suffix.txt at build time.
+  var STYLE_SUFFIXES = [];
+  var STYLE_FALLBACK = {
+    normal: ['normal', 'light', 'bold', 'thin', 'fill', 'duotone'],
+    bold: ['bold', 'normal', 'fill', 'light', 'thin', 'duotone'],
+    light: ['light', 'normal', 'thin', 'bold', 'fill', 'duotone'],
+    thin: ['thin', 'light', 'normal', 'bold', 'fill', 'duotone'],
+    fill: ['fill', 'duotone', 'bold', 'normal', 'light', 'thin'],
+    duotone: ['duotone', 'fill', 'normal', 'bold', 'light', 'thin']
+  };
+  function hasIcon(key) { return Object.prototype.hasOwnProperty.call(ICONS_RAW, key); }
+  function parseIconName(name) {
+    var text = String(name), lower = text.toLowerCase();
+    for (var i = 0; i < STYLE_SUFFIXES.length; i++) {
+      var s = STYLE_SUFFIXES[i];
+      if (lower.length > s.length + 1 && lower.slice(-(s.length + 1)) === '-' + s) return { family: text.slice(0, -(s.length + 1)), style: s };
+    }
+    return { family: text, style: 'normal' };
+  }
+  function styleOrder(style) { return STYLE_FALLBACK[style] || [style, 'normal', 'fill'].concat(STYLE_SUFFIXES); }
+  function fileFor(family, style) { return style === 'normal' ? family : family + '-' + style; }
+  // Same resolution order as runtime/delluna.js: exact icon, exact pointer, another style of
+  // the same family, family pointer. Returns the real icon name or null.
+  function resolveKey(name, depth) {
+    depth = depth || 0;
+    var key = String(name || '');
+    if (!key || depth > 8) return null;
+    if (hasIcon(key)) return key;
+    var p = parseIconName(key);
+    var hit;
+    function viaPointer(target) {
+      var t = parseIconName(target);
+      return resolveKey(t.style !== 'normal' ? target : fileFor(t.family, p.style), depth + 1);
+    }
+    if (Object.prototype.hasOwnProperty.call(ALIASES, key)) { hit = resolveKey(ALIASES[key], depth + 1); if (hit) return hit; }
+    if (Object.prototype.hasOwnProperty.call(POINTERS, key)) { hit = viaPointer(POINTERS[key]); if (hit) return hit; }
+    var order = styleOrder(p.style);
+    for (var i = 0; i < order.length; i++) { var c = fileFor(p.family, order[i]); if (hasIcon(c)) return c; }
+    if (p.family !== key && Object.prototype.hasOwnProperty.call(POINTERS, p.family)) { hit = viaPointer(POINTERS[p.family]); if (hit) return hit; }
+    return null;
+  }
 
   // ---- geometry: parse an <svg>...</svg> string into attrs/inner/size ----
   function parseSvg(str) {
@@ -181,7 +224,8 @@ if (!window.IC) {
   var renderUid = 0;
 
   function renderIcon(name) {
-    var raw = ICONS_RAW[name];
+    var resolved = resolveKey(name);
+    var raw = resolved ? ICONS_RAW[resolved] : '';
     if (!raw) return '';
     var parsed = parseSvg(raw);
     if (!parsed) return raw;
@@ -224,17 +268,17 @@ if (!window.IC) {
     resolve: resolveConfig,
     getConfig: function () { return JSON.parse(JSON.stringify(CONFIG)); },
     variantNames: Object.keys(FAMILIES),
-    iconNames: Object.keys(ICONS_RAW).concat(Object.keys(ALIASES))
+    iconNames: Object.keys(ICONS_RAW).concat(Object.keys(ALIASES)).concat(Object.keys(POINTERS))
   };
 
   var IC = new Proxy({}, {
     get: function (target, prop) {
       if (typeof prop !== 'string') return undefined;
-      var key = ALIASES[prop] || prop;
-      if (!ICONS_RAW.hasOwnProperty(key)) return undefined;
-      return renderIcon(key);
+      var key = resolveKey(prop);
+      if (!key) return undefined;
+      return renderIcon(prop);
     },
-    has: function (target, prop) { return ICONS_RAW.hasOwnProperty(prop) || ALIASES.hasOwnProperty(prop); },
+    has: function (target, prop) { return typeof prop === 'string' && resolveKey(prop) !== null; },
     ownKeys: function () { return window.DexIcons.iconNames; },
     getOwnPropertyDescriptor: function () { return { enumerable: true, configurable: true }; }
   });

@@ -1,0 +1,12 @@
+{
+  "tags": ["attachment", "document", "file", "file icon", "file svg", "file symbol", "file-svg", "file_svg", "line icon", "outline", "paper"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_e28f9146b1a54bbf95cf"},
+    "bold": {"id":"dl_649ad8b9092d42c691d0"},
+    "duotone": {"id":"dl_9cdc51a319ec4a85a032"},
+    "fill": {"id":"dl_8e5cc18f7f09445a91d9"},
+    "light": {"id":"dl_b29d734e1bc14f2a82e0"},
+    "thin": {"id":"dl_7b61f1244c854ede9e24"}
+  }
+}

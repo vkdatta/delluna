@@ -1,0 +1,12 @@
+{
+  "tags": ["call", "contact", "line icon", "microphone", "microphone icon", "microphone slash", "microphone symbol", "microphone-slash", "microphone_slash", "mobile phone", "outline", "slash", "slash icon", "slash symbol", "telephone"],
+  "categories": ["Audio", "Devices", "Media", "Mobile"],
+  "styles": {
+    "normal": {"id":"dl_58cf90f2d8eb44968d59"},
+    "bold": {"id":"dl_66400184260b4bf099e2"},
+    "duotone": {"id":"dl_8bc479359d8446bcb2c6"},
+    "fill": {"id":"dl_7ef5816d391143d3bb06"},
+    "light": {"id":"dl_e594227ccb014c3bb246"},
+    "thin": {"id":"dl_a19163dfc5554f24877d"}
+  }
+}

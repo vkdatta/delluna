@@ -1,0 +1,12 @@
+{
+  "tags": ["balloon", "balloon icon", "balloon symbol", "birthday", "celebration", "game", "line icon", "lucid", "lucid 1 balloon", "lucid icon", "lucid symbol", "lucid-1-balloon", "lucid_1 balloon", "lucid_1_balloon", "outline", "party", "sport"],
+  "categories": ["Icons", "UI"],
+  "styles": {
+    "normal": {"id":"dl_732cddce2cba4b349aeb"},
+    "bold": {"id":"dl_c2ef96ecc66f4b63ab12"},
+    "duotone": {"id":"dl_985d583ac8a84d6f9899"},
+    "fill": {"id":"dl_5b115e103a33491e8d5e"},
+    "light": {"id":"dl_3ff46a9a470e4fb3b235"},
+    "thin": {"id":"dl_cd4b4667c5d14787bb51"}
+  }
+}

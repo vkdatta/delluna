@@ -1,0 +1,12 @@
+{
+  "tags": ["appointment", "blank", "blank icon", "blank symbol", "calendar", "calendar blank", "calendar icon", "calendar symbol", "calendar-blank", "calendar_blank", "date", "event", "line icon", "outline", "schedule"],
+  "categories": ["Media", "Scheduling", "Time", "Video"],
+  "styles": {
+    "normal": {"id":"dl_4d9fce0261394a8e8ee9"},
+    "bold": {"id":"dl_2af1bd0e4a6f4609acfb"},
+    "duotone": {"id":"dl_49a711eb13664704a860"},
+    "fill": {"id":"dl_9bca5a161f0f4ec08d21"},
+    "light": {"id":"dl_2f2b9cb2f6a94c938085"},
+    "thin": {"id":"dl_cbdd115466ca423d89a3"}
+  }
+}

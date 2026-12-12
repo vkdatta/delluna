@@ -1,0 +1,12 @@
+{
+  "tags": ["dresser", "dresser icon", "dresser symbol", "line icon", "outline", "dresser variant 0", "dresser variant 1", "dresser variant 2", "dresser variant 3", "dresser variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_428e5f81e10c47b1aca4"},
+    "bold": {"id":"dl_1c17e52e18c04108a729"},
+    "duotone": {"id":"dl_8829e158154546baadcf"},
+    "fill": {"id":"dl_b17730e34cb5479ba06f"},
+    "light": {"id":"dl_a980923f43814ec793d4"},
+    "thin": {"id":"dl_730accab3ec8471996cf"}
+  }
+}

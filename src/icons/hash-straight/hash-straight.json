@@ -1,0 +1,12 @@
+{
+  "tags": ["hash", "hash icon", "hash straight", "hash symbol", "hash-straight", "hash_straight", "line icon", "outline", "straight", "straight icon", "straight symbol"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_d79bf25998e14834852b"},
+    "bold": {"id":"dl_04d8b6b6e54f4b52a800"},
+    "duotone": {"id":"dl_f31e09e356744fe59e43"},
+    "fill": {"id":"dl_776e70ccde68421489ce"},
+    "light": {"id":"dl_00b5500155e24f9bb5c6"},
+    "thin": {"id":"dl_bfb5324fec7046eca826"}
+  }
+}

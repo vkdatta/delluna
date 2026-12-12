@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "textbox", "textbox icon", "textbox symbol", "textbox variant 0", "textbox variant 1", "textbox variant 2", "textbox variant 3", "textbox variant 4"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_216ed5d69115c95ee8db"},
+    "bold": {"id":"dl_431ec8318d1933fd5268"},
+    "duotone": {"id":"dl_276bef2445ae7ef9ef1e"},
+    "fill": {"id":"dl_e92fbecfe203158408fe"},
+    "light": {"id":"dl_4f73d0db91bc7070e98d"},
+    "thin": {"id":"dl_9455fa943a574fffceed"}
+  }
+}

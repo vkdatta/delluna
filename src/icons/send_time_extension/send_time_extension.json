@@ -1,0 +1,8 @@
+{
+  "tags": ["extension", "extension icon", "extension symbol", "line icon", "outline", "send", "send icon", "send symbol", "send time extension", "send-time-extension", "send_time_extension", "time", "time icon", "time symbol"],
+  "categories": ["Scheduling", "Time"],
+  "styles": {
+    "normal": {"id":"dl_e8bfef4c5a6206eb7664"},
+    "fill": {"id":"dl_beabd26f89d6d4551e32"}
+  }
+}

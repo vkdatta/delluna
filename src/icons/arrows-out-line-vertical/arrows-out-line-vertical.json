@@ -1,0 +1,12 @@
+{
+  "tags": ["arrows", "arrows icon", "arrows out line vertical", "arrows symbol", "arrows-out-line-vertical", "arrows_out_line_vertical", "chart", "direction", "graph", "line", "line icon", "line symbol", "navigation arrow", "out", "outline", "pointer", "pointing", "vertical", "vertical icon", "vertical symbol"],
+  "categories": ["Arrows", "Navigation"],
+  "styles": {
+    "normal": {"id":"dl_fc5edc2c16354f499098"},
+    "bold": {"id":"dl_1e0cd554c44b470bbb34"},
+    "duotone": {"id":"dl_d913d6aea00e4455b099"},
+    "fill": {"id":"dl_a70542fabd694d8cbac8"},
+    "light": {"id":"dl_cf75f7d6b66f4a249b3c"},
+    "thin": {"id":"dl_36ecf8a520b64dd38a0a"}
+  }
+}

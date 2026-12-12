@@ -1,0 +1,12 @@
+{
+  "tags": ["emoji", "emotion", "face", "happy", "line icon", "outline", "smiley", "smiley icon", "smiley sticker", "smiley symbol", "smiley-sticker", "smiley_sticker", "sticker", "sticker icon", "sticker symbol"],
+  "categories": ["Actions", "Emoji", "Media", "Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_48d03e559c64859419d0"},
+    "bold": {"id":"dl_5e1e8ea95d6495fc4129"},
+    "duotone": {"id":"dl_f2ed25ae11080ee8c646"},
+    "fill": {"id":"dl_a7368b417274df8e427e"},
+    "light": {"id":"dl_08f4be7ac85ef3eb3d34"},
+    "thin": {"id":"dl_936155fd7d63971c26d9"}
+  }
+}

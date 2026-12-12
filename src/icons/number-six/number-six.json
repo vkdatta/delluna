@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "number", "number icon", "number six", "number symbol", "number-six", "number_six", "outline", "six", "number six variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_167840c292674ce9aa5b"},
+    "bold": {"id":"dl_42736af806fd4947ae98"},
+    "duotone": {"id":"dl_3e01aee0e6e04775bf82"},
+    "fill": {"id":"dl_c3a6f167c7e44b87b81a"},
+    "light": {"id":"dl_119599d0862d45ffa48b"},
+    "thin": {"id":"dl_8c093ea27258478fa2cc"}
+  }
+}

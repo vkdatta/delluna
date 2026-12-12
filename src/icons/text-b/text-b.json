@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "text", "text b", "text icon", "text symbol", "text-b", "text_b", "text b variant 0", "text b variant 1"],
+  "categories": ["Documents", "Files"],
+  "styles": {
+    "normal": {"id":"dl_b88555efda71b59972b7"},
+    "bold": {"id":"dl_355f238bc7460b674b9c"},
+    "duotone": {"id":"dl_7f6bfdf66441fc1c64a6"},
+    "fill": {"id":"dl_2dbd802d7f91ca9c7085"},
+    "light": {"id":"dl_6ec0ee695f14f8b5921c"},
+    "thin": {"id":"dl_11a2e6577d82ec8a27bd"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["beverage", "cup", "drink", "line icon", "logo", "logo icon", "logo symbol", "outline", "steam", "steam icon", "steam logo", "steam symbol", "steam-logo", "steam_logo"],
+  "categories": ["Brands", "Drinks", "Food", "Logos"],
+  "styles": {
+    "normal": {"id":"dl_b98adebf1be3a179b746"},
+    "bold": {"id":"dl_c16bf26f77472004090a"},
+    "duotone": {"id":"dl_4f32b157080b7210d941"},
+    "fill": {"id":"dl_123ac94bf4e589ecff1f"},
+    "light": {"id":"dl_f9790cd57bf28de76283"},
+    "thin": {"id":"dl_d24e6508c06395257d08"}
+  }
+}

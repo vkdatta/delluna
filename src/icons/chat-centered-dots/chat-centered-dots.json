@@ -1,0 +1,12 @@
+{
+  "tags": ["centered", "centered icon", "centered symbol", "chat", "chat centered dots", "chat icon", "chat symbol", "chat-centered-dots", "chat_centered_dots", "conversation", "discuss", "dots", "dots icon", "dots symbol", "line icon", "message", "outline", "talk"],
+  "categories": ["Communication", "UI"],
+  "styles": {
+    "normal": {"id":"dl_35f6aac523fe4e66b056"},
+    "bold": {"id":"dl_19df8c866b4641338434"},
+    "duotone": {"id":"dl_d6b735e5a1f849ac8bb8"},
+    "fill": {"id":"dl_f2e1251915f5469e98ed"},
+    "light": {"id":"dl_c42a1ae87ce14289a70b"},
+    "thin": {"id":"dl_43cc1c05794644eb911c"}
+  }
+}

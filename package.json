@@ -4,13 +4,13 @@
   "private": false,
   "type": "commonjs",
   "scripts": {
-    "build": "node tooling/build.js",
+    "build": "bash tooling/organise.sh && node tooling/build.js",
     "watch": "node tooling/watch.js",
     "dev": "node tooling/dev.js",
     "stop": "node tooling/stop.js",
     "validate": "node tooling/validate.js",
     "test": "node tooling/test.js",
-    "bootstrap-metadata": "node tooling/bootstrap-metadata.js"
+    "organise": "bash tooling/organise.sh"
   },
   "exports": {
     ".": "./dist/delluna.js",
@@ -24,7 +24,11 @@
     "runtime",
     "tooling",
     "figma-plugin",
+    "general_suffix.txt",
+    "pointers.jsonl",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses"
   ]
 }

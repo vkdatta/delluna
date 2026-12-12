@@ -1,0 +1,12 @@
+{
+  "tags": ["fist", "fist icon", "fist symbol", "hand", "hand fist", "hand icon", "hand symbol", "hand-fist", "hand_fist", "line icon", "outline"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_134de256562945c0a8d9"},
+    "bold": {"id":"dl_a6206b2af9ef4c06be75"},
+    "duotone": {"id":"dl_f501a5f14b3d471d9bd4"},
+    "fill": {"id":"dl_2593ca2598a7470b8d1e"},
+    "light": {"id":"dl_4fd89d42e70d45d98c6a"},
+    "thin": {"id":"dl_4e8969c5dca344e7b456"}
+  }
+}

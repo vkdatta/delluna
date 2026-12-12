@@ -1,0 +1,8 @@
+{
+  "tags": ["chart", "line icon", "occupied", "occupied icon", "occupied symbol", "outline", "sensor", "sensor icon", "sensor occupied", "sensor symbol", "sensor-occupied", "sensor_occupied", "statistics"],
+  "categories": ["Arrows", "Direction"],
+  "styles": {
+    "normal": {"id":"dl_f8a16009902815ca3c2d"},
+    "fill": {"id":"dl_26c2b2df81f6e9e1e5b9"}
+  }
+}

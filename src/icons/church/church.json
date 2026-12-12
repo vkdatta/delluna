@@ -1,0 +1,12 @@
+{
+  "tags": ["church", "church icon", "church symbol", "line icon", "outline", "church variant 0", "church variant 1", "church variant 2", "church variant 3", "church variant 4"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_37e4583637a43862f1b2"},
+    "bold": {"id":"dl_4e4a9a5f35834b079086"},
+    "duotone": {"id":"dl_16cf9de31fbc486c8d28"},
+    "fill": {"id":"dl_6b6f0b074584041c58f3"},
+    "light": {"id":"dl_8cb0a38871b64dfc83da"},
+    "thin": {"id":"dl_12d82c272c14428fa44e"}
+  }
+}

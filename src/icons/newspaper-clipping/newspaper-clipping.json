@@ -1,0 +1,12 @@
+{
+  "tags": ["clipping", "clipping icon", "clipping symbol", "line icon", "newspaper", "newspaper clipping", "newspaper icon", "newspaper symbol", "newspaper-clipping", "newspaper_clipping", "outline"],
+  "categories": ["Navigation", "Transport"],
+  "styles": {
+    "normal": {"id":"dl_979895a0a7dd49eb91a8"},
+    "bold": {"id":"dl_91db09d9189d42168c2e"},
+    "duotone": {"id":"dl_700d850f0dbb4313b252"},
+    "fill": {"id":"dl_8ea6e601977545f68566"},
+    "light": {"id":"dl_783c7b36b7b7418db36b"},
+    "thin": {"id":"dl_0ef3fb5ff0be4f1fbca5"}
+  }
+}

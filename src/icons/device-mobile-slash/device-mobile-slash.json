@@ -1,0 +1,12 @@
+{
+  "tags": ["device", "device icon", "device mobile slash", "device symbol", "device-mobile-slash", "device_mobile_slash", "line icon", "mobile", "mobile icon", "mobile symbol", "outline", "slash", "slash icon", "slash symbol"],
+  "categories": ["Devices", "Mobile"],
+  "styles": {
+    "normal": {"id":"dl_10a39e5c0cb349c28271"},
+    "bold": {"id":"dl_a12e9ae7005b45f3b45f"},
+    "duotone": {"id":"dl_00b95db5ce434c03bc6e"},
+    "fill": {"id":"dl_e99dc20109ca4b1fbcc5"},
+    "light": {"id":"dl_dd347a3a540c45509bc0"},
+    "thin": {"id":"dl_4f1b8ddf35d1448c9e89"}
+  }
+}

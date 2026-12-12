@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "circle icon", "circle symbol", "dots", "dots icon", "dots symbol", "dots three circle", "dots-three-circle", "dots_three_circle", "line icon", "outline", "three", "three icon", "three symbol"],
+  "categories": ["Geometry", "Shapes"],
+  "styles": {
+    "normal": {"id":"dl_31e0b5239644432fbb85"},
+    "bold": {"id":"dl_0bb1d3a806a042d7a8d7"},
+    "duotone": {"id":"dl_b4d10c643b6a4b389dbc"},
+    "fill": {"id":"dl_5246f457c6a845ab94c9"},
+    "light": {"id":"dl_2588190128a9429aaf36"},
+    "thin": {"id":"dl_072855fd285b46c99fd1"}
+  }
+}

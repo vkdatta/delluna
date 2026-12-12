@@ -1,0 +1,12 @@
+{
+  "tags": ["animal", "dog", "line icon", "outline", "pet", "puppy", "dog variant 0", "dog variant 1", "dog variant 2", "dog variant 3"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_87009f63ca274b1e9fec"},
+    "bold": {"id":"dl_7ea2289a5a9b4c98b5bd"},
+    "duotone": {"id":"dl_f5f4fb11dd1f418e87fe"},
+    "fill": {"id":"dl_7c4b6ec87e1b4c438833"},
+    "light": {"id":"dl_e35c8fcda66f4ca38e58"},
+    "thin": {"id":"dl_ce0a4ef357234fa89303"}
+  }
+}

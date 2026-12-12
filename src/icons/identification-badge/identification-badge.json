@@ -1,0 +1,12 @@
+{
+  "tags": ["animal", "badge", "badge icon", "badge symbol", "identification", "identification badge", "identification icon", "identification symbol", "identification-badge", "identification_badge", "kitten", "line icon", "outline", "pet"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_0c0394ae85de4dbf8ad6"},
+    "bold": {"id":"dl_5afaa755a4224d60a19a"},
+    "duotone": {"id":"dl_57dbb77c478d498a9ce9"},
+    "fill": {"id":"dl_fdcae8e2cf0347b4882c"},
+    "light": {"id":"dl_3a59d114a1b3457e9c73"},
+    "thin": {"id":"dl_b0ce5a9e2ed54d63908f"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["hourglass", "hourglass icon", "hourglass simple low", "hourglass symbol", "hourglass-simple-low", "hourglass_simple_low", "line icon", "low", "outline", "simple", "simple icon", "simple symbol"],
+  "categories": ["Media", "Video"],
+  "styles": {
+    "normal": {"id":"dl_debbff1ca68d4dc68f37"},
+    "bold": {"id":"dl_6c74761d7e084c4f9441"},
+    "duotone": {"id":"dl_30a831ba84fb4da09ecc"},
+    "fill": {"id":"dl_26aaad2add7747aca183"},
+    "light": {"id":"dl_14f149e97e1746e1a7fc"},
+    "thin": {"id":"dl_fe2dd3278c02464bbca3"}
+  }
+}
