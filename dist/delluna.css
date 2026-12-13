@@ -1,0 +1,46 @@
+delluna-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+  color: inherit;
+}
+
+delluna-icon svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  overflow: visible;
+}
+
+/* ── Colour: every icon follows the surrounding text colour (currentColor) ────────────────────────────────
+   Icon files are drawn with no colour (browser default = black) or with a hard-coded one (#000, black ...), so
+   on a dark button they come out black-on-black. Consumers used to patch that with
+       delluna-icon svg * { fill: X; stroke: X }
+   which also paints a stroke on top of solid shapes (icons look fat) and fills outline shapes (blobs).
+   Doing it here, per attribute, means consumers only ever need to set `color`. */
+
+/* solid icons with no fill of their own */
+delluna-icon svg:not([fill]) {
+  fill: currentColor;
+}
+
+/* hard-coded paint -> currentColor ("none" and gradients / patterns are left alone) */
+delluna-icon svg[fill]:not([fill="none"]):not([fill^="url"]),
+delluna-icon svg [fill]:not([fill="none"]):not([fill^="url"]) {
+  fill: currentColor;
+}
+delluna-icon svg[stroke]:not([stroke="none"]):not([stroke^="url"]),
+delluna-icon svg [stroke]:not([stroke="none"]):not([stroke^="url"]) {
+  stroke: currentColor;
+}
+
+/* outline (stroke) icons stay outlines even if a page sets a fill on them */
+delluna-icon svg:has([stroke-width])[fill="none"],
+delluna-icon svg[stroke-width][fill="none"],
+delluna-icon svg:has([stroke-width])[fill="none"] *,
+delluna-icon svg[stroke-width][fill="none"] *,
+delluna-icon svg [stroke-width][fill="none"],
+delluna-icon svg [stroke-width][fill="none"] * {
+  fill: none !important;
+}
