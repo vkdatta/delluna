@@ -657,6 +657,8 @@ L${x} ${y1}`;
         const painter = families[c.variant] || styleOg;
 
         let svg = painter(weight(roundify(parsed), mult(c)), c);
+        // many source icons set no fill, which SVG paints black; inherit the text colour
+        svg = svg.replace('<svg ', '<svg fill="currentColor" ');
         svg = applyMotion(svg, c.motion);
 
         const safeColor = c.color ? String(c.color).replace(/["<>]/g, '') : '';

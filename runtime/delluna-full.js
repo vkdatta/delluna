@@ -233,6 +233,8 @@ if (!window.IC) {
     var base = roundify(parsed);
     var weighted = applyWeight(base, axisMultiplier(cfg));
     var svg = (FAMILIES[cfg.variant] || styleOg)(weighted, { uid: name + '-' + (renderUid++), plasmaColors: cfg.plasmaColors });
+    // many source icons set no fill, which SVG paints black; inherit the text colour
+    svg = svg.replace('<svg ', '<svg fill="currentColor" ');
     if (cfg.color && cfg.color !== 'currentColor') {
       svg = svg.replace('<svg ', '<svg style="color:' + String(cfg.color).replace(/"/g, '') + '" ');
     }
