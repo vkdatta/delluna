@@ -1,8 +1,0 @@
-{
-  "tags": ["alert", "attention", "caution", "danger", "line icon", "off", "outline", "warning", "warning icon", "warning off", "warning symbol", "warning-off", "warning_off"],
-  "categories": ["Alerts", "UI"],
-  "styles": {
-    "normal": {"id":"dl_d2dac50c9837bcb01a9f"},
-    "fill": {"id":"dl_d9fcb5a138a19f73a4bf"}
-  }
-}
