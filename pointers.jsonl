@@ -45,3 +45,16 @@
 {"target":"zodiac-indian-tula","sources":["zodiac-tula"]}
 {"target":"zodiac-indian-vrishabha","sources":["zodiac-vrishabha"]}
 {"target":"zodiac-indian-vrishchika","sources":["zodiac-vrishchika"]}
+{"target":"zodiac-western-aquarius","sources":["zodiac-aquarius"]}
+{"target":"zodiac-western-aries","sources":["zodiac-aries"]}
+{"target":"zodiac-western-cancer","sources":["zodiac-cancer"]}
+{"target":"zodiac-western-capricorn","sources":["zodiac-capricorn"]}
+{"target":"zodiac-western-gemini","sources":["zodiac-gemini"]}
+{"target":"zodiac-western-leo","sources":["zodiac-leo"]}
+{"target":"zodiac-western-libra","sources":["zodiac-libra"]}
+{"target":"zodiac-western-ophiuchus","sources":["zodiac-ophiuchus"]}
+{"target":"zodiac-western-pisces","sources":["zodiac-pisces"]}
+{"target":"zodiac-western-sagittarius","sources":["zodiac-sagittarius"]}
+{"target":"zodiac-western-scorpio","sources":["zodiac-scorpio"]}
+{"target":"zodiac-western-taurus","sources":["zodiac-taurus"]}
+{"target":"zodiac-western-virgo","sources":["zodiac-virgo"]}
