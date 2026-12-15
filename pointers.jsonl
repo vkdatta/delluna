@@ -24,4 +24,12 @@
 {"target":"caret-circle-left","sources":["circle-chevron-left"]}
 {"target":"caret-circle-right","sources":["circle-chevron-right"]}
 {"target":"caret-circle-up","sources":["circle-chevron-up"]}
+{"target":"link-break","sources":["link-2-off","link_off","unlink","unlink-2"]}
+{"target":"link-break-fill","sources":["link_off-fill"]}
+{"target":"link-simple","sources":["link-2","link_2"]}
+{"target":"link-simple-fill","sources":["link_2-fill"]}
+{"target":"paper-plane-tilt","sources":["send","send-horizontal","share-2","share_windows"]}
+{"target":"paper-plane-tilt-fill","sources":["send-fill","share_windows-fill"]}
+{"target":"reply-fill","sources":["reply"]}
+{"target":"reply_all-fill","sources":["reply-all"]}
 {"target":"undo","sources":["undo-2","undo-fill"]}
