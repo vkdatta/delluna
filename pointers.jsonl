@@ -1,3 +1,11 @@
+{"target":"arrow-circle-down","sources":["arrow_circle_down","circle-arrow-down"]}
+{"target":"arrow-circle-down-fill","sources":["arrow_circle_down-fill"]}
+{"target":"arrow-circle-left","sources":["arrow_circle_left","circle-arrow-left"]}
+{"target":"arrow-circle-left-fill","sources":["arrow_circle_left-fill"]}
+{"target":"arrow-circle-right","sources":["arrow_circle_right","circle-arrow-right"]}
+{"target":"arrow-circle-right-fill","sources":["arrow_circle_right-fill"]}
+{"target":"arrow-circle-up","sources":["circle-arrow-up"]}
+{"target":"arrow-circle-up-fill","sources":["arrow_circle_up-fill"]}
 {"target":"arrow-down","sources":["arrow-down-lucide","arrow_downward","arrow_downward_alt","move-down","south"]}
 {"target":"arrow-fat-down","sources":["arrow_down"]}
 {"target":"arrow-fat-up","sources":["arrow_shape_up","arrow_up"]}
@@ -11,4 +19,9 @@
 {"target":"arrow_back_ios_new","sources":["arrow_back_ios"]}
 {"target":"arrows-clockwise","sources":["autorenew","cached"]}
 {"target":"arrows-clockwise-fill","sources":["cached-fill"]}
+{"target":"caret-circle-double-down","sources":["circle_double_chevron_down"]}
+{"target":"caret-circle-down","sources":["circle-chevron-down"]}
+{"target":"caret-circle-left","sources":["circle-chevron-left"]}
+{"target":"caret-circle-right","sources":["circle-chevron-right"]}
+{"target":"caret-circle-up","sources":["circle-chevron-up"]}
 {"target":"undo","sources":["undo-2","undo-fill"]}
