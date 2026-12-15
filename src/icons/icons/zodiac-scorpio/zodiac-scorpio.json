@@ -1,0 +1,12 @@
+{
+  "tags": ["line icon", "outline", "scorpio", "scorpio icon", "scorpio symbol", "zodiac", "zodiac icon", "zodiac scorpio", "zodiac symbol", "zodiac-scorpio", "zodiac_scorpio"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_971753d2637149188ca1"},
+    "bold": {"id":"dl_ff16b280768b4f0d954f"},
+    "duotone": {"id":"dl_07ea724d354e4215bdc6"},
+    "fill": {"id":"dl_696924a1a92c43b9bd32"},
+    "light": {"id":"dl_e60a50cd6e1b4a6383d7"},
+    "thin": {"id":"dl_a35989ed770045579157"}
+  }
+}

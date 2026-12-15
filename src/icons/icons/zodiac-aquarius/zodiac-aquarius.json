@@ -1,0 +1,12 @@
+{
+  "tags": ["aquarius", "aquarius icon", "aquarius symbol", "line icon", "outline", "zodiac", "zodiac aquarius", "zodiac icon", "zodiac symbol", "zodiac-aquarius", "zodiac_aquarius"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_8c365caf4dc34a92b568"},
+    "bold": {"id":"dl_581fe10d20554f60a15d"},
+    "duotone": {"id":"dl_0abae9bd324a4a3290b8"},
+    "fill": {"id":"dl_ae6e5beecd2f47e89007"},
+    "light": {"id":"dl_6492d07e65fe4bf3afe8"},
+    "thin": {"id":"dl_5a0871b46d9b400990fb"}
+  }
+}

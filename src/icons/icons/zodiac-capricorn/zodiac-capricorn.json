@@ -1,0 +1,12 @@
+{
+  "tags": ["capricorn", "capricorn icon", "capricorn symbol", "line icon", "outline", "zodiac", "zodiac capricorn", "zodiac icon", "zodiac symbol", "zodiac-capricorn", "zodiac_capricorn"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_4315389c79e44f598360"},
+    "bold": {"id":"dl_40a9329c65774349b61d"},
+    "duotone": {"id":"dl_b8e0c9f78fb54cf09c6a"},
+    "fill": {"id":"dl_f8948f3b0a9c4d7b84d5"},
+    "light": {"id":"dl_f9f3d650f61b49e8848d"},
+    "thin": {"id":"dl_530ca0bcc0f748a890e8"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["leo", "line icon", "outline", "zodiac", "zodiac icon", "zodiac leo", "zodiac symbol", "zodiac-leo", "zodiac_leo", "zodiac leo variant 0"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_44cbdff2a3f4407391cb"},
+    "bold": {"id":"dl_0d6a02d4b5924de88b6c"},
+    "duotone": {"id":"dl_19fb7b9565be4089a293"},
+    "fill": {"id":"dl_ea9b17616e454e87bcb8"},
+    "light": {"id":"dl_beefcb73ddfd4a0496d4"},
+    "thin": {"id":"dl_0a88f1178fe7431e99a1"}
+  }
+}

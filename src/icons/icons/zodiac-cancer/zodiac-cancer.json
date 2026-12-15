@@ -1,0 +1,12 @@
+{
+  "tags": ["cancer", "cancer icon", "cancer symbol", "line icon", "outline", "zodiac", "zodiac cancer", "zodiac icon", "zodiac symbol", "zodiac-cancer", "zodiac_cancer"],
+  "categories": ["Symbols", "UI"],
+  "styles": {
+    "normal": {"id":"dl_bff9ad3980ce448193a0"},
+    "bold": {"id":"dl_4aeaf2e2500b47eab242"},
+    "duotone": {"id":"dl_812456f7c4f9492297fb"},
+    "fill": {"id":"dl_7edc978a141e41e994b4"},
+    "light": {"id":"dl_ec375ac6b61249f4ba12"},
+    "thin": {"id":"dl_037c19f06b3f4f50bc93"}
+  }
+}
