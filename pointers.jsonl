@@ -1,4 +1,14 @@
-{"target":"arrow-down","sources":["arrow-down-lucide","arrow_downward","arrow_downward_alt","south"]}
-{"target":"arrow-left","sources":["arrow-left-lucide","arrow_back","arrow_left","arrow_left_alt","back-dismiss","west"]}
+{"target":"arrow-down","sources":["arrow-down-lucide","arrow_downward","arrow_downward_alt","move-down","south"]}
+{"target":"arrow-fat-down","sources":["arrow_down"]}
+{"target":"arrow-fat-up","sources":["arrow_shape_up","arrow_up"]}
+{"target":"arrow-fat-up-fill","sources":["arrow_shape_up-fill"]}
+{"target":"arrow-left","sources":["arrow-left-lucide","arrow_back","arrow_left","arrow_left_alt","back-dismiss","move-left","west"]}
 {"target":"arrow-right","sources":["arrow-right-lucide","arrow_forward","arrow_right","arrow_right_alt","east","move-right","trending_flat"]}
+{"target":"arrow-up","sources":["arrow-up-lucide","arrow_upward","arrow_upward_alt","move-up","north","up"]}
+{"target":"arrow-up-fill","sources":["north-fill"]}
+{"target":"arrow-up-left","sources":["arrow-up-left-lucide"]}
+{"target":"arrow-up-right","sources":["arrow-up-right-lucide"]}
 {"target":"arrow_back_ios_new","sources":["arrow_back_ios"]}
+{"target":"arrows-clockwise","sources":["autorenew","cached"]}
+{"target":"arrows-clockwise-fill","sources":["cached-fill"]}
+{"target":"undo","sources":["undo-2","undo-fill"]}
