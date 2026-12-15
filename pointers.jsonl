@@ -33,3 +33,15 @@
 {"target":"reply-fill","sources":["reply"]}
 {"target":"reply_all-fill","sources":["reply-all"]}
 {"target":"undo","sources":["undo-2","undo-fill"]}
+{"target":"zodiac-indian-dhanu","sources":["zodiac-dhanu"]}
+{"target":"zodiac-indian-kanya","sources":["zodiac-kanya"]}
+{"target":"zodiac-indian-karka","sources":["zodiac-karka"]}
+{"target":"zodiac-indian-kumbha","sources":["zodiac-kumbha"]}
+{"target":"zodiac-indian-makara","sources":["zodiac-makara"]}
+{"target":"zodiac-indian-meena","sources":["zodiac-meena"]}
+{"target":"zodiac-indian-mesha","sources":["zodiac-mesha"]}
+{"target":"zodiac-indian-mithuna","sources":["zodiac-mithuna"]}
+{"target":"zodiac-indian-simha","sources":["zodiac-simha"]}
+{"target":"zodiac-indian-tula","sources":["zodiac-tula"]}
+{"target":"zodiac-indian-vrishabha","sources":["zodiac-vrishabha"]}
+{"target":"zodiac-indian-vrishchika","sources":["zodiac-vrishchika"]}
