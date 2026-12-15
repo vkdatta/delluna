@@ -1,8 +1,0 @@
-{
-  "tags": ["battery", "battery icon", "battery status good", "battery symbol", "battery-status-good", "battery_status_good", "charge", "energy", "good", "good icon", "good symbol", "level", "line icon", "outline", "power", "status", "status icon", "status symbol"],
-  "categories": ["Devices", "Power"],
-  "styles": {
-    "normal": {"id":"dl_e8b975761ca94b01c1ed"},
-    "fill": {"id":"dl_127ae012a8447d5719c8"}
-  }
-}
