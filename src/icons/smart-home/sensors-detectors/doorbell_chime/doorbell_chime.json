@@ -1,8 +1,0 @@
-{
-  "tags": ["alarm", "alert", "chime", "chime icon", "chime symbol", "doorbell", "doorbell chime", "doorbell icon", "doorbell symbol", "doorbell-chime", "doorbell_chime", "line icon", "notification", "outline", "reminder"],
-  "categories": ["Notifications", "UI"],
-  "styles": {
-    "normal": {"id":"dl_b9f8674fde1cc987d023"},
-    "fill": {"id":"dl_6c2f3dac72f824b3a1a0"}
-  }
-}

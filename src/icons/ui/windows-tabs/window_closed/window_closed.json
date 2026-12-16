@@ -1,8 +1,0 @@
-{
-  "tags": ["cancel", "closed", "closed icon", "closed symbol", "dismiss", "exit", "line icon", "outline", "window", "window closed", "window icon", "window symbol", "window-closed", "window_closed"],
-  "categories": ["Actions", "Nature", "UI", "Weather"],
-  "styles": {
-    "normal": {"id":"dl_14b1c81b3bf99bdb2ba4"},
-    "fill": {"id":"dl_a38326835686e29aba31"}
-  }
-}

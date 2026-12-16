@@ -1,8 +1,0 @@
-{
-  "tags": ["alarm", "alert", "doorbell", "doorbell icon", "doorbell symbol", "hello", "hello icon", "hello symbol", "line icon", "nest", "nest hello doorbell", "nest icon", "nest symbol", "nest-hello-doorbell", "nest_hello_doorbell", "notification", "outline", "reminder"],
-  "categories": ["Notifications", "UI"],
-  "styles": {
-    "normal": {"id":"dl_d0b0fdd3522826c09c3d"},
-    "fill": {"id":"dl_5c1c66f37f114fb4c525"}
-  }
-}
