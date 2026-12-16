@@ -1,8 +1,0 @@
-{
-  "tags": ["alert", "attention", "cast", "cast icon", "cast symbol", "cast warning", "cast-warning", "cast_warning", "caution", "danger", "line icon", "outline", "warning", "warning icon", "warning symbol"],
-  "categories": ["Alerts", "UI"],
-  "styles": {
-    "normal": {"id":"dl_4c28192b477b735efc9a"},
-    "fill": {"id":"dl_b6524df591ff3fcd9952"}
-  }
-}

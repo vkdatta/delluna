@@ -1,8 +1,0 @@
-{
-  "tags": ["battery", "battery icon", "battery symbol", "charge", "detector", "detector battery", "detector icon", "detector symbol", "detector-battery", "detector_battery", "energy", "level", "line icon", "outline", "power"],
-  "categories": ["Devices", "Power"],
-  "styles": {
-    "normal": {"id":"dl_069968d698dfdd01a9d3"},
-    "fill": {"id":"dl_fb8f053f9e885ebd7b0c"}
-  }
-}
