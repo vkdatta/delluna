@@ -1,0 +1,12 @@
+{
+  "tags": ["egg", "crack"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b066251711224370bcd6"},
+    "bold": {"id":"dl_be8e58e6565e4878b96a"},
+    "duotone": {"id":"dl_2f37c43bff414eb6a463"},
+    "fill": {"id":"dl_706311dda4b0424caf07"},
+    "light": {"id":"dl_0173d482496342edb0f0"},
+    "thin": {"id":"dl_4f0ce2f93ccc4062b7cc"}
+  }
+}

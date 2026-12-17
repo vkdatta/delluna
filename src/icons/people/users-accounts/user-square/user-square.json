@@ -1,0 +1,12 @@
+{
+  "tags": ["user", "square"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9f83b464ab8747b2f46d"},
+    "bold": {"id":"dl_3d696c2f6d61fe9350e3"},
+    "duotone": {"id":"dl_0126d76a153cc429d888"},
+    "fill": {"id":"dl_227598e2632d2a31ce5a"},
+    "light": {"id":"dl_ab08eb95ab6be5c862ab"},
+    "thin": {"id":"dl_fa4ea5fe96f407f98653"}
+  }
+}

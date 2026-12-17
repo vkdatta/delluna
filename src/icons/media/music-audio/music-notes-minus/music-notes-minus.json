@@ -1,0 +1,12 @@
+{
+  "tags": ["music", "notes", "minus"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4fd21969d83c4c1dac7f"},
+    "bold": {"id":"dl_e1484f6744ac45f8979e"},
+    "duotone": {"id":"dl_72f9094f8e8c4a0a8679"},
+    "fill": {"id":"dl_cde615f26a1d4fccaf24"},
+    "light": {"id":"dl_55bde10137b24b3ea01f"},
+    "thin": {"id":"dl_0fcb7e068ac94942a177"}
+  }
+}

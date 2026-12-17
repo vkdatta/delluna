@@ -1,0 +1,12 @@
+{
+  "tags": ["text", "italic"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_032c1a057cf8ff2e05d6"},
+    "bold": {"id":"dl_a1409ad0198111232e7b"},
+    "duotone": {"id":"dl_0351f71580f26e283adf"},
+    "fill": {"id":"dl_d43ae89bc772dbe058ca"},
+    "light": {"id":"dl_d3afcbe99ebfdff6e64d"},
+    "thin": {"id":"dl_5180a28e500ab76a5190"}
+  }
+}

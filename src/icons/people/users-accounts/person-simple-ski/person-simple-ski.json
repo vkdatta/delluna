@@ -1,0 +1,12 @@
+{
+  "tags": ["person", "simple", "ski"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_da1cd0c246924bf08f30"},
+    "bold": {"id":"dl_45471e4b097044cc87d0"},
+    "duotone": {"id":"dl_67b7f0c6cdf34e85a538"},
+    "fill": {"id":"dl_4b5fbb2bf5754e1aa405"},
+    "light": {"id":"dl_34c0603d90824d02af77"},
+    "thin": {"id":"dl_389b627389a043e884f3"}
+  }
+}

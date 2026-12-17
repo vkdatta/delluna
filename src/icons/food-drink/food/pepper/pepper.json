@@ -1,0 +1,12 @@
+{
+  "tags": ["pepper"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1e79300e29474e29ae15"},
+    "bold": {"id":"dl_63223b5ab35a40178f24"},
+    "duotone": {"id":"dl_07d3dc51560547d69948"},
+    "fill": {"id":"dl_0a633c96d3eb459bb328"},
+    "light": {"id":"dl_aef3134b0d7442a68fb6"},
+    "thin": {"id":"dl_27c825e86d9e423b811d"}
+  }
+}

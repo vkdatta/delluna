@@ -1,0 +1,12 @@
+{
+  "tags": ["bag"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f3f4d227204e4c80970e"},
+    "bold": {"id":"dl_e3c0b9aef9cf404bb237"},
+    "duotone": {"id":"dl_2bc794d046b34279827d"},
+    "fill": {"id":"dl_8694513b97254a149be8"},
+    "light": {"id":"dl_c3d2505cf78d4efbbc52"},
+    "thin": {"id":"dl_329df036b65b4bbd85bc"}
+  }
+}

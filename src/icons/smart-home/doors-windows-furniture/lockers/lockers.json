@@ -1,0 +1,12 @@
+{
+  "tags": ["lockers"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_20e14bb5af0441b49890"},
+    "bold": {"id":"dl_95a6a3a0dc61471284c8"},
+    "duotone": {"id":"dl_56e3ba85130340419125"},
+    "fill": {"id":"dl_7d5735d972ef44a08519"},
+    "light": {"id":"dl_6e45d3c72d70494e8b49"},
+    "thin": {"id":"dl_fa7d6a9655f34f73be55"}
+  }
+}

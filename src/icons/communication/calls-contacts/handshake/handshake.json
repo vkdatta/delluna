@@ -1,0 +1,12 @@
+{
+  "tags": ["handshake"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_aebb284a616a445ab8cc"},
+    "bold": {"id":"dl_b62021f0f56b4321aef2"},
+    "duotone": {"id":"dl_53c1ddda4e064242b28c"},
+    "fill": {"id":"dl_515077f047c34058a159"},
+    "light": {"id":"dl_f362a5db5d80490ab85e"},
+    "thin": {"id":"dl_299844ef8b3547bdae3e"}
+  }
+}

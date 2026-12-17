@@ -1,0 +1,12 @@
+{
+  "tags": ["circle", "half"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_027b58c3803441e384ef"},
+    "bold": {"id":"dl_4475dff676e24e8eae8b"},
+    "duotone": {"id":"dl_bb53989c7a0f4ae18295"},
+    "fill": {"id":"dl_facc00d979c449479104"},
+    "light": {"id":"dl_56ed74bf945b41768f90"},
+    "thin": {"id":"dl_e53dd17e34494918898d"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["cheers"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c6c7c3c492e8440fab26"},
+    "bold": {"id":"dl_d975f5c953aa4d8c8173"},
+    "duotone": {"id":"dl_17376eb6ceee4a919544"},
+    "fill": {"id":"dl_6bdd1e2d27db4671a12f"},
+    "light": {"id":"dl_7dc4e18d90a0496b8389"},
+    "thin": {"id":"dl_0c070cb38e384f5dbe2d"}
+  }
+}

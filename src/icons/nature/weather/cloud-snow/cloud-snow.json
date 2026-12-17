@@ -1,0 +1,12 @@
+{
+  "tags": ["cloud", "snow"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b481140de0f943ba9e5b"},
+    "bold": {"id":"dl_d4fa6148964e47f0896e"},
+    "duotone": {"id":"dl_1364c59225e14335a27b"},
+    "fill": {"id":"dl_20d803e6e7834251b273"},
+    "light": {"id":"dl_699e1f422339447ca538"},
+    "thin": {"id":"dl_54c0b06faa014c738030"}
+  }
+}

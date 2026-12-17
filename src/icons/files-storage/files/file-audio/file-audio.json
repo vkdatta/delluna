@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "audio"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2a474ddb2a4f4e7c8a68"},
+    "bold": {"id":"dl_fd9fb4d30c6a44d29f07"},
+    "duotone": {"id":"dl_725fa813ca5a4d45b9f7"},
+    "fill": {"id":"dl_6dbc9c30df7c4e5e8e4c"},
+    "light": {"id":"dl_64cb410be7cd44248341"},
+    "thin": {"id":"dl_a29dd139a41f4b5cb4ae"}
+  }
+}

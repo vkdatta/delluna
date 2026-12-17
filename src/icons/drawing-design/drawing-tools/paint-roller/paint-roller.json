@@ -1,0 +1,12 @@
+{
+  "tags": ["paint", "roller"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f9360ec842b1487c8d4b"},
+    "bold": {"id":"dl_b057d176e86943b791d7"},
+    "duotone": {"id":"dl_4599b234b2fc40b2873d"},
+    "fill": {"id":"dl_bd5672ae4dfc45018a0b"},
+    "light": {"id":"dl_67d35997b16741d6b4ff"},
+    "thin": {"id":"dl_9a396e4fbd914947ab1a"}
+  }
+}

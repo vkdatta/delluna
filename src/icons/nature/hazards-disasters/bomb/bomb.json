@@ -1,0 +1,12 @@
+{
+  "tags": ["bomb"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ee822b2b84e448a094d1"},
+    "bold": {"id":"dl_761fa84b40384fd0b403"},
+    "duotone": {"id":"dl_7cab67acb8e54316b840"},
+    "fill": {"id":"dl_b6d72f04fd6b4f989a5b"},
+    "light": {"id":"dl_b33036c2a30545e3a31a"},
+    "thin": {"id":"dl_a19d2be794534ccdbf6e"}
+  }
+}

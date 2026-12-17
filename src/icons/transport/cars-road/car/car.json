@@ -1,0 +1,12 @@
+{
+  "tags": ["car"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_86a311e777034361bd5b"},
+    "bold": {"id":"dl_9a8c09b8ad114968ac69"},
+    "duotone": {"id":"dl_ae228c306f7a4bc295e4"},
+    "fill": {"id":"dl_40e2854e3c0c43c08500"},
+    "light": {"id":"dl_cf0aee569a9341699455"},
+    "thin": {"id":"dl_cfe9ad8181294ad8bb3f"}
+  }
+}

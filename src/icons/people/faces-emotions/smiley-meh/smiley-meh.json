@@ -1,0 +1,12 @@
+{
+  "tags": ["smiley", "meh"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e4378d774bf06353fd7e"},
+    "bold": {"id":"dl_ba90440e6719e43ffc6e"},
+    "duotone": {"id":"dl_07121172ecc94b38cf04"},
+    "fill": {"id":"dl_ce3d27b9564c6dc65c4d"},
+    "light": {"id":"dl_15d697c2a8013c58eea5"},
+    "thin": {"id":"dl_a7d6466b82f3c0c04bd7"}
+  }
+}

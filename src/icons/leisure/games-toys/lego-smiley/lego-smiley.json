@@ -1,0 +1,12 @@
+{
+  "tags": ["lego", "smiley"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fdf9dc22fb39495480a7"},
+    "bold": {"id":"dl_73a4564c4c714024a1e9"},
+    "duotone": {"id":"dl_28fff51333c94a558228"},
+    "fill": {"id":"dl_de526e4653a146999487"},
+    "light": {"id":"dl_002ca19cb1f94e8586eb"},
+    "thin": {"id":"dl_1c369acaa7cb4349824c"}
+  }
+}

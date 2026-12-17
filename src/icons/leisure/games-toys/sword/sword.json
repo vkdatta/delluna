@@ -1,0 +1,12 @@
+{
+  "tags": ["sword"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_890d20a2a2d45037e660"},
+    "bold": {"id":"dl_0a5f58f1bee34b4bb0de"},
+    "duotone": {"id":"dl_5955d832a26a9d0b3ecb"},
+    "fill": {"id":"dl_5bc2b31c5039138febd8"},
+    "light": {"id":"dl_14a47e0fd989db9d13a1"},
+    "thin": {"id":"dl_01af2efbdc60ff8498b1"}
+  }
+}

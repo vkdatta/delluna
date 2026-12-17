@@ -1,0 +1,12 @@
+{
+  "tags": ["paper", "plane"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_61d24c265d784eaaad92"},
+    "bold": {"id":"dl_f2fc7b1a72d044cea43b"},
+    "duotone": {"id":"dl_41dbb935526f4a9fa8e3"},
+    "fill": {"id":"dl_acd87fd173964c3c931b"},
+    "light": {"id":"dl_971d0203c42c43b5895c"},
+    "thin": {"id":"dl_b6e85ddd246248bfa70f"}
+  }
+}

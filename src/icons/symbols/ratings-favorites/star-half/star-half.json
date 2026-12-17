@@ -1,0 +1,12 @@
+{
+  "tags": ["star", "half"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e1e4b18705c073f9f607"},
+    "bold": {"id":"dl_406c46b0956470fca1b1"},
+    "duotone": {"id":"dl_88ea1d47133dfc026114"},
+    "fill": {"id":"dl_3196401be86c7c946522"},
+    "light": {"id":"dl_fa8cee2cf6219123f45b"},
+    "thin": {"id":"dl_51101863da0a28209dad"}
+  }
+}

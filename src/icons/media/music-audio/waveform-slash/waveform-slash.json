@@ -1,0 +1,12 @@
+{
+  "tags": ["waveform", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_27a686fc1f1470e29423"},
+    "bold": {"id":"dl_1b16b8fef9c00459596b"},
+    "duotone": {"id":"dl_7f262457a70264041600"},
+    "fill": {"id":"dl_dea5051ee7f741f7978e"},
+    "light": {"id":"dl_a7f1b4fa5ee9731e8a6c"},
+    "thin": {"id":"dl_413c96d93b293ec6725b"}
+  }
+}

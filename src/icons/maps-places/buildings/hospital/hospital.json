@@ -1,0 +1,12 @@
+{
+  "tags": ["hospital"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6dfea996b55b4fafba07"},
+    "bold": {"id":"dl_d1ba836885d741daaee0"},
+    "duotone": {"id":"dl_7cc6c610acaa45c5b7e1"},
+    "fill": {"id":"dl_a62acd5d31e0445a9ca5"},
+    "light": {"id":"dl_a6dbfd03a2e64aa9a4ba"},
+    "thin": {"id":"dl_7c097aa96e404d508708"}
+  }
+}

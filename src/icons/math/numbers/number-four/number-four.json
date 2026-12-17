@@ -1,0 +1,12 @@
+{
+  "tags": ["number", "four"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8cab4af82ca4480fbff8"},
+    "bold": {"id":"dl_dc599179f7d443598f82"},
+    "duotone": {"id":"dl_9658a03c5458418c8bb7"},
+    "fill": {"id":"dl_4d559be18edb42878bd7"},
+    "light": {"id":"dl_81c83a0421eb48f1bb9e"},
+    "thin": {"id":"dl_95f4a96be2d846b79415"}
+  }
+}

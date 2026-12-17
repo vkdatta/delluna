@@ -1,0 +1,12 @@
+{
+  "tags": ["checkerboard"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dd1b31668f4e438ab74e"},
+    "bold": {"id":"dl_a21634a2e84b4938bbd1"},
+    "duotone": {"id":"dl_0db7d1788fc747a8ab72"},
+    "fill": {"id":"dl_e6ce34ea25ea46cb8ffb"},
+    "light": {"id":"dl_aed73dd364244a74b441"},
+    "thin": {"id":"dl_12c7199f1cbf4f899d2a"}
+  }
+}

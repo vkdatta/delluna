@@ -1,0 +1,12 @@
+{
+  "tags": ["ladder"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7f7747b376bf4c9fa20b"},
+    "bold": {"id":"dl_4bf473dc550a44048693"},
+    "duotone": {"id":"dl_5ed6d3b55ec947219f2f"},
+    "fill": {"id":"dl_2417d711d31a4e98b808"},
+    "light": {"id":"dl_9d980fb15b8f4e09ad93"},
+    "thin": {"id":"dl_1238f314a40448008b26"}
+  }
+}

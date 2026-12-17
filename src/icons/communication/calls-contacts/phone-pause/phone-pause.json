@@ -1,0 +1,12 @@
+{
+  "tags": ["phone", "pause"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e896320415fe4f36ab7a"},
+    "bold": {"id":"dl_238d31f20362486fab98"},
+    "duotone": {"id":"dl_f5dd2ddd61fb40839809"},
+    "fill": {"id":"dl_a10f9d2738d64794b818"},
+    "light": {"id":"dl_2bc3842932a04ce887de"},
+    "thin": {"id":"dl_e3c68b642c284001aa34"}
+  }
+}

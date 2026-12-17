@@ -1,0 +1,12 @@
+{
+  "tags": ["airplane", "landing"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a498e518759d4e948a9f"},
+    "bold": {"id":"dl_3c3c0b8ec93f4357b2d1"},
+    "duotone": {"id":"dl_832a965a5e32425d9315"},
+    "fill": {"id":"dl_0b0d629fdea847bda49b"},
+    "light": {"id":"dl_d0cf9956702b4aa9a58d"},
+    "thin": {"id":"dl_6761693623a7406ca286"}
+  }
+}

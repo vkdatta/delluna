@@ -1,0 +1,12 @@
+{
+  "tags": ["radio"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b6e1c5df04a24945b13f"},
+    "bold": {"id":"dl_891b34656499458ab628"},
+    "duotone": {"id":"dl_907b439f09134120993a"},
+    "fill": {"id":"dl_d549ba0a754f4296af89"},
+    "light": {"id":"dl_bb4b84d711ae4c489952"},
+    "thin": {"id":"dl_f01912c3e3b649e58429"}
+  }
+}

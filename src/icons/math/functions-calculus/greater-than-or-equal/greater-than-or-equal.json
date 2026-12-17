@@ -1,0 +1,12 @@
+{
+  "tags": ["greater", "than", "or", "equal"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1747d14e731d4919b1a6"},
+    "bold": {"id":"dl_562230bebc724aa6bee8"},
+    "duotone": {"id":"dl_16136ca0974c431d856f"},
+    "fill": {"id":"dl_d3ab93cd4b1d4621a40d"},
+    "light": {"id":"dl_033b61063c84434c99e2"},
+    "thin": {"id":"dl_2d61a82197ab4bb797c2"}
+  }
+}

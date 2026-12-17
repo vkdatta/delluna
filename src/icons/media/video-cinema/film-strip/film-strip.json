@@ -1,0 +1,12 @@
+{
+  "tags": ["film", "strip"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4a70a4f17ecd44079820"},
+    "bold": {"id":"dl_ae7ae4335bf145769703"},
+    "duotone": {"id":"dl_40057271dbaf4084ae5e"},
+    "fill": {"id":"dl_2e95cdb5b8bc4b43b31d"},
+    "light": {"id":"dl_490c864776304a40a1b4"},
+    "thin": {"id":"dl_be8a678baa1842dda711"}
+  }
+}

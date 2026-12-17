@@ -1,0 +1,12 @@
+{
+  "tags": ["game", "controller"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_68996279190c443b8060"},
+    "bold": {"id":"dl_4f46da98846a48a58725"},
+    "duotone": {"id":"dl_6801c79a2061421997f2"},
+    "fill": {"id":"dl_8daa2462cf6742908ee8"},
+    "light": {"id":"dl_02bbdc1a256344688dab"},
+    "thin": {"id":"dl_ec1aca5186f7460283a1"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["belt"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0f7fd75af0c140bd87ca"},
+    "bold": {"id":"dl_482c81be12d1457aaafd"},
+    "duotone": {"id":"dl_8bb68f15e3b94bb4b42d"},
+    "fill": {"id":"dl_8f402f3d0fd44a83850b"},
+    "light": {"id":"dl_8a32ea3392d24887b7bc"},
+    "thin": {"id":"dl_cfbd2c68aa354a3994a0"}
+  }
+}

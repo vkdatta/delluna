@@ -1,0 +1,12 @@
+{
+  "tags": ["stamp"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0ccdf4ce1208473a90b4"},
+    "bold": {"id":"dl_524e228682bb31d5080c"},
+    "duotone": {"id":"dl_d32912f407f627bda9c2"},
+    "fill": {"id":"dl_37bc03d16f2eb1206701"},
+    "light": {"id":"dl_b836450a692ab55e6be7"},
+    "thin": {"id":"dl_fff584c0b4298c4c815d"}
+  }
+}

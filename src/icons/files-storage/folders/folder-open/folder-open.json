@@ -1,0 +1,12 @@
+{
+  "tags": ["folder", "open"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fdf9e76875f74e1b83a2"},
+    "bold": {"id":"dl_ac8fe4bb4e3648ecb62f"},
+    "duotone": {"id":"dl_7c27b32d0afe4981aaa7"},
+    "fill": {"id":"dl_06c74b0cb3af4c95a10c"},
+    "light": {"id":"dl_43e8cf7b275047db8ad0"},
+    "thin": {"id":"dl_d261afbafe394543b305"}
+  }
+}

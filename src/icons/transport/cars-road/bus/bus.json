@@ -1,0 +1,12 @@
+{
+  "tags": ["bus"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_345d053e01c344e4871a"},
+    "bold": {"id":"dl_ecd5b43d21084592b46e"},
+    "duotone": {"id":"dl_7325b5fd37c54bd7ac89"},
+    "fill": {"id":"dl_19f334077c4041a68f52"},
+    "light": {"id":"dl_8850583db6d24cea9ccb"},
+    "thin": {"id":"dl_2558ac40921645a8bfc5"}
+  }
+}

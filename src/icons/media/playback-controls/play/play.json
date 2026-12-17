@@ -1,0 +1,12 @@
+{
+  "tags": ["play"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_57d57262702f4aa799ec"},
+    "bold": {"id":"dl_fbaeb0c4a1c24d7b9e1f"},
+    "duotone": {"id":"dl_83fe6808ff3b46288dfd"},
+    "fill": {"id":"dl_c74cfe49492a4d9a8a4a"},
+    "light": {"id":"dl_c95de29339eb42a7af28"},
+    "thin": {"id":"dl_8cfbb08d3f604e439b9c"}
+  }
+}

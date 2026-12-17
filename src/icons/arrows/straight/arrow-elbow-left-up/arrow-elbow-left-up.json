@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "elbow", "left", "up"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_878c0241197044d5b900"},
+    "bold": {"id":"dl_c144124b9e9d48fdad58"},
+    "duotone": {"id":"dl_b9f9e9fc11634a8692cb"},
+    "fill": {"id":"dl_89d5ff13ce164340a6a5"},
+    "light": {"id":"dl_47ac53e34df0497eb3fe"},
+    "thin": {"id":"dl_12a3106582bd45e0893a"}
+  }
+}

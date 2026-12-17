@@ -1,0 +1,12 @@
+{
+  "tags": ["tractor"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dbdbf1fa60974897a24a"},
+    "bold": {"id":"dl_c72da1bf961c376dc884"},
+    "duotone": {"id":"dl_1d26e6be8e8a5b5928cf"},
+    "fill": {"id":"dl_4740b187fbb7d9dbb8a3"},
+    "light": {"id":"dl_fa41c9085123ca010c27"},
+    "thin": {"id":"dl_5648f197f856135bd1dc"}
+  }
+}

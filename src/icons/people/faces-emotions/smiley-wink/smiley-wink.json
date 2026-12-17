@@ -1,0 +1,12 @@
+{
+  "tags": ["smiley", "wink"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a8d6f206b8891c0cf3d1"},
+    "bold": {"id":"dl_6b6eca1566449a40e84b"},
+    "duotone": {"id":"dl_20619c1714eaba5ece60"},
+    "fill": {"id":"dl_32944863067b197e4d4e"},
+    "light": {"id":"dl_8af7e8082afbb3468498"},
+    "thin": {"id":"dl_55dbae0352a3f148a30b"}
+  }
+}

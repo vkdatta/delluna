@@ -1,0 +1,12 @@
+{
+  "tags": ["envelope"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_bd33395556a14141a411"},
+    "bold": {"id":"dl_e408f9b0b47b4f38a4bb"},
+    "duotone": {"id":"dl_46ed8b88afac4d0c9e2e"},
+    "fill": {"id":"dl_e574f8b8dfc24141bd00"},
+    "light": {"id":"dl_1fc8d9ba9cc54da288f2"},
+    "thin": {"id":"dl_7824c9e0f2b24ceab1e4"}
+  }
+}

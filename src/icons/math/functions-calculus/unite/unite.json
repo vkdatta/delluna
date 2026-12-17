@@ -1,0 +1,12 @@
+{
+  "tags": ["unite"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d28b13bb71cf1d74066f"},
+    "bold": {"id":"dl_89861a98fc6e68c879a0"},
+    "duotone": {"id":"dl_8dc8d0b7b7b4f3a82e27"},
+    "fill": {"id":"dl_024f58934c4dccb20274"},
+    "light": {"id":"dl_c76bd71f01439d4d2838"},
+    "thin": {"id":"dl_8b97465dfd90517e8fc4"}
+  }
+}

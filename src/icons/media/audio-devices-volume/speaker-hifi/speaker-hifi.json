@@ -1,0 +1,12 @@
+{
+  "tags": ["speaker", "hifi"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f0d6a5629a5d930c13ff"},
+    "bold": {"id":"dl_31c74870f1302ad44a95"},
+    "duotone": {"id":"dl_9b8dee224d3c85463f31"},
+    "fill": {"id":"dl_5c89115161e4296bc8a3"},
+    "light": {"id":"dl_2d122d2363f5db4972de"},
+    "thin": {"id":"dl_8296901c53a3d418ed8f"}
+  }
+}

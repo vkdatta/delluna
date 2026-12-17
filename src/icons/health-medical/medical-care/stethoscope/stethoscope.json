@@ -1,0 +1,12 @@
+{
+  "tags": ["stethoscope"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_47414772ab3b992e268c"},
+    "bold": {"id":"dl_3d8db5d3d7d83fa0f6e5"},
+    "duotone": {"id":"dl_0ac4dc79fbfe68a31647"},
+    "fill": {"id":"dl_8411c866e9a106c6005c"},
+    "light": {"id":"dl_75388f1fd209873ec089"},
+    "thin": {"id":"dl_445c073da3e411db9800"}
+  }
+}

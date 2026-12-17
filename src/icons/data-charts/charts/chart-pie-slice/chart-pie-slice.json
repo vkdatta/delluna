@@ -1,0 +1,12 @@
+{
+  "tags": ["chart", "pie", "slice"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_81d152f5783d4e36b5c0"},
+    "bold": {"id":"dl_71b0565f006e43998a95"},
+    "duotone": {"id":"dl_611c0b424fab45b49c30"},
+    "fill": {"id":"dl_98b0937a89524255a03c"},
+    "light": {"id":"dl_abade74aabb04dc4a007"},
+    "thin": {"id":"dl_82d654aed0ae41979e12"}
+  }
+}

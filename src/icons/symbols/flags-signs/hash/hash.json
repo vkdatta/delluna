@@ -1,0 +1,12 @@
+{
+  "tags": ["hash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9a5acb23126d40398fec"},
+    "bold": {"id":"dl_af95fa491c2149f5a20d"},
+    "duotone": {"id":"dl_40be942ffd3d4fd48c0a"},
+    "fill": {"id":"dl_4adda1a91d5f4e75b29e"},
+    "light": {"id":"dl_a1252a3e30624fdcb81c"},
+    "thin": {"id":"dl_32030ee6f8fa45a99c0a"}
+  }
+}

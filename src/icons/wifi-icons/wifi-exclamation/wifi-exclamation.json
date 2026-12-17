@@ -1,0 +1,12 @@
+{
+  "tags": ["wifi", "exclamation"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_08386214c6ad4759b750"},
+    "bold": {"id":"dl_d8176dfef0df440aad36"},
+    "duotone": {"id":"dl_ac9f0766eb004e29920c"},
+    "fill": {"id":"dl_bf45f0ab20f74de59726"},
+    "light": {"id":"dl_f614e79eadcd471f982e"},
+    "thin": {"id":"dl_c195a0a0d3b249f7a051"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["caret", "circle", "double", "left"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3c43084db9bf430189f5"},
+    "bold": {"id":"dl_5893d34c9a914dfe9f19"},
+    "duotone": {"id":"dl_f1e49587325c405c9ebb"},
+    "fill": {"id":"dl_48ea04303b354928a340"},
+    "light": {"id":"dl_5b8c422e5e5c47e58ba4"},
+    "thin": {"id":"dl_530a3f6ee58645219b6c"}
+  }
+}

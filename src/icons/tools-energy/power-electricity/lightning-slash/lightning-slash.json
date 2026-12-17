@@ -1,0 +1,12 @@
+{
+  "tags": ["lightning", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7f99d8d871c34f6ba96b"},
+    "bold": {"id":"dl_c0688c27361e466b96e4"},
+    "duotone": {"id":"dl_117ccd9b48a94b0787e8"},
+    "fill": {"id":"dl_6cee9b0882b543128bbb"},
+    "light": {"id":"dl_c7a69743716b45419420"},
+    "thin": {"id":"dl_5d70a186f70e466b950c"}
+  }
+}

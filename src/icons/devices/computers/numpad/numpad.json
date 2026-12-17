@@ -1,0 +1,12 @@
+{
+  "tags": ["numpad"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ce36f3b2b1d343e69052"},
+    "bold": {"id":"dl_50bfd7a8c4be43e98afb"},
+    "duotone": {"id":"dl_60f9c8fd5cb2429a8f0d"},
+    "fill": {"id":"dl_0c7e0cf5352b40aa8690"},
+    "light": {"id":"dl_663f9524b7f849a6af2e"},
+    "thin": {"id":"dl_5069f2ecfd594b70a5ad"}
+  }
+}

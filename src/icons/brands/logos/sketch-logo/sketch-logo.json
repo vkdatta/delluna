@@ -1,0 +1,12 @@
+{
+  "tags": ["sketch", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5fa536de1d8b022a4afc"},
+    "bold": {"id":"dl_b5c41bfd3d69ba7cb071"},
+    "duotone": {"id":"dl_30472107ebb791b7245a"},
+    "fill": {"id":"dl_3adfd80b8fdc8afa5f43"},
+    "light": {"id":"dl_ed63dd0a68b42934a62a"},
+    "thin": {"id":"dl_90dd7cad1ff160abfc32"}
+  }
+}

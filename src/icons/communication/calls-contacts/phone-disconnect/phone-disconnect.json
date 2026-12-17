@@ -1,0 +1,12 @@
+{
+  "tags": ["phone", "disconnect"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_52cafbcac812463182f8"},
+    "bold": {"id":"dl_d664306f79524a698f2b"},
+    "duotone": {"id":"dl_692b18fd4ba64e9faedb"},
+    "fill": {"id":"dl_cc29ecc23bde4c94a09d"},
+    "light": {"id":"dl_3bdf602e165a4178a43a"},
+    "thin": {"id":"dl_1f59349cf9f5402480a5"}
+  }
+}

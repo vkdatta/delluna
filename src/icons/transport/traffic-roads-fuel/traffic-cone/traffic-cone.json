@@ -1,0 +1,12 @@
+{
+  "tags": ["traffic", "cone"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6da3c2b2972a40b99ba4"},
+    "bold": {"id":"dl_a93ea27ebe4b63ad929d"},
+    "duotone": {"id":"dl_592beab1e494c71b2eee"},
+    "fill": {"id":"dl_4ea03a8ab3f109a2907c"},
+    "light": {"id":"dl_f99746c58f0d152a5a58"},
+    "thin": {"id":"dl_9f4e0d24f4c9c5a5125c"}
+  }
+}

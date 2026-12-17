@@ -1,0 +1,12 @@
+{
+  "tags": ["phone"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_cf25a60dab584949b971"},
+    "bold": {"id":"dl_c49d06e24e954fb7a45f"},
+    "duotone": {"id":"dl_7affc38968d148808b95"},
+    "fill": {"id":"dl_57585cec892b47c8bef3"},
+    "light": {"id":"dl_9b1048c077f74257b87d"},
+    "thin": {"id":"dl_e461077c950c4ab9b30a"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["beach", "ball"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e871b048b3564e31b07d"},
+    "bold": {"id":"dl_b6fa78b34ca44cd4bde6"},
+    "duotone": {"id":"dl_fde7f2879cda45f1bc55"},
+    "fill": {"id":"dl_c35b8dfc1a8f438594e3"},
+    "light": {"id":"dl_d446a97a2fd44688b02d"},
+    "thin": {"id":"dl_e475d3a7f0f34cf2873d"}
+  }
+}

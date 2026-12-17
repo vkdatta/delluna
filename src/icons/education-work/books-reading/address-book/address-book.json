@@ -1,0 +1,12 @@
+{
+  "tags": ["address", "book"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a29f32c2b9864b82b83c"},
+    "bold": {"id":"dl_824c0073a7cc4cb28a7a"},
+    "duotone": {"id":"dl_6e17cc7345204594a909"},
+    "fill": {"id":"dl_18bf62fd003949968266"},
+    "light": {"id":"dl_7a9681572a334d3a86b0"},
+    "thin": {"id":"dl_22cbc782bd4b42c4a955"}
+  }
+}

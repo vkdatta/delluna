@@ -1,0 +1,12 @@
+{
+  "tags": ["hand", "tap"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5a63b5946202445f9e1c"},
+    "bold": {"id":"dl_363a103e1cba469abbf9"},
+    "duotone": {"id":"dl_997c20a812124cea8d27"},
+    "fill": {"id":"dl_e2e35716444f48bf895f"},
+    "light": {"id":"dl_5011452b343241d2822f"},
+    "thin": {"id":"dl_a92616a8ac7e4bfc93a8"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["bell", "ringing"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ac2098e2ac95458b91c6"},
+    "bold": {"id":"dl_442fbe9ce9fc4feaa76a"},
+    "duotone": {"id":"dl_bed497535e4b4ecaa4a3"},
+    "fill": {"id":"dl_614eb91ec2fc406e8060"},
+    "light": {"id":"dl_83c55328fa2248a7892d"},
+    "thin": {"id":"dl_cdf47bee88f04ac29402"}
+  }
+}

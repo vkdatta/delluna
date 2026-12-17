@@ -1,0 +1,12 @@
+{
+  "tags": ["diamond"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_cafbbf7576f845f6b073"},
+    "bold": {"id":"dl_431456d387984ac0a9bc"},
+    "duotone": {"id":"dl_b8153a56c9944f268f55"},
+    "fill": {"id":"dl_b3720df69399457292af"},
+    "light": {"id":"dl_e93ed70d283544419939"},
+    "thin": {"id":"dl_9720b8b47f1647c3be75"}
+  }
+}

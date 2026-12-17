@@ -1,0 +1,12 @@
+{
+  "tags": ["book", "bookmark"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5f38fb4bb4ec4c429256"},
+    "bold": {"id":"dl_06fa6dafb9514fab8c7c"},
+    "duotone": {"id":"dl_906edeb711804e12aeea"},
+    "fill": {"id":"dl_06ad27f5e4f94ae89e6a"},
+    "light": {"id":"dl_02d3b44ed76c4883b907"},
+    "thin": {"id":"dl_20df5d44303543e5b198"}
+  }
+}

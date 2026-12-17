@@ -1,0 +1,12 @@
+{
+  "tags": ["wifi", "medium"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2fdc3747a7229758e0f5"},
+    "bold": {"id":"dl_d728c3db2723c6247a73"},
+    "duotone": {"id":"dl_61d8e1f0998726ce762e"},
+    "fill": {"id":"dl_b74c0f9c1b8be099097b"},
+    "light": {"id":"dl_acd6a3cacf7a5467f1b9"},
+    "thin": {"id":"dl_0b2194c57809138af58c"}
+  }
+}

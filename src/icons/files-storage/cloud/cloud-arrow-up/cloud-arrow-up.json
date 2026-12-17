@@ -1,0 +1,12 @@
+{
+  "tags": ["cloud", "arrow", "up"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e18cb489ea374e97ba4c"},
+    "bold": {"id":"dl_14338833387e4d7aa0a6"},
+    "duotone": {"id":"dl_2d84c19ac0e64b58850c"},
+    "fill": {"id":"dl_25d44fa7c9dd4a79bb0f"},
+    "light": {"id":"dl_49d11861b51a4317b58e"},
+    "thin": {"id":"dl_3b4ed474209c4d009191"}
+  }
+}

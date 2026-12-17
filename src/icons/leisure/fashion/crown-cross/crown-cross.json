@@ -1,0 +1,12 @@
+{
+  "tags": ["crown", "cross"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_afd74669e30d46189499"},
+    "bold": {"id":"dl_d0bb581bbf30449485e5"},
+    "duotone": {"id":"dl_192a7f80a2f649e8a32f"},
+    "fill": {"id":"dl_85ebfc77af8d4a4a9da7"},
+    "light": {"id":"dl_6784d6da14be47c5b9f3"},
+    "thin": {"id":"dl_1f3e743efd9b474f8bec"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["chalkboard", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3bfb96946e654cfe8120"},
+    "bold": {"id":"dl_f0184edbe4734f579279"},
+    "duotone": {"id":"dl_c417314fb02f4da0b7bf"},
+    "fill": {"id":"dl_0c0b95571a2e482db2fd"},
+    "light": {"id":"dl_1bd181816b0b44a0b32d"},
+    "thin": {"id":"dl_e29f1a5156e3418ca650"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["calendar", "check"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fdf3cddc1782485f8ec3"},
+    "bold": {"id":"dl_a02657fcf3f44239af16"},
+    "duotone": {"id":"dl_785b065a6ade40289384"},
+    "fill": {"id":"dl_245ba2370f06448fa124"},
+    "light": {"id":"dl_cc96e63847e04f2eac4b"},
+    "thin": {"id":"dl_e49f1fd1e42547bebe6b"}
+  }
+}

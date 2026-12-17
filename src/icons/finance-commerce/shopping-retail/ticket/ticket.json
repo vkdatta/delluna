@@ -1,0 +1,12 @@
+{
+  "tags": ["ticket"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_03b6ee35ae3d7f82f18c"},
+    "bold": {"id":"dl_122246dd29b23740517d"},
+    "duotone": {"id":"dl_e3b10bed2a3626879f7a"},
+    "fill": {"id":"dl_fbd444decef9db6fe223"},
+    "light": {"id":"dl_ca4642d6f49df0494cb9"},
+    "thin": {"id":"dl_7ab08771e0caafd773b8"}
+  }
+}

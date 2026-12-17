@@ -1,0 +1,12 @@
+{
+  "tags": ["phone", "incoming"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5c076400a4164babaf5e"},
+    "bold": {"id":"dl_d99c9d8cbc80494fb300"},
+    "duotone": {"id":"dl_9f6221f820864b188ee0"},
+    "fill": {"id":"dl_d7e56956c3944a8f8ae6"},
+    "light": {"id":"dl_e2b3fdfe06844f128c88"},
+    "thin": {"id":"dl_e19444ecc04e4b628e6a"}
+  }
+}

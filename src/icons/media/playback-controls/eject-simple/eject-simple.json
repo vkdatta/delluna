@@ -1,0 +1,12 @@
+{
+  "tags": ["eject", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6b4b5a55b9ef45a6907c"},
+    "bold": {"id":"dl_da13cd6d571949b99911"},
+    "duotone": {"id":"dl_085f9c67f0594a62a5e0"},
+    "fill": {"id":"dl_e7e0953d05dc42c18b5e"},
+    "light": {"id":"dl_b4854bd94cb8448c8e1c"},
+    "thin": {"id":"dl_61806565806d40aabc8e"}
+  }
+}

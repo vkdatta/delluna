@@ -1,0 +1,12 @@
+{
+  "tags": ["slideshow"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2ba5942eb6df76bfd4a9"},
+    "bold": {"id":"dl_26a0c0ddc5f1aff5f8a3"},
+    "duotone": {"id":"dl_d13605f3cb951333307b"},
+    "fill": {"id":"dl_5a09d42daefb2dcf0ad6"},
+    "light": {"id":"dl_2b2edc0d1ca91af024fc"},
+    "thin": {"id":"dl_2f8121564d2f9b17a2e1"}
+  }
+}

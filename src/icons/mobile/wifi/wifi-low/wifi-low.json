@@ -1,0 +1,12 @@
+{
+  "tags": ["wifi", "low"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b16fa021e1b6a34feec0"},
+    "bold": {"id":"dl_4ea6df89bb2bd2e882d0"},
+    "duotone": {"id":"dl_12e0b79b9c01a8676a50"},
+    "fill": {"id":"dl_0e45277d04cf70aa2902"},
+    "light": {"id":"dl_07dde5931e48826b5dcc"},
+    "thin": {"id":"dl_9daa861112eb774f5a48"}
+  }
+}
