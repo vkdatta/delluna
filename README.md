@@ -121,3 +121,26 @@ Delluna's own code is MIT (`LICENSE`). The bundled icons come from Google Materi
 Phosphor Icons (MIT) and Lucide (ISC, with Feather portions under MIT), and keep their original licenses.
 See `THIRD_PARTY_NOTICES.md` and `licenses/`.
 
+
+## Badges
+
+A second icon at a corner (or anywhere) on the main one. Needs `delluna.js` and `delluna.css`.
+
+```html
+<delluna-icon name="folder" badge="star-fill"></delluna-icon>
+```
+
+Override 1, CSS:
+
+```css
+delluna-icon badges { width: 40%; height: 40%; left: 100%; top: 0%; }
+```
+
+Override 2, HTML attributes (these win over CSS):
+
+```html
+<delluna-icon name="folder" badge="star-fill" badge-size="40%" badge-position="100% 0%"
+  badge-color="#fff" badge-bg="#d33"></delluna-icon>
+```
+
+`badge-size` in `%` scales with the icon; in `px` it stays fixed. `delluna-full.js` does not render badges.

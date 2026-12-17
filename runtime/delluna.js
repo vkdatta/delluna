@@ -722,6 +722,40 @@ L${x} ${y1}`;
         return result;
     }
 
+    /*
+     * Badges: <delluna-icon name="folder" badge="star-fill" badge-size="50%" badge-position="100% 100%">
+     * Default look lives in delluna.css (delluna-icon badges {}). Attributes are written
+     * inline, so they win over CSS.
+     */
+    const BADGE_ATTRS = ['badge', 'badge-size', 'badge-position', 'badge-color', 'badge-bg'];
+
+    async function buildBadge(el) {
+        const name = el.getAttribute('badge');
+        if (!name) return null;
+
+        const node = document.createElement('badges');
+        node.innerHTML = await render(name, { variant: 'og', motion: 'none', color: 'currentColor', background: 'transparent' });
+
+        const size = el.getAttribute('badge-size');
+        if (size) {
+            const value = /^[\d.]+$/.test(size.trim()) ? size.trim() + '%' : size.trim();
+            node.style.width = value;
+            node.style.height = value;
+        }
+        const position = el.getAttribute('badge-position');
+        if (position) {
+            const [x, y] = position.trim().split(/\s+/);
+            node.style.left = x;
+            node.style.top = y || x;
+        }
+        const color = el.getAttribute('badge-color');
+        if (color) node.style.color = color;
+        const bg = el.getAttribute('badge-bg');
+        if (bg) node.style.background = bg;
+
+        return node;
+    }
+
     async function paint(el) {
         const name = el.getAttribute('name') || el.getAttribute('data-icon');
 
@@ -735,12 +769,18 @@ L${x} ${y1}`;
 
         try {
             const svg = await render(name, collectAttributes(el));
+            // a missing badge icon must not take the main icon down with it
+            const badge = await buildBadge(el).catch(error => {
+                console.error('[Delluna] badge', el.getAttribute('badge'), error);
+                return null;
+            });
 
             if (String(el.__dellunaPaintToken) !== token) {
                 return;
             }
 
             el.innerHTML = svg;
+            if (badge) el.appendChild(badge);
             el.setAttribute('data-icon-painted', name);
 
             debug('Painted:', name);
@@ -805,7 +845,8 @@ delluna-icon>svg{
                 'wght',
                 'grad',
                 'opsz',
-                'background'
+                'background',
+                ...BADGE_ATTRS
             ];
         }
 

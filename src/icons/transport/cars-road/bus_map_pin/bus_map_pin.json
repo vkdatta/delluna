@@ -1,8 +1,0 @@
-{
-  "tags": ["bus", "bus map pin", "bus-map-pin", "bus_map_pin", "directions", "geography", "line icon", "location", "map", "navigation", "outline", "pin", "public transport", "vehicle"],
-  "categories": ["Navigation", "Transport", "Vehicles"],
-  "styles": {
-    "normal": {"id":"dl_1e19caa57e7f5a05d9a7"},
-    "fill": {"id":"dl_5ca11f9bf94ef06f8e97"}
-  }
-}

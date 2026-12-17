@@ -1,8 +1,0 @@
-{
-  "tags": ["component", "component icon", "component symbol", "configuration", "gear", "input", "input icon", "input symbol", "line icon", "options", "outline", "preferences", "settings", "settings icon", "settings input component", "settings symbol", "settings-input-component", "settings_input_component"],
-  "categories": ["Media", "Settings", "UI", "Video"],
-  "styles": {
-    "normal": {"id":"dl_676e50786b7a979d411c"},
-    "fill": {"id":"dl_640d01e876611a394671"}
-  }
-}

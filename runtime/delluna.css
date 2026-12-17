@@ -44,3 +44,30 @@ delluna-icon svg [stroke-width][fill="none"],
 delluna-icon svg [stroke-width][fill="none"] * {
   fill: none !important;
 }
+
+/* ── Badges ───────────────────────────────────────────────────────────────────────────────────────────────
+   <delluna-icon name="folder" badge="star-fill"></delluna-icon>
+   left / top place the badge's centre (0% 0% = top left corner of the icon, 100% 100% = bottom right).
+   A % size scales with the icon, a px size stays fixed. The defaults have zero specificity (:where), so
+   `delluna-icon badges { ... }` in your CSS wins whatever the stylesheet order. */
+:where(delluna-icon:has(> badges)) {
+  position: relative;
+}
+:where(delluna-icon > badges) {
+  position: absolute;
+  left: 100%;
+  top: 100%;
+  width: 50%;
+  height: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--delluna-badge-bg, Canvas);
+  box-shadow: 0 0 0 1px var(--delluna-badge-bg, Canvas);
+}
+delluna-icon badges > svg {
+  width: 72%;
+  height: 72%;
+}

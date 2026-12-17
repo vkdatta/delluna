@@ -1,8 +1,0 @@
-{
-  "tags": ["alert", "alert icon", "alert symbol", "battery", "battery alert", "battery icon", "battery symbol", "battery-alert", "battery_alert", "charge", "energy", "level", "line icon", "outline", "power"],
-  "categories": ["Devices", "Notifications", "Power", "UI"],
-  "styles": {
-    "normal": {"id":"dl_00148a0ad77a2fbc5195"},
-    "fill": {"id":"dl_5dc345430d59cbe96ee3"}
-  }
-}

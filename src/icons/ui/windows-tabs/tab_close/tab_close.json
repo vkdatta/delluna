@@ -1,8 +1,0 @@
-{
-  "tags": ["cancel", "close", "close icon", "close symbol", "dismiss", "exit", "line icon", "outline", "tab", "tab close", "tab-close", "tab_close"],
-  "categories": ["Actions", "UI"],
-  "styles": {
-    "normal": {"id":"dl_a04e6e48d4620452ca39"},
-    "fill": {"id":"dl_ff445bbec5fe9dd3586a"}
-  }
-}

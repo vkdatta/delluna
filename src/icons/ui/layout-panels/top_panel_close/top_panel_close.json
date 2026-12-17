@@ -1,8 +1,0 @@
-{
-  "tags": ["cancel", "close", "close icon", "close symbol", "dismiss", "exit", "line icon", "outline", "panel", "panel icon", "panel symbol", "top", "top panel close", "top-panel-close", "top_panel_close"],
-  "categories": ["Actions", "UI"],
-  "styles": {
-    "normal": {"id":"dl_bfc677e48314b1fc9bb0"},
-    "fill": {"id":"dl_4327c92bf7a8ec0f2403"}
-  }
-}

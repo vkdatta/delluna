@@ -1,8 +1,0 @@
-{
-  "tags": ["attachment", "clipboard", "clone", "copy", "copy icon", "copy symbol", "document", "duplicate", "file", "file copy off", "file icon", "file symbol", "file-copy-off", "file_copy_off", "line icon", "off", "outline", "paper"],
-  "categories": ["Actions", "Documents", "Files", "UI"],
-  "styles": {
-    "normal": {"id":"dl_8f6f71c8574f4e42c902"},
-    "fill": {"id":"dl_d13293beae4cf6d4e8d2"}
-  }
-}

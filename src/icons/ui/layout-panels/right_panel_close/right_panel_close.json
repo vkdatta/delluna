@@ -1,8 +1,0 @@
-{
-  "tags": ["cancel", "close", "close icon", "close symbol", "dismiss", "exit", "line icon", "outline", "panel", "panel icon", "panel symbol", "right", "right icon", "right panel close", "right symbol", "right-panel-close", "right_panel_close"],
-  "categories": ["Actions", "Arrows", "Direction", "UI"],
-  "styles": {
-    "normal": {"id":"dl_8a823a22a516030d402b"},
-    "fill": {"id":"dl_1d58ac5697c083e573fe"}
-  }
-}
