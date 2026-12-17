@@ -727,7 +727,7 @@ L${x} ${y1}`;
      * Default look lives in delluna.css (delluna-icon badges {}). Attributes are written
      * inline, so they win over CSS.
      */
-    const BADGE_ATTRS = ['badge', 'badge-size', 'badge-position', 'badge-color', 'badge-bg'];
+    const BADGE_ATTRS = ['badge', 'badge-size', 'badge-position', 'badge-color', 'badge-bg', 'badge-cut', 'badge-gap'];
 
     async function buildBadge(el) {
         const name = el.getAttribute('badge');
@@ -756,6 +756,30 @@ L${x} ${y1}`;
         return node;
     }
 
+    /*
+     * badge-cut: with a transparent badge, cut a round hole in the main icon around it.
+     * badge-gap is the extra space around the badge, in % of the icon (default 4).
+     */
+    function cutBadgeHole(el, badge) {
+        const svg = el.querySelector(':scope > svg');
+        if (!svg) return;
+        if (!badge || !el.hasAttribute('badge-cut')) {
+            svg.style.removeProperty('-webkit-mask');
+            svg.style.removeProperty('mask');
+            return;
+        }
+        const [x, y = x] = (el.getAttribute('badge-position') || '100% 100%').trim().split(/\s+/);
+        const size = (el.getAttribute('badge-size') || '50%').trim();
+        const gap = parseFloat(el.getAttribute('badge-gap')) || 4;
+        const number = parseFloat(size) || 50;
+        const radius = size.endsWith('px')
+            ? `circle ${number / 2 + gap * (svg.getBoundingClientRect().width || 24) / 100}px`
+            : `ellipse ${number / 2 + gap}% ${number / 2 + gap}%`;
+        const mask = `radial-gradient(${radius} at ${x} ${y}, #0000 calc(100% - 0.6px), #000 100%)`;
+        svg.style.webkitMask = mask;
+        svg.style.mask = mask;
+    }
+
     async function paint(el) {
         const name = el.getAttribute('name') || el.getAttribute('data-icon');
 
@@ -781,6 +805,7 @@ L${x} ${y1}`;
 
             el.innerHTML = svg;
             if (badge) el.appendChild(badge);
+            cutBadgeHole(el, badge);
             el.setAttribute('data-icon-painted', name);
 
             debug('Painted:', name);
