@@ -1,0 +1,12 @@
+{
+  "tags": ["chalkboard", "teacher"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_318011005a4945c99ff3"},
+    "bold": {"id":"dl_feb45d05f7f54e6698f9"},
+    "duotone": {"id":"dl_8f00dfa3bf09462796bc"},
+    "fill": {"id":"dl_e70b9767cf7d499eac9e"},
+    "light": {"id":"dl_943afb1cccd14ba998a5"},
+    "thin": {"id":"dl_98541d0999ee4903bc5c"}
+  }
+}

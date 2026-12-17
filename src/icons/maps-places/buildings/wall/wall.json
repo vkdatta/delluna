@@ -1,0 +1,12 @@
+{
+  "tags": ["wall"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_18f04cb6f97c813e1382"},
+    "bold": {"id":"dl_312e57aff56c73241790"},
+    "duotone": {"id":"dl_4132e56c53350e4e5689"},
+    "fill": {"id":"dl_9d45c8c1f3b513f81054"},
+    "light": {"id":"dl_efacee7ee93d8e411b60"},
+    "thin": {"id":"dl_19b0a4a48301aa02a313"}
+  }
+}

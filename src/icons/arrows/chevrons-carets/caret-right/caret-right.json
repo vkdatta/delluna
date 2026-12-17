@@ -1,0 +1,12 @@
+{
+  "tags": ["caret", "right"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fe56bb78f99848e78d29"},
+    "bold": {"id":"dl_c1fa855f6b58464a97de"},
+    "duotone": {"id":"dl_801b8b91f5014b81a3b0"},
+    "fill": {"id":"dl_99bf66255fdb446da1ee"},
+    "light": {"id":"dl_312a718167724ce1a780"},
+    "thin": {"id":"dl_b11577132a2245598cef"}
+  }
+}

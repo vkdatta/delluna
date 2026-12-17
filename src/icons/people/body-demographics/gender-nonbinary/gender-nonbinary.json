@@ -1,0 +1,12 @@
+{
+  "tags": ["gender", "nonbinary"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8392c6f613d84713abd5"},
+    "bold": {"id":"dl_c7d892f375dc4a1fa70a"},
+    "duotone": {"id":"dl_8001d6d41063491783ba"},
+    "fill": {"id":"dl_0b653b5417a547d0877a"},
+    "light": {"id":"dl_5dea611bbbc7480c9b69"},
+    "thin": {"id":"dl_ca4105901eae4206a6df"}
+  }
+}

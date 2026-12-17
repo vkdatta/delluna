@@ -1,0 +1,12 @@
+{
+  "tags": ["feather"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1d2297fb1d604ab6853f"},
+    "bold": {"id":"dl_d83ed3e96e67448b920e"},
+    "duotone": {"id":"dl_aa31c2e3f9604c888654"},
+    "fill": {"id":"dl_c3093b64334b44f387cd"},
+    "light": {"id":"dl_9eb12dfb08f647189170"},
+    "thin": {"id":"dl_93400f00ff764e52b40f"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["gitlab", "logo", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_69375c8b23444ff6b785"},
+    "bold": {"id":"dl_cfd0f554be604b5da9bd"},
+    "duotone": {"id":"dl_cd54c8d232054d22b3a7"},
+    "fill": {"id":"dl_18ee357e84bf43248983"},
+    "light": {"id":"dl_70e8a5105a1d4f23834a"},
+    "thin": {"id":"dl_c36abaf4757644d1b8da"}
+  }
+}

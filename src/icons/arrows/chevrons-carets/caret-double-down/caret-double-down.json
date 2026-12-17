@@ -1,0 +1,12 @@
+{
+  "tags": ["caret", "double", "down"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b15f7467b5524a6cbec2"},
+    "bold": {"id":"dl_406c27b0313148d5a3d5"},
+    "duotone": {"id":"dl_05dc62861a274aa7be42"},
+    "fill": {"id":"dl_49b05128a8e54f59ba25"},
+    "light": {"id":"dl_761ec8bd66d645a485cb"},
+    "thin": {"id":"dl_5dbed5c2c44e453c8e9e"}
+  }
+}

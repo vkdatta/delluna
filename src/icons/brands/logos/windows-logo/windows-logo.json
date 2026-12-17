@@ -1,0 +1,12 @@
+{
+  "tags": ["windows", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0da9bc415cd9ec243b29"},
+    "bold": {"id":"dl_e3bec473f7eb06c8e9cc"},
+    "duotone": {"id":"dl_8e6453a74ad36ca24db0"},
+    "fill": {"id":"dl_b56357d0d615d937fa39"},
+    "light": {"id":"dl_445009d17cb4c24b1e02"},
+    "thin": {"id":"dl_860826cadb1ba208a0cb"}
+  }
+}

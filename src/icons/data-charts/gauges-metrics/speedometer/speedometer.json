@@ -1,0 +1,12 @@
+{
+  "tags": ["speedometer"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0eef002b31901cdec6de"},
+    "bold": {"id":"dl_a92e2cc633aa70068c15"},
+    "duotone": {"id":"dl_0ce966c3c3883409e659"},
+    "fill": {"id":"dl_04a5d9cbdde77b8f71cb"},
+    "light": {"id":"dl_b88854aa2907c7ec5d7c"},
+    "thin": {"id":"dl_a8b37574c46edf686a1d"}
+  }
+}

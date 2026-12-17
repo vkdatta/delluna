@@ -1,0 +1,12 @@
+{
+  "tags": ["octagon"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4f97102569904f4fbdca"},
+    "bold": {"id":"dl_19d58ed8a3514ef5827c"},
+    "duotone": {"id":"dl_86902b80eef442c99e71"},
+    "fill": {"id":"dl_8acb6c3d4fa54970808f"},
+    "light": {"id":"dl_1687962d9c59467bad8d"},
+    "thin": {"id":"dl_d53f8c51a9c04028af7d"}
+  }
+}

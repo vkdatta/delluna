@@ -1,0 +1,12 @@
+{
+  "tags": ["ear"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fff9db7e9a8243bb8c55"},
+    "bold": {"id":"dl_2e56dd4ccceb409f86ec"},
+    "duotone": {"id":"dl_df196144f3694bf1b806"},
+    "fill": {"id":"dl_3a54e1ba5fc44414acb7"},
+    "light": {"id":"dl_b860f6366d3d49afb014"},
+    "thin": {"id":"dl_59d4ab23fa6a445383ff"}
+  }
+}

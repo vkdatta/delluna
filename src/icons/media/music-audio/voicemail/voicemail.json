@@ -1,0 +1,12 @@
+{
+  "tags": ["voicemail"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7be181ec87394d82ac90"},
+    "bold": {"id":"dl_a1a422acc2c42540f6ee"},
+    "duotone": {"id":"dl_14007cdb8b13bf6d8a16"},
+    "fill": {"id":"dl_70e96e2fc42d33a52306"},
+    "light": {"id":"dl_2c3aa603c75c77085763"},
+    "thin": {"id":"dl_f082c88162a508fe25bc"}
+  }
+}

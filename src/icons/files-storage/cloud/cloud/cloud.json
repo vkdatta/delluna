@@ -1,0 +1,12 @@
+{
+  "tags": ["cloud"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ff174bb3bd1545f28458"},
+    "bold": {"id":"dl_1f741727968641bcba7e"},
+    "duotone": {"id":"dl_95ec4c3d9b1b49d7aa74"},
+    "fill": {"id":"dl_b18856b2b0f848dda552"},
+    "light": {"id":"dl_e5806d8f63874e2c9c43"},
+    "thin": {"id":"dl_b49bf853394f4bb3800e"}
+  }
+}

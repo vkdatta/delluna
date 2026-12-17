@@ -1,0 +1,12 @@
+{
+  "tags": ["door", "open"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ff73ef87428545d18d0c"},
+    "bold": {"id":"dl_25eea19baafe4265a4f8"},
+    "duotone": {"id":"dl_68d7ca148f5a4b329e9f"},
+    "fill": {"id":"dl_104e8efefd0a41418cb0"},
+    "light": {"id":"dl_a879be9c01744b99b34b"},
+    "thin": {"id":"dl_fd83b565c14e465a8c80"}
+  }
+}

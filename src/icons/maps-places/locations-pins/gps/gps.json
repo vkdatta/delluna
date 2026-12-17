@@ -1,0 +1,12 @@
+{
+  "tags": ["gps"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e7a5365f7799496da3c1"},
+    "bold": {"id":"dl_4a08d360528d4693ac39"},
+    "duotone": {"id":"dl_2182054751b24f41be4f"},
+    "fill": {"id":"dl_b67a078d1a59432c9a7d"},
+    "light": {"id":"dl_15aed3071ed34ae5b115"},
+    "thin": {"id":"dl_5c89d0cda3074a62a58c"}
+  }
+}

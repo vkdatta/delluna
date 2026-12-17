@@ -1,0 +1,12 @@
+{
+  "tags": ["dev", "to", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f8892c076a0d421a9d7b"},
+    "bold": {"id":"dl_458a009888164903a71b"},
+    "duotone": {"id":"dl_0323ab13b7044abeb21b"},
+    "fill": {"id":"dl_be9a9fc7bc3c4ad48bb8"},
+    "light": {"id":"dl_f018336d920144779794"},
+    "thin": {"id":"dl_54fddc72b4df4b678fe4"}
+  }
+}

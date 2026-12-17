@@ -1,0 +1,12 @@
+{
+  "tags": ["pill"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_08eb62b04494427cbf37"},
+    "bold": {"id":"dl_c11216e3843640e4b1f3"},
+    "duotone": {"id":"dl_a00db75955624a80866d"},
+    "fill": {"id":"dl_9857fbbf3a3942979b10"},
+    "light": {"id":"dl_f0933ad011044e89ad0e"},
+    "thin": {"id":"dl_2e41fb7d17f848a0bd72"}
+  }
+}

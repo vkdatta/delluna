@@ -1,0 +1,12 @@
+{
+  "tags": ["seal", "question"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6d9decda899672c0460b"},
+    "bold": {"id":"dl_8400cd1992ea5a3ad199"},
+    "duotone": {"id":"dl_4b3578f24ae7d4accf54"},
+    "fill": {"id":"dl_edb5007a16a28c64f565"},
+    "light": {"id":"dl_6a1b979b291837ccfec0"},
+    "thin": {"id":"dl_3edb43ef55abc67a3a80"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["headset"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a7567e94afbb4daca79b"},
+    "bold": {"id":"dl_fd0fa3ed67024c30adcc"},
+    "duotone": {"id":"dl_7cd4a70cf2d347e684ba"},
+    "fill": {"id":"dl_2148b9844ba64697bc9a"},
+    "light": {"id":"dl_5ed172f147164bbf8e02"},
+    "thin": {"id":"dl_e18a1b26455f49088643"}
+  }
+}

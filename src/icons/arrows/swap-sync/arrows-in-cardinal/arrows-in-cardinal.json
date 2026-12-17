@@ -1,0 +1,12 @@
+{
+  "tags": ["arrows", "in", "cardinal"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_056c15b6c4fd42c89717"},
+    "bold": {"id":"dl_088ab09947f7488d9d39"},
+    "duotone": {"id":"dl_b28d45a29d64403e8502"},
+    "fill": {"id":"dl_3fafd6da0bdd49bdaa9e"},
+    "light": {"id":"dl_6d46af38b94745f29a8f"},
+    "thin": {"id":"dl_e96978e13ab94346830a"}
+  }
+}

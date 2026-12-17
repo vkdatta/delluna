@@ -1,0 +1,12 @@
+{
+  "tags": ["yin", "yang"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fcaebdeaf7b2f782cff3"},
+    "bold": {"id":"dl_9427a12df7562db51395"},
+    "duotone": {"id":"dl_c4af1b84d6f5ebaf5a85"},
+    "fill": {"id":"dl_3bf889b6a1929935a892"},
+    "light": {"id":"dl_6605bf9dbbf0789ae6cf"},
+    "thin": {"id":"dl_502b90ab853eaf628229"}
+  }
+}

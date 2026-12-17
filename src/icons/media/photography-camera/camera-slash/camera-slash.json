@@ -1,0 +1,12 @@
+{
+  "tags": ["camera", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_aae03afe97f04f668e79"},
+    "bold": {"id":"dl_0aeb1eead2fd41ba92ed"},
+    "duotone": {"id":"dl_acac8b797e754aa3a5bd"},
+    "fill": {"id":"dl_22482a9fbf3547f6b984"},
+    "light": {"id":"dl_9aa98c5aca734b6ba2ed"},
+    "thin": {"id":"dl_46c415d5470b4d0993c2"}
+  }
+}

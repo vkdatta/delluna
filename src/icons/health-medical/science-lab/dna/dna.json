@@ -1,0 +1,12 @@
+{
+  "tags": ["dna"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_91551f1bb0024bbbb51a"},
+    "bold": {"id":"dl_cdef57ff216b41148d7e"},
+    "duotone": {"id":"dl_6128df707629449aa8b9"},
+    "fill": {"id":"dl_d590f9fb70b3455da036"},
+    "light": {"id":"dl_b9e857c18c6b4494ac32"},
+    "thin": {"id":"dl_258a8c75d2a145be8fd9"}
+  }
+}

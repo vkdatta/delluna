@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "pdf"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_44fb11d93aa0450abc8e"},
+    "bold": {"id":"dl_e4b7689e1acf4b779157"},
+    "duotone": {"id":"dl_290e2a6dfa304ec8b990"},
+    "fill": {"id":"dl_95ab054112f3414f8b00"},
+    "light": {"id":"dl_a09ff3d6dc9f4dd0acd9"},
+    "thin": {"id":"dl_1eb99777603f4010a0dd"}
+  }
+}

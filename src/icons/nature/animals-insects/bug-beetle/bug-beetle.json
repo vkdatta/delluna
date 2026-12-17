@@ -1,0 +1,12 @@
+{
+  "tags": ["bug", "beetle"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ead35ac7f54e49ef8eb3"},
+    "bold": {"id":"dl_f9708960e77645a8b794"},
+    "duotone": {"id":"dl_762ab8fdb67f483baee0"},
+    "fill": {"id":"dl_5f6f3396a86b4db3bd6e"},
+    "light": {"id":"dl_9c5bae34cd02421e82bb"},
+    "thin": {"id":"dl_34f47cf858f143868c9c"}
+  }
+}

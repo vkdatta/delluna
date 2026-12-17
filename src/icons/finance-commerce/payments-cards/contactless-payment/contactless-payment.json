@@ -1,0 +1,12 @@
+{
+  "tags": ["contactless", "payment"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0b30e8f3aadc47019371"},
+    "bold": {"id":"dl_42e959bc9bef40a4afc9"},
+    "duotone": {"id":"dl_216f21ce053a473793d3"},
+    "fill": {"id":"dl_40f9edbad5934e0da3dc"},
+    "light": {"id":"dl_cf73842fa19f459195da"},
+    "thin": {"id":"dl_d230a64401a94ad48289"}
+  }
+}

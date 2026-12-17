@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "md"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_12098c4b11a7444eae55"},
+    "bold": {"id":"dl_4cc3ab37d0af4c75a46c"},
+    "duotone": {"id":"dl_29b753b65408441a8703"},
+    "fill": {"id":"dl_7308cc0789dc42a899f2"},
+    "light": {"id":"dl_d432269ed9bd4c2eafc4"},
+    "thin": {"id":"dl_c4b345346a2241f5b2c2"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["git", "branch"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_226f38bf82c841a8b4cd"},
+    "bold": {"id":"dl_159a7240c8f1490a97d7"},
+    "duotone": {"id":"dl_4ead82490dbd4f3caf76"},
+    "fill": {"id":"dl_58c4ba61821d45cfb0e4"},
+    "light": {"id":"dl_d20d2712a4234fa58043"},
+    "thin": {"id":"dl_aa784b61ae2f44aab239"}
+  }
+}

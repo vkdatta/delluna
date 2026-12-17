@@ -1,0 +1,12 @@
+{
+  "tags": ["number", "seven"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8ec0f672134745b4b106"},
+    "bold": {"id":"dl_cf0596b18b90433388ab"},
+    "duotone": {"id":"dl_8d1a62b5d5f3450b8312"},
+    "fill": {"id":"dl_27e635101a464bf19d5c"},
+    "light": {"id":"dl_c5bec27b949446bd988f"},
+    "thin": {"id":"dl_dc8db2ed8eef4a60aab0"}
+  }
+}

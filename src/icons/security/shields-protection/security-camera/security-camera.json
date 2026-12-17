@@ -1,0 +1,12 @@
+{
+  "tags": ["security", "camera"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_56400144223dce20e0b9"},
+    "bold": {"id":"dl_4152b380d06d953e9759"},
+    "duotone": {"id":"dl_dc1080c416481e4e8781"},
+    "fill": {"id":"dl_8c15857a581e2e07061a"},
+    "light": {"id":"dl_fbd6fd64939273dc6408"},
+    "thin": {"id":"dl_fac0c43752c767b0f3c4"}
+  }
+}

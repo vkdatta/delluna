@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "lock"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6e24ab43d1984c358f51"},
+    "bold": {"id":"dl_a31f05fe638f4b238d9b"},
+    "duotone": {"id":"dl_7189ed5cea1c4d19a986"},
+    "fill": {"id":"dl_35d0342916304385bd56"},
+    "light": {"id":"dl_18ce6bd0311d43709692"},
+    "thin": {"id":"dl_71df01e216434b84917a"}
+  }
+}

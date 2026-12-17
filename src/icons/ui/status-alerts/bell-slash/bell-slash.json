@@ -1,0 +1,12 @@
+{
+  "tags": ["bell", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2b0b6f0e0557426e8d25"},
+    "bold": {"id":"dl_a69c8ab8d84948769049"},
+    "duotone": {"id":"dl_a08eed4203d64bc4810c"},
+    "fill": {"id":"dl_26712cd2e3cc429ea93b"},
+    "light": {"id":"dl_f459f9b5551049e19bc5"},
+    "thin": {"id":"dl_f36c08cc246c4ada82a2"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["gender", "male"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4f1dacb587e148e3896e"},
+    "bold": {"id":"dl_8a68811fe1a34d66acf5"},
+    "duotone": {"id":"dl_ee92106c804d46539df8"},
+    "fill": {"id":"dl_a96cf08e41924b778d06"},
+    "light": {"id":"dl_1e0201451ba44386bde3"},
+    "thin": {"id":"dl_d16048be3f0b4363a386"}
+  }
+}

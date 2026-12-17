@@ -1,0 +1,12 @@
+{
+  "tags": ["confetti"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f6b1a86277b74696a326"},
+    "bold": {"id":"dl_d86e0c61304f4b3abb5b"},
+    "duotone": {"id":"dl_059d55145bc64c7fa54b"},
+    "fill": {"id":"dl_8c44a57cd205460ba61b"},
+    "light": {"id":"dl_28eeb3bfa2d14b24a3d3"},
+    "thin": {"id":"dl_254cde10b161439692ba"}
+  }
+}

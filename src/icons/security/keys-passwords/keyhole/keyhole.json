@@ -1,0 +1,12 @@
+{
+  "tags": ["keyhole"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2aa6f2f330c94fd1af63"},
+    "bold": {"id":"dl_0b6eb9ddc45047adac4c"},
+    "duotone": {"id":"dl_1028b0e2f7e24e90bc39"},
+    "fill": {"id":"dl_1f2f43ce9fc8448daa08"},
+    "light": {"id":"dl_c8c9d7df5a174d1f912d"},
+    "thin": {"id":"dl_800304f865084323bf95"}
+  }
+}

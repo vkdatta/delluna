@@ -1,0 +1,12 @@
+{
+  "tags": ["handbag"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5203921295ee4e3b93d7"},
+    "bold": {"id":"dl_8b4327530196404bb264"},
+    "duotone": {"id":"dl_fc5e98617c6b4ff3b41d"},
+    "fill": {"id":"dl_5fbc27872edf4767a73d"},
+    "light": {"id":"dl_4ddb8dd263ce4d2e8e54"},
+    "thin": {"id":"dl_91036a2947d0470fafeb"}
+  }
+}

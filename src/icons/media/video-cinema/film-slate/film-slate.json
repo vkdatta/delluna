@@ -1,0 +1,12 @@
+{
+  "tags": ["film", "slate"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2ef6b07832084c868c66"},
+    "bold": {"id":"dl_9d4c1480eb1e46969d3d"},
+    "duotone": {"id":"dl_211fadb12dd34145b442"},
+    "fill": {"id":"dl_20a2b39f03dd44599158"},
+    "light": {"id":"dl_c591e94a63c540cca290"},
+    "thin": {"id":"dl_611e83ac9f6f45d69c1e"}
+  }
+}

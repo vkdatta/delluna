@@ -1,0 +1,12 @@
+{
+  "tags": ["hand"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d8786d434bfb44738eea"},
+    "bold": {"id":"dl_033ee248b09d40b787d0"},
+    "duotone": {"id":"dl_7caadbb0af0846838910"},
+    "fill": {"id":"dl_1e3036b877974103b5de"},
+    "light": {"id":"dl_9bed9def420148f5a555"},
+    "thin": {"id":"dl_83ec0a2555ac4164a001"}
+  }
+}

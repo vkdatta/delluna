@@ -1,0 +1,12 @@
+{
+  "tags": ["shipping", "container"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_58fa66d00ba2a63461a4"},
+    "bold": {"id":"dl_080b02260b0613806653"},
+    "duotone": {"id":"dl_b8ff5583f526d2ffa0e3"},
+    "fill": {"id":"dl_1ffc9e7fb2cc93af67b5"},
+    "light": {"id":"dl_287b4be111f4f8582a56"},
+    "thin": {"id":"dl_2d58a86296eb23356fa3"}
+  }
+}

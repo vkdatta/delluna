@@ -1,0 +1,12 @@
+{
+  "tags": ["gender", "neuter"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6a00e6f4f9aa47318d79"},
+    "bold": {"id":"dl_4151caa82f1e4647902f"},
+    "duotone": {"id":"dl_dbfa48dde2ad4c29a3df"},
+    "fill": {"id":"dl_6372a6b22db64c05ab69"},
+    "light": {"id":"dl_fee129190adf41b49527"},
+    "thin": {"id":"dl_daba0c75a5ee49f7abcf"}
+  }
+}

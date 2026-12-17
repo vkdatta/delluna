@@ -1,0 +1,12 @@
+{
+  "tags": ["plug", "charging"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f0f1ace1c6f04080971a"},
+    "bold": {"id":"dl_49e9b8e482ac4586ba76"},
+    "duotone": {"id":"dl_71766a0693214212b479"},
+    "fill": {"id":"dl_8e0f362297854018a6e1"},
+    "light": {"id":"dl_f3d986aa69ad4330b5d0"},
+    "thin": {"id":"dl_78bedf6f2f354e229861"}
+  }
+}

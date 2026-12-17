@@ -1,0 +1,12 @@
+{
+  "tags": ["identification", "card"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_71670481f0ab414090e4"},
+    "bold": {"id":"dl_b67e299d2e0447dfbd40"},
+    "duotone": {"id":"dl_66798e7867bb4338a71d"},
+    "fill": {"id":"dl_f21de01f3c054f8ca425"},
+    "light": {"id":"dl_3bbfca8ea37145828e63"},
+    "thin": {"id":"dl_a3e309160487449196c8"}
+  }
+}

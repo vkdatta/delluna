@@ -1,0 +1,12 @@
+{
+  "tags": ["user", "gear"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b1e4ad4acefceacb4468"},
+    "bold": {"id":"dl_db3a02d284f093da34c2"},
+    "duotone": {"id":"dl_6434e3a965277e4fc2d6"},
+    "fill": {"id":"dl_be32875454553c07da50"},
+    "light": {"id":"dl_5582728ed49b565664c4"},
+    "thin": {"id":"dl_3f564b9133830a917fa4"}
+  }
+}

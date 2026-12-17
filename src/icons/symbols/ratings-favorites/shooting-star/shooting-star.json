@@ -1,0 +1,12 @@
+{
+  "tags": ["shooting", "star"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3e4bb597c6bf222f8902"},
+    "bold": {"id":"dl_78d02b362b0dac1abd1e"},
+    "duotone": {"id":"dl_0ff79772251ea5e5d9fe"},
+    "fill": {"id":"dl_337e781729e2e4686002"},
+    "light": {"id":"dl_fd44b049c2649732a9ed"},
+    "thin": {"id":"dl_4759f6afbe689b8bcf51"}
+  }
+}

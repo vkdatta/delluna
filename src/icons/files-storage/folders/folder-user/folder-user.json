@@ -1,0 +1,12 @@
+{
+  "tags": ["folder", "user"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c50614cb386f4174917c"},
+    "bold": {"id":"dl_57b3c2551c6449caa02c"},
+    "duotone": {"id":"dl_7cf191ca167e445eafff"},
+    "fill": {"id":"dl_eb0b5c44003c4c0a81cd"},
+    "light": {"id":"dl_3d72efae8bdd47a8a824"},
+    "thin": {"id":"dl_732cd8bd3d9b4659a24d"}
+  }
+}

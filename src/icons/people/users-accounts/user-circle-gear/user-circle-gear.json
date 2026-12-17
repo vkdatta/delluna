@@ -1,0 +1,12 @@
+{
+  "tags": ["user", "circle", "gear"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2f1114fb7aa6c2de057a"},
+    "bold": {"id":"dl_8f0013463545baaa85c2"},
+    "duotone": {"id":"dl_8b2573d630d322b998b3"},
+    "fill": {"id":"dl_8c2cef7e1a7cc348583e"},
+    "light": {"id":"dl_9d61e6aecda5cfed50cf"},
+    "thin": {"id":"dl_1f390d713a05bae00be8"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["hockey"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_388af074191147fcada0"},
+    "bold": {"id":"dl_e7ef5ec76a634dcf8b66"},
+    "duotone": {"id":"dl_c57716e875c5469388ac"},
+    "fill": {"id":"dl_c327420352a440e7ae89"},
+    "light": {"id":"dl_dae91a9031f24788a413"},
+    "thin": {"id":"dl_8e2c4454ff3c41cabc9a"}
+  }
+}

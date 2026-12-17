@@ -1,0 +1,12 @@
+{
+  "tags": ["thermometer", "cold"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f183acb1e2d0810f017b"},
+    "bold": {"id":"dl_a6b05203f231167e53b5"},
+    "duotone": {"id":"dl_b979ae679743511808cd"},
+    "fill": {"id":"dl_48620fe8d4590dd84dcf"},
+    "light": {"id":"dl_600e0a6108d4ee79aac7"},
+    "thin": {"id":"dl_72baa7bae60f053de05f"}
+  }
+}

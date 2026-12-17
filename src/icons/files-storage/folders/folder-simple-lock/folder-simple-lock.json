@@ -1,0 +1,12 @@
+{
+  "tags": ["folder", "simple", "lock"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2c9754e20c354f3bba95"},
+    "bold": {"id":"dl_9b4a205da42a450e9f3c"},
+    "duotone": {"id":"dl_87b61e0ce152487a85fd"},
+    "fill": {"id":"dl_f23787123dc742cdae05"},
+    "light": {"id":"dl_92677ee884e74cc98e4d"},
+    "thin": {"id":"dl_a2daf7beb08144b48c6a"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["calendar", "dots"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f5da4ba68b7d4e21b7f0"},
+    "bold": {"id":"dl_fdc9d08564e64410946e"},
+    "duotone": {"id":"dl_2b491caacc0f4e058959"},
+    "fill": {"id":"dl_1a561fcea7864a18b3e0"},
+    "light": {"id":"dl_7fd0233a125645dda89e"},
+    "thin": {"id":"dl_b360bc1a44cf4c2291f5"}
+  }
+}

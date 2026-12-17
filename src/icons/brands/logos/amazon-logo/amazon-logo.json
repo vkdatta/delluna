@@ -1,0 +1,12 @@
+{
+  "tags": ["amazon", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c3a71e06398e4daa876b"},
+    "bold": {"id":"dl_cd3d949dbc9044ae9266"},
+    "duotone": {"id":"dl_0f33dec1a2e04fca9926"},
+    "fill": {"id":"dl_11f04a49cfaf4215b900"},
+    "light": {"id":"dl_ea69d4c45d594439a4aa"},
+    "thin": {"id":"dl_b80442ffaa56423c986e"}
+  }
+}

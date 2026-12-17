@@ -1,0 +1,12 @@
+{
+  "tags": ["thermometer"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0e0dd991b2e502d0747e"},
+    "bold": {"id":"dl_e3e529214fbeb3d35973"},
+    "duotone": {"id":"dl_5616dbcf9fb2a767f57f"},
+    "fill": {"id":"dl_0375de68c24674a4a3d0"},
+    "light": {"id":"dl_ea87f2adc718db552df2"},
+    "thin": {"id":"dl_55ab179558175b980c25"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["map", "trifold"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e38b0291592c40dc977e"},
+    "bold": {"id":"dl_a1ea68bc309e4f5e8b53"},
+    "duotone": {"id":"dl_1c79f290001544d2ba5a"},
+    "fill": {"id":"dl_65884bab01fa431ab371"},
+    "light": {"id":"dl_dff66ee43c1b43c69909"},
+    "thin": {"id":"dl_946931f491804789875c"}
+  }
+}
