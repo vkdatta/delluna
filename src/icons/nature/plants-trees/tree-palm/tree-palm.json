@@ -2,11 +2,6 @@
   "tags": ["tree", "palm"],
   "categories": [],
   "styles": {
-    "normal": {"id":"dl_5232e0be5c7b4289ae21"},
-    "bold": {"id":"dl_f1355703dd74675bde14"},
-    "duotone": {"id":"dl_6b44f21e1f323a8d56f7"},
-    "fill": {"id":"dl_0473c05cad27c57cdb62"},
-    "light": {"id":"dl_79bebe76637309eb536a"},
-    "thin": {"id":"dl_47df6dab6c42236d733a"}
+    "normal": {"id":"dl_5232e0be5c7b4289ae21"}
   }
 }
