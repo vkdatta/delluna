@@ -2,6 +2,7 @@
   "tags": ["parking", "meter"],
   "categories": [],
   "styles": {
-    "normal": {"id":"dl_fa93366d66eb43288a8e"}
+    "normal": {"id":"dl_fa93366d66eb43288a8e"},
+    "fill": {"id":"dl_fb8fb8a3b4df660cdbff"}
   }
 }

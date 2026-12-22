@@ -2,6 +2,7 @@
   "tags": ["grid", "3x3"],
   "categories": [],
   "styles": {
-    "normal": {"id":"dl_602e1a5272a44fa4bddf"}
+    "normal": {"id":"dl_602e1a5272a44fa4bddf"},
+    "fill": {"id":"dl_ee02cd53678ea9cf4708"}
   }
 }
