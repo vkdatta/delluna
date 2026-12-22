@@ -571,8 +571,6 @@
 {"target":"fluid-med","sources":["fluid_med"]}
 {"target":"flutter-dash","sources":["flutter_dash"]}
 {"target":"folded-hands","sources":["folded_hands"]}
-{"target":"folder-copy","sources":["folder_copy"]}
-{"target":"folder-match","sources":["folder_match"]}
 {"target":"folder-zip","sources":["folder_zip"]}
 {"target":"follow-the-signs","sources":["follow_the_signs"]}
 {"target":"font-download","sources":["font_download"]}
