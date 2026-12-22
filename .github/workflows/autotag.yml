@@ -41,7 +41,7 @@ jobs:
 
           # Snapshot only what the CDN serves, using a separate temporary index
           export GIT_INDEX_FILE="$RUNNER_TEMP/slim-index"
-          git add -f dist registry/manifest.json registry/shards package.json README.md LICENSE THIRD_PARTY_NOTICES.md licenses
+          git add -f dist registry package.json README.md LICENSE THIRD_PARTY_NOTICES.md licenses
           tree=$(git write-tree)
 
           # Stop before publishing a tag that jsDelivr would reject
