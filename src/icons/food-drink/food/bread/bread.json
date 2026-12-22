@@ -1,0 +1,12 @@
+{
+  "tags": ["bread"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c78bf1aa4bf34886a6f0"},
+    "bold": {"id":"dl_f498f39ccf9044908875"},
+    "duotone": {"id":"dl_9e65262ec382429889ee"},
+    "fill": {"id":"dl_ec64ecb7e50c406db79f"},
+    "light": {"id":"dl_20e30b0510014a96ba80"},
+    "thin": {"id":"dl_f79c5b68902c45869403"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["armchair"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6f8722d5620a4af1b1b0"},
+    "bold": {"id":"dl_3892788a1fec40cda3c8"},
+    "duotone": {"id":"dl_8ca89da9bcde43978a0a"},
+    "fill": {"id":"dl_84f677ca8d844f339efa"},
+    "light": {"id":"dl_3c8d12dd7df6459984fc"},
+    "thin": {"id":"dl_cdb57910d98d47619504"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["avocado"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5877d1724af547c0a908"},
+    "bold": {"id":"dl_288fb05a8b654eacad69"},
+    "duotone": {"id":"dl_531199348831400e9c22"},
+    "fill": {"id":"dl_a8c5f3f8be9a4e81bd83"},
+    "light": {"id":"dl_97b43e7b4b984b85b4ab"},
+    "thin": {"id":"dl_5708255060284decb9b2"}
+  }
+}

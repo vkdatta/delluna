@@ -1,0 +1,12 @@
+{
+  "tags": ["github", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_898b857751fe4506ba61"},
+    "bold": {"id":"dl_387eb25d96c24bef98c5"},
+    "duotone": {"id":"dl_afde04b2b0b14a19a1d6"},
+    "fill": {"id":"dl_2438f7e4234e43ecb9f7"},
+    "light": {"id":"dl_4313b30a62f941a89524"},
+    "thin": {"id":"dl_e650e9268da64476ace0"}
+  }
+}

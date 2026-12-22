@@ -1,0 +1,12 @@
+{
+  "tags": ["windmill"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e7e9e57efb8c54fc743b"},
+    "bold": {"id":"dl_5d97deced467f853b37c"},
+    "duotone": {"id":"dl_99300d88a27743769d2a"},
+    "fill": {"id":"dl_9f6b924a420f1ef3eb81"},
+    "light": {"id":"dl_c95949e1f7b2c2e1abb4"},
+    "thin": {"id":"dl_a817475e7c20c25f59d6"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["arrow", "fat", "line", "left"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b014db38c77c49ccbc0d"},
+    "bold": {"id":"dl_46247ad4da5545c6b97b"},
+    "duotone": {"id":"dl_33ceefbacd004d0e992c"},
+    "fill": {"id":"dl_eded1dd8d06c4ad492c4"},
+    "light": {"id":"dl_4bd1c9ad52f943eea14f"},
+    "thin": {"id":"dl_34d756bcebb1403c8c52"}
+  }
+}

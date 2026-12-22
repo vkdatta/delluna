@@ -1,0 +1,12 @@
+{
+  "tags": ["car", "battery"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d81d6c5012cc462a9ada"},
+    "bold": {"id":"dl_3c6fee3d6e11445bb382"},
+    "duotone": {"id":"dl_23aeb68bf01849f2acd4"},
+    "fill": {"id":"dl_1a26d7bcab4540039a8f"},
+    "light": {"id":"dl_ccbc1fa27363494388d4"},
+    "thin": {"id":"dl_3da5ed4471fd4c4a9c25"}
+  }
+}

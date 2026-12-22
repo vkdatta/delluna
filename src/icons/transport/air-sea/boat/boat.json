@@ -1,0 +1,12 @@
+{
+  "tags": ["boat"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ad041c50ab184922be04"},
+    "bold": {"id":"dl_a3c59d004690494bb991"},
+    "duotone": {"id":"dl_b3dc094813b3487b8ec0"},
+    "fill": {"id":"dl_788e8f36c9b94069b3ee"},
+    "light": {"id":"dl_f00e9f46c05a48faa297"},
+    "thin": {"id":"dl_b024fc8772ae4550a1cb"}
+  }
+}

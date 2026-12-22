@@ -1,0 +1,12 @@
+{
+  "tags": ["dice", "three"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f97ecc84457c4fa992ba"},
+    "bold": {"id":"dl_95868066f92c46dbac8d"},
+    "duotone": {"id":"dl_4eb75f447f1b46529531"},
+    "fill": {"id":"dl_607f3a56a87042139727"},
+    "light": {"id":"dl_954cbb96891a4887beb2"},
+    "thin": {"id":"dl_eaf1671958394a9c963c"}
+  }
+}

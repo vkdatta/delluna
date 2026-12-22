@@ -1,0 +1,12 @@
+{
+  "tags": ["flower"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d4a8461950ae46fc8235"},
+    "bold": {"id":"dl_8456c9e83c934cdd9361"},
+    "duotone": {"id":"dl_43079dfa63e34195bb38"},
+    "fill": {"id":"dl_c42d57bac35d4b44b62c"},
+    "light": {"id":"dl_56bc355e1bbd4b5aa5be"},
+    "thin": {"id":"dl_4fffc55b1260490d9e14"}
+  }
+}

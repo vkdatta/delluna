@@ -1,0 +1,12 @@
+{
+  "tags": ["bookmark"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9e4d90ac12bf4749a1f5"},
+    "bold": {"id":"dl_47519137c3354f3ca618"},
+    "duotone": {"id":"dl_f919adc4cabd4a50a739"},
+    "fill": {"id":"dl_af02f93864cc4f17bb46"},
+    "light": {"id":"dl_3336e74aff834c2ebb0f"},
+    "thin": {"id":"dl_30e737dba49c4dff8c49"}
+  }
+}

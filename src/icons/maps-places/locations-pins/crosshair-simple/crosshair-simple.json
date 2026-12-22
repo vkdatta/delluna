@@ -1,0 +1,12 @@
+{
+  "tags": ["crosshair", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a0fff58075ca499b8b6f"},
+    "bold": {"id":"dl_876cee174b30407a89da"},
+    "duotone": {"id":"dl_a05848b487bb41198b27"},
+    "fill": {"id":"dl_6c5da3710c184d37907a"},
+    "light": {"id":"dl_e95cc02a513246419423"},
+    "thin": {"id":"dl_1c300da458134976a669"}
+  }
+}

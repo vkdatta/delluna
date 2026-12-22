@@ -1,0 +1,12 @@
+{
+  "tags": ["fire", "extinguisher"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c95e9a284731469a8870"},
+    "bold": {"id":"dl_632caf699e134577b6be"},
+    "duotone": {"id":"dl_4773996ea6dd49fe923c"},
+    "fill": {"id":"dl_4515b7b2bfcb40a3adce"},
+    "light": {"id":"dl_14c6af4fb71d4398b7a8"},
+    "thin": {"id":"dl_2cbf23acc5f04c049da0"}
+  }
+}

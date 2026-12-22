@@ -1,0 +1,12 @@
+{
+  "tags": ["compass", "tool"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_cb1218a44d3e46319dab"},
+    "bold": {"id":"dl_3bc5ac9cb51945c79c52"},
+    "duotone": {"id":"dl_3d8852d59ed74f42a65d"},
+    "fill": {"id":"dl_f14725cba0b34de5929b"},
+    "light": {"id":"dl_1fae5c2d59c347b69515"},
+    "thin": {"id":"dl_173cac8b07c34aa0a0e8"}
+  }
+}

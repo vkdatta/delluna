@@ -1,0 +1,12 @@
+{
+  "tags": ["gear"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2a0043b2536d44d9af1d"},
+    "bold": {"id":"dl_98e688caa6204bb2a269"},
+    "duotone": {"id":"dl_c756f081e6324669b219"},
+    "fill": {"id":"dl_718169e70b1b44ca8804"},
+    "light": {"id":"dl_b474020b68734c1ca7e3"},
+    "thin": {"id":"dl_2d948715bf3a42889db2"}
+  }
+}

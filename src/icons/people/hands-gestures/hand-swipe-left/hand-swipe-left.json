@@ -1,0 +1,12 @@
+{
+  "tags": ["hand", "swipe", "left"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d85476c18f79407bbbbe"},
+    "bold": {"id":"dl_3b06ce08f0fc47e0add3"},
+    "duotone": {"id":"dl_22db35def796445ca984"},
+    "fill": {"id":"dl_2a5b6e090883459e9c05"},
+    "light": {"id":"dl_7459e3af74c645379bf3"},
+    "thin": {"id":"dl_9b84a105037e43128bf5"}
+  }
+}

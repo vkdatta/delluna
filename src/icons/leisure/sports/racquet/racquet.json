@@ -1,0 +1,12 @@
+{
+  "tags": ["racquet"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f1620339e6d649e383ba"},
+    "bold": {"id":"dl_e2598e36a5ee483c9053"},
+    "duotone": {"id":"dl_87bbb94eefc847e49add"},
+    "fill": {"id":"dl_48d8469dc3ce471a9610"},
+    "light": {"id":"dl_07e36bd858de4ff79346"},
+    "thin": {"id":"dl_29edecd31ddc46758df2"}
+  }
+}

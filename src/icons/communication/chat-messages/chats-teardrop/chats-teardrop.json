@@ -1,0 +1,12 @@
+{
+  "tags": ["chats", "teardrop"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dde892b7d8e843ada4ae"},
+    "bold": {"id":"dl_2e83d42b8f554575afa4"},
+    "duotone": {"id":"dl_0cd0651b6d5b4500941e"},
+    "fill": {"id":"dl_e1612859c0a94c45a95a"},
+    "light": {"id":"dl_01ec7826881f4081a257"},
+    "thin": {"id":"dl_52b83839d25d426aba74"}
+  }
+}

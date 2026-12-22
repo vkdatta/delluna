@@ -1,0 +1,12 @@
+{
+  "tags": ["popcorn"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e8b767419b16409091b9"},
+    "bold": {"id":"dl_b4be4fae1fa748a18577"},
+    "duotone": {"id":"dl_69eda44fe86c4a7dbb43"},
+    "fill": {"id":"dl_9742603734874b2aa762"},
+    "light": {"id":"dl_05a709885b064d39a2c1"},
+    "thin": {"id":"dl_e451a215034e4e79a884"}
+  }
+}

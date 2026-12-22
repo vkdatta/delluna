@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "western", "sagittarius"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_312f89347c7644819dcf"},
+    "bold": {"id":"dl_4888bc32ce6c47e6a66e"},
+    "duotone": {"id":"dl_089df50e473445bb85e8"},
+    "fill": {"id":"dl_222acae9a50146048962"},
+    "light": {"id":"dl_28e6239b83704bbf9c5d"},
+    "thin": {"id":"dl_e2d1ff1fbd794f719910"}
+  }
+}

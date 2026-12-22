@@ -1,0 +1,12 @@
+{
+  "tags": ["git", "commit"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_17be6ce7e0b146a0ae1c"},
+    "bold": {"id":"dl_a1a4442c733648ff976d"},
+    "duotone": {"id":"dl_993706cd275d498d90b2"},
+    "fill": {"id":"dl_2b3af789c1b54430bbd1"},
+    "light": {"id":"dl_ad5e2f6f9ce64dcda94e"},
+    "thin": {"id":"dl_2ed45765c1414acb9191"}
+  }
+}

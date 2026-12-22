@@ -1,0 +1,12 @@
+{
+  "tags": ["cell", "signal", "x"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ec86504ea4a046e7941d"},
+    "bold": {"id":"dl_cebd5ed84c444a25813e"},
+    "duotone": {"id":"dl_0cd69ea5eeb54be880b4"},
+    "fill": {"id":"dl_2a624254ec794b5c83fb"},
+    "light": {"id":"dl_1db744bcf75243c88009"},
+    "thin": {"id":"dl_789c35baea1f47978471"}
+  }
+}

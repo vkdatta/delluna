@@ -1,0 +1,12 @@
+{
+  "tags": ["hard", "hat"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_65fb64b3eb7e4f728857"},
+    "bold": {"id":"dl_caf0746868ea400dadfc"},
+    "duotone": {"id":"dl_700bd29af3a74c658ab3"},
+    "fill": {"id":"dl_3f164166f73542caa996"},
+    "light": {"id":"dl_f4d17bc7035e4a1f80a8"},
+    "thin": {"id":"dl_e213fccc568a416c829f"}
+  }
+}

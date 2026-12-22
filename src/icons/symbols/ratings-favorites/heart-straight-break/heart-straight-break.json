@@ -1,0 +1,12 @@
+{
+  "tags": ["heart", "straight", "break"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_97d0fd2b24174c0f99b3"},
+    "bold": {"id":"dl_e062ddaf380341d6aa8d"},
+    "duotone": {"id":"dl_d81f23baa5c5452ab081"},
+    "fill": {"id":"dl_f7e4ec0bedde425387b2"},
+    "light": {"id":"dl_b2b51941701d4197b099"},
+    "thin": {"id":"dl_a55935ab37844341a6f1"}
+  }
+}

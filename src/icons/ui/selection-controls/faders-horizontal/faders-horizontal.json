@@ -1,0 +1,12 @@
+{
+  "tags": ["faders", "horizontal"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e2ae4edb65e54c07baa0"},
+    "bold": {"id":"dl_ab3d6953b92a4d459f8d"},
+    "duotone": {"id":"dl_55c5e00e1ed9458f8868"},
+    "fill": {"id":"dl_643f949c0e2e49e68671"},
+    "light": {"id":"dl_c8492a4c1b634c2191d2"},
+    "thin": {"id":"dl_dbb29531bd5943f08fa6"}
+  }
+}

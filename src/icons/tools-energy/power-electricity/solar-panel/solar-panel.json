@@ -1,0 +1,12 @@
+{
+  "tags": ["solar", "panel"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_302918132c99573d1fa5"},
+    "bold": {"id":"dl_7555a4a251aa24b372ac"},
+    "duotone": {"id":"dl_2a08bb797b9a0a266eb3"},
+    "fill": {"id":"dl_890cf95791690f61b772"},
+    "light": {"id":"dl_23b4e8ff60597bd64b4b"},
+    "thin": {"id":"dl_7170bd4a717d308eff8c"}
+  }
+}

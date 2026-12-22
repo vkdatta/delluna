@@ -1,0 +1,12 @@
+{
+  "tags": ["siren"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d8c2b6ae8b60ff59c45c"},
+    "bold": {"id":"dl_ee2b421d744de6c3646f"},
+    "duotone": {"id":"dl_2ad4eb27f57f43cf41a5"},
+    "fill": {"id":"dl_292a6f36d2e75f10b867"},
+    "light": {"id":"dl_2b3babc8cc7af643e8df"},
+    "thin": {"id":"dl_a573610ee92bd84ff3ae"}
+  }
+}

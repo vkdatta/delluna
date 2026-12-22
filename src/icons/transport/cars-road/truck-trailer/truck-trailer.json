@@ -1,0 +1,12 @@
+{
+  "tags": ["truck", "trailer"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_cf6d0298c8c0f28003d9"},
+    "bold": {"id":"dl_9d178220b880f70ddc2a"},
+    "duotone": {"id":"dl_4a774c9f53c203f40ffa"},
+    "fill": {"id":"dl_bb6629956a5467cba963"},
+    "light": {"id":"dl_ac558a8dbfc80c6877e6"},
+    "thin": {"id":"dl_b5610ee4a8bb91dbf1aa"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["cell", "tower"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dba7d3ebad504c6b970e"},
+    "bold": {"id":"dl_f3f22a8c2bc643488e8e"},
+    "duotone": {"id":"dl_de4a287bc9034807af25"},
+    "fill": {"id":"dl_8b5a8c6b9b104d948ac4"},
+    "light": {"id":"dl_b819ae99c7294b9c90ec"},
+    "thin": {"id":"dl_ab59841681fe425db5ae"}
+  }
+}

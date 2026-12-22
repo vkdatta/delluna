@@ -1,0 +1,12 @@
+{
+  "tags": ["wind"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c283c1118a2645a5be75"},
+    "bold": {"id":"dl_7c9b9299adebf4a27a88"},
+    "duotone": {"id":"dl_6ed2a1ee96aa819340bc"},
+    "fill": {"id":"dl_2cd7ccb146e7697e04fd"},
+    "light": {"id":"dl_566185bfdb4108891144"},
+    "thin": {"id":"dl_35412855423cc095a195"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["headlights"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8db3ffee892b49bda48a"},
+    "bold": {"id":"dl_bfa1f1a520ac4f69ba8d"},
+    "duotone": {"id":"dl_937ebb86d34c4bcfbcc8"},
+    "fill": {"id":"dl_a99c87486a3a4afcbd07"},
+    "light": {"id":"dl_843c1a271533451fa3f9"},
+    "thin": {"id":"dl_458222106c194befb7d5"}
+  }
+}

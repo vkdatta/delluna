@@ -1,0 +1,12 @@
+{
+  "tags": ["hand", "heart"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_311e22ce355848f48e98"},
+    "bold": {"id":"dl_640f127094c54f1b8705"},
+    "duotone": {"id":"dl_a534e690e07b477fb192"},
+    "fill": {"id":"dl_1d57033205214a3896d1"},
+    "light": {"id":"dl_0315de405f7842029873"},
+    "thin": {"id":"dl_f337eb0b936140edace5"}
+  }
+}

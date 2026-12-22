@@ -1,0 +1,12 @@
+{
+  "tags": ["park"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_70d49a6fbd6b4461a13c"},
+    "bold": {"id":"dl_121f97cecf4446fc8e58"},
+    "duotone": {"id":"dl_8ddafb2ddc9444eead1c"},
+    "fill": {"id":"dl_cbb81df81e684eeba3fa"},
+    "light": {"id":"dl_d7375ba0e2f6450cb4c9"},
+    "thin": {"id":"dl_4cf5525c8dde42b9be45"}
+  }
+}

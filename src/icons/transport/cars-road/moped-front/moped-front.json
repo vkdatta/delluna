@@ -1,0 +1,12 @@
+{
+  "tags": ["moped", "front"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_42761abc653a4261acb6"},
+    "bold": {"id":"dl_79745c8da8af45f6895f"},
+    "duotone": {"id":"dl_3442653704b949a78627"},
+    "fill": {"id":"dl_3af1d676029644329c33"},
+    "light": {"id":"dl_ce66b4a736e645959760"},
+    "thin": {"id":"dl_d63eed15e156498ea844"}
+  }
+}

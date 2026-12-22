@@ -1,0 +1,12 @@
+{
+  "tags": ["boxing", "glove"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dbdbaef1d86e4637845b"},
+    "bold": {"id":"dl_33f059911e5c4d02b821"},
+    "duotone": {"id":"dl_e3e10d64a9394783992c"},
+    "fill": {"id":"dl_1142d1c6c3f54734a06b"},
+    "light": {"id":"dl_6ff8d1ec1ee545858953"},
+    "thin": {"id":"dl_28bfe064fe4b44648c69"}
+  }
+}

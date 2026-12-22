@@ -1,0 +1,12 @@
+{
+  "tags": ["vector", "two"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_59972f9d0e8cf07351b2"},
+    "bold": {"id":"dl_c4ab644830d5843a1a85"},
+    "duotone": {"id":"dl_1dd7b8cdb253a742f671"},
+    "fill": {"id":"dl_36a53bf830da5a7c6a1f"},
+    "light": {"id":"dl_a7184cca5439261cf81e"},
+    "thin": {"id":"dl_f7583fb14ade7bcabaf2"}
+  }
+}

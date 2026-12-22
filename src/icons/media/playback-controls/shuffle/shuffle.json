@@ -1,0 +1,12 @@
+{
+  "tags": ["shuffle"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1d5e4a99a6084bb086e9"},
+    "bold": {"id":"dl_90a4c077dbeeac91d522"},
+    "duotone": {"id":"dl_4c2da04df31a5993a29f"},
+    "fill": {"id":"dl_06c318d999b7454aab96"},
+    "light": {"id":"dl_e30c47e72015b1f9ca90"},
+    "thin": {"id":"dl_43eed819facd291df090"}
+  }
+}

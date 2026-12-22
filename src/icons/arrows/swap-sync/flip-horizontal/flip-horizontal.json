@@ -1,0 +1,12 @@
+{
+  "tags": ["flip", "horizontal"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_76882969591e49cfb450"},
+    "bold": {"id":"dl_c2ef463f4fb440e49d9a"},
+    "duotone": {"id":"dl_f0f188216abf4c9d99d6"},
+    "fill": {"id":"dl_8079800abe014e3885c8"},
+    "light": {"id":"dl_354841ecb28347839717"},
+    "thin": {"id":"dl_a11e61dbfc7447829163"}
+  }
+}

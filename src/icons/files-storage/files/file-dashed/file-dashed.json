@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "dashed"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4ec3306f2bf145f59584"},
+    "bold": {"id":"dl_7e97c989a3e649db9d51"},
+    "duotone": {"id":"dl_8147ff17fd2a4bbc8d17"},
+    "fill": {"id":"dl_952aa2d89d714442a474"},
+    "light": {"id":"dl_e4c1bf731cd14b3ebd9b"},
+    "thin": {"id":"dl_69175d763e9a46a69945"}
+  }
+}

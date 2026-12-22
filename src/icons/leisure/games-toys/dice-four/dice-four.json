@@ -1,0 +1,12 @@
+{
+  "tags": ["dice", "four"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5506344accf64968b505"},
+    "bold": {"id":"dl_699e112982bc407ab0d4"},
+    "duotone": {"id":"dl_332d53a0a4274f398ae7"},
+    "fill": {"id":"dl_c802c9cffa374e149cc2"},
+    "light": {"id":"dl_ce89acfdde9c4f9891b3"},
+    "thin": {"id":"dl_db1ec6774b2b4b169564"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["panorama"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1d3021917af442cd85af"},
+    "bold": {"id":"dl_108f6512875248e58401"},
+    "duotone": {"id":"dl_a2bfc6cef5bb4ea09fa3"},
+    "fill": {"id":"dl_8f4984984f4941eab545"},
+    "light": {"id":"dl_026b8d7d8ce6409c9b0c"},
+    "thin": {"id":"dl_7b0bcf13f54f43d6aa68"}
+  }
+}

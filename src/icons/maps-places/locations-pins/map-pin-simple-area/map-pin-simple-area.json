@@ -1,0 +1,12 @@
+{
+  "tags": ["map", "pin", "simple", "area"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_fb22d637114c4eb89a54"},
+    "bold": {"id":"dl_5eab8dceda234122967d"},
+    "duotone": {"id":"dl_6322e26a351c4028ba32"},
+    "fill": {"id":"dl_f68fa264bb794a0e9fc0"},
+    "light": {"id":"dl_aae78cc342e748359170"},
+    "thin": {"id":"dl_d3f0f84fe09547cdb9a7"}
+  }
+}

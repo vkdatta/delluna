@@ -1,0 +1,12 @@
+{
+  "tags": ["spotify", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_14c9a364787e3ac337f4"},
+    "bold": {"id":"dl_314699fdc84984784b00"},
+    "duotone": {"id":"dl_eee3f8e1ad28c531dff2"},
+    "fill": {"id":"dl_665d419febc62e9c8616"},
+    "light": {"id":"dl_6ed52b3d363fab597d1a"},
+    "thin": {"id":"dl_4218d50e34da9db2bdfa"}
+  }
+}

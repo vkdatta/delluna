@@ -1,0 +1,12 @@
+{
+  "tags": ["train", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_230f0ecd1e0830f960d3"},
+    "bold": {"id":"dl_56e7ed0390fc35823df0"},
+    "duotone": {"id":"dl_8fa16a929b84c58f4d00"},
+    "fill": {"id":"dl_4d59f36b1f2d4f044aab"},
+    "light": {"id":"dl_b36280f999fc9320621c"},
+    "thin": {"id":"dl_4ec3b1ed69492fb6f7d6"}
+  }
+}

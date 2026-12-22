@@ -1,0 +1,12 @@
+{
+  "tags": ["picnic", "table"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_0c15448ee0374d248d35"},
+    "bold": {"id":"dl_08c9f2460a074b688630"},
+    "duotone": {"id":"dl_a262535457f144ca93d7"},
+    "fill": {"id":"dl_f0ed82f0a9234cd78bbc"},
+    "light": {"id":"dl_b405a0a3983545ec8735"},
+    "thin": {"id":"dl_4088dfffa508402eb743"}
+  }
+}

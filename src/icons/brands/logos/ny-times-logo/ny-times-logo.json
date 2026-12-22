@@ -1,0 +1,12 @@
+{
+  "tags": ["ny", "times", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4a1bedfbbfa54654b67b"},
+    "bold": {"id":"dl_ca51b73672254f67b6ee"},
+    "duotone": {"id":"dl_69176c759ff7439786c3"},
+    "fill": {"id":"dl_d5212f533e214e069c9e"},
+    "light": {"id":"dl_8062930d98d64208a235"},
+    "thin": {"id":"dl_90f39f5cca2d4d0d8bea"}
+  }
+}

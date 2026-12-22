@@ -1,0 +1,12 @@
+{
+  "tags": ["pipe", "wrench"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_028b83f0a2404f8fbe96"},
+    "bold": {"id":"dl_57d19e15885f41a09dc8"},
+    "duotone": {"id":"dl_8fb096ea249442f1a34c"},
+    "fill": {"id":"dl_435e3264832f4fa08e1d"},
+    "light": {"id":"dl_44b157fe813b4d8c9290"},
+    "thin": {"id":"dl_4e0e81eb13984d3384b5"}
+  }
+}

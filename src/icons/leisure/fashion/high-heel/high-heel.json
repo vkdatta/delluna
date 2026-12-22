@@ -1,0 +1,12 @@
+{
+  "tags": ["high", "heel"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_98f9bbc7f5414283b56b"},
+    "bold": {"id":"dl_5972db37eaf8428ea5f7"},
+    "duotone": {"id":"dl_c00d04f2ab0f4630893e"},
+    "fill": {"id":"dl_0f994b5a9f044c498bc3"},
+    "light": {"id":"dl_a5452f4fc3594303a534"},
+    "thin": {"id":"dl_e6a36290987c4fbb9b20"}
+  }
+}
