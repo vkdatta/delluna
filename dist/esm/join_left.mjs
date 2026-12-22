@@ -1,6 +1,2 @@
-export const name="join_left";
-export const id="dl_69462d0506fc7d98f0c5";
-export const url=new URL("../icons/math/functions-calculus/join_left/join_left.svg?v=28b33a0ac828c106c28b72f1529ebf7e8a92707367bddfa6c1d2a2e2bdd12ee3",import.meta.url).href;
-export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
-const icon={name,id,url,svg};
-export default icon;
+export * from "./join-left.mjs";
+export { default } from "./join-left.mjs";

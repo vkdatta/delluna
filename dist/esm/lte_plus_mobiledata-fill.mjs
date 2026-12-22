@@ -1,6 +1,2 @@
-export const name="lte_plus_mobiledata-fill";
-export const id="dl_6c1e7467bfed5ec2c28d";
-export const url=new URL("../icons/mobile/cellular-signal/lte_plus_mobiledata/lte_plus_mobiledata-fill.svg?v=e6aac16cb499a355dc2467921474e73ab4c67e291a74ce8f0904adc7333065c9",import.meta.url).href;
-export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
-const icon={name,id,url,svg};
-export default icon;
+export * from "./lte-plus-mobiledata-fill.mjs";
+export { default } from "./lte-plus-mobiledata-fill.mjs";

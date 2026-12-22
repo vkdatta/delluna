@@ -1,6 +1,2 @@
-export const name="gamepad_circle_right-fill";
-export const id="dl_bacc79a297b8303ac11e";
-export const url=new URL("../icons/leisure/games-toys/gamepad_circle_right/gamepad_circle_right-fill.svg?v=35975792c884f3655802ea5dcc1bd7e2076f87aad0a7b9dccb82d69e206c8404",import.meta.url).href;
-export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
-const icon={name,id,url,svg};
-export default icon;
+export * from "./gamepad-circle-right-fill.mjs";
+export { default } from "./gamepad-circle-right-fill.mjs";

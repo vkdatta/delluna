@@ -1,6 +1,2 @@
-export const name="nest_cam_floodlight-fill";
-export const id="dl_529f479310ad0a5c5130";
-export const url=new URL("../icons/smart-home/nest-devices/nest_cam_floodlight/nest_cam_floodlight-fill.svg?v=0339274edda787635a68eeb822f419cfba607d8f81bef8d5d16127478a9463e4",import.meta.url).href;
-export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
-const icon={name,id,url,svg};
-export default icon;
+export * from "./nest-cam-floodlight-fill.mjs";
+export { default } from "./nest-cam-floodlight-fill.mjs";

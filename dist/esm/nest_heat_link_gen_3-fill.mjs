@@ -1,6 +1,2 @@
-export const name="nest_heat_link_gen_3-fill";
-export const id="dl_5b8d96f541a486ddbbc7";
-export const url=new URL("../icons/smart-home/nest-devices/nest_heat_link_gen_3/nest_heat_link_gen_3-fill.svg?v=054e208b9b91ad7dff1164150fb1ef85a6a5f4111b660e2b3005766f5469a2ad",import.meta.url).href;
-export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
-const icon={name,id,url,svg};
-export default icon;
+export * from "./nest-heat-link-gen-3-fill.mjs";
+export { default } from "./nest-heat-link-gen-3-fill.mjs";
