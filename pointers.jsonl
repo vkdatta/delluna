@@ -247,6 +247,7 @@
 {"target":"cards-star","sources":["cards_star"]}
 {"target":"carry-on-bag","sources":["carry_on_bag"]}
 {"target":"cell-merge","sources":["cell_merge"]}
+{"target":"cell-tower","sources":["cell_tower"]}
 {"target":"center-focus-strong","sources":["center_focus_strong"]}
 {"target":"center-focus-weak","sources":["center_focus_weak"]}
 {"target":"chair-counter","sources":["chair_counter"]}
@@ -262,6 +263,8 @@
 {"target":"chess-pawn","sources":["chess_pawn"]}
 {"target":"chess-queen","sources":["chess_queen"]}
 {"target":"chess-rook","sources":["chess_rook"]}
+{"target":"chevron-left","sources":["chevron_left"]}
+{"target":"chevron-right","sources":["chevron_right"]}
 {"target":"child-care","sources":["child_care"]}
 {"target":"child-friendly","sources":["child_friendly"]}
 {"target":"child-hat","sources":["child_hat"]}
@@ -425,6 +428,8 @@
 {"target":"done-all","sources":["done_all"]}
 {"target":"donut-large","sources":["donut_large"]}
 {"target":"donut-small","sources":["donut_small"]}
+{"target":"door-open-2","sources":["door_open"]}
+{"target":"door-open-fill-2","sources":["door_open-fill"]}
 {"target":"door-sensor","sources":["door_sensor"]}
 {"target":"door-sliding","sources":["door_sliding"]}
 {"target":"doorbell-3p","sources":["doorbell_3p"]}
@@ -1185,6 +1190,7 @@
 {"target":"oven-gen","sources":["oven_gen"]}
 {"target":"overview-key","sources":["overview_key"]}
 {"target":"oxygen-saturation","sources":["oxygen_saturation"]}
+{"target":"package-2","sources":["package_2"]}
 {"target":"package-2-fill","sources":["package_2-fill"]}
 {"target":"page-footer","sources":["page_footer"]}
 {"target":"page-header","sources":["page_header"]}
@@ -1198,12 +1204,16 @@
 {"target":"panorama-vertical","sources":["panorama_vertical"]}
 {"target":"panorama-wide-angle","sources":["panorama_wide_angle"]}
 {"target":"parent-child-dining","sources":["parent_child_dining"]}
+{"target":"parking-meter","sources":["parking_meter"]}
 {"target":"parking-meter-fill","sources":["parking_meter-fill"]}
 {"target":"parking-sign","sources":["parking_sign"]}
 {"target":"parking-valet","sources":["parking_valet"]}
 {"target":"partly-cloudy-day","sources":["partly_cloudy_day"]}
 {"target":"partly-cloudy-night","sources":["partly_cloudy_night"]}
+{"target":"picture-in-picture","sources":["picture_in_picture"]}
+{"target":"poker-chip","sources":["poker_chip"]}
 {"target":"rainy-light","sources":["rainy_light"]}
+{"target":"screen-share","sources":["screen_share"]}
 {"target":"weather-snowy-fill","sources":["weather_snowy-fill"]}
 {"target":"web-asset","sources":["web_asset"]}
 {"target":"web-stories","sources":["web_stories"]}
