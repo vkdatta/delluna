@@ -15,7 +15,6 @@
 {"target":"align-horizontal-left","sources":["align_horizontal_left"]}
 {"target":"all-inbox","sources":["all_inbox"]}
 {"target":"all-inclusive","sources":["all_inclusive"]}
-{"target":"all-match","sources":["all_match"]}
 {"target":"all-out","sources":["all_out"]}
 {"target":"alt-route","sources":["alt_route"]}
 {"target":"alternate-email","sources":["alternate_email"]}
