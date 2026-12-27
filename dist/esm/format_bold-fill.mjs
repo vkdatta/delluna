@@ -1,2 +1,2 @@
-export * from "./format-bold-fill.mjs";
-export { default } from "./format-bold-fill.mjs";
+export * from "./format-bold.mjs";
+export { default } from "./format-bold.mjs";
