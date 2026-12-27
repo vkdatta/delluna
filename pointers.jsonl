@@ -1,7 +1,4 @@
 {"target":"ac-unit","sources":["ac_unit"]}
-{"target":"account-balance","sources":["account_balance"]}
-{"target":"account-balance-wallet","sources":["account_balance_wallet"]}
-{"target":"account-tree","sources":["account_tree"]}
 {"target":"adf-scanner","sources":["adf_scanner"]}
 {"target":"air-freshener","sources":["air_freshener"]}
 {"target":"air-purifier","sources":["air_purifier"]}
