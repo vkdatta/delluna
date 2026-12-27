@@ -7,7 +7,6 @@
 {"target":"airline-seat-legroom-extra","sources":["airline_seat_legroom_extra"]}
 {"target":"airline-seat-legroom-normal","sources":["airline_seat_legroom_normal"]}
 {"target":"airline-seat-legroom-reduced","sources":["airline_seat_legroom_reduced"]}
-{"target":"airline-stops","sources":["airline_stops"]}
 {"target":"align-horizontal-left","sources":["align_horizontal_left"]}
 {"target":"all-inbox","sources":["all_inbox"]}
 {"target":"all-inclusive","sources":["all_inclusive"]}
@@ -714,6 +713,7 @@
 {"target":"layers-alt","sources":["layers_alt"]}
 {"target":"leak-add","sources":["leak_add"]}
 {"target":"leak-remove","sources":["leak_remove"]}
+{"target":"leap","sources":["airline-stops-fill"]}
 {"target":"left-panel-close","sources":["left_panel_close"]}
 {"target":"left-panel-open","sources":["left_panel_open"]}
 {"target":"legend-toggle","sources":["legend_toggle"]}
