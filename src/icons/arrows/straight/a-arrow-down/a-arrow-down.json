@@ -2,6 +2,11 @@
   "tags": ["a", "arrow", "down"],
   "categories": [],
   "styles": {
-    "normal": {"id":"dl_99e16fe3de054ba595f1"}
+    "normal": {"id":"dl_99e16fe3de054ba595f1"},
+    "bold": {"id":"dl_5bc55eeac53b4220a5a4"},
+    "duotone": {"id":"dl_b2d39ef077bc4124beed"},
+    "fill": {"id":"dl_ccab5ffd92ee4bc08126"},
+    "light": {"id":"dl_c38b7c9b783549eca664"},
+    "thin": {"id":"dl_34a69eb866be480c83c4"}
   }
 }

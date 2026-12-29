@@ -2,6 +2,11 @@
   "tags": ["ac", "unit"],
   "categories": [],
   "styles": {
-    "fill": {"id":"dl_68abb972151e5c1639c2"}
+    "normal": {"id":"dl_42604bb3d6774922b371"},
+    "bold": {"id":"dl_1fc307770dd243d4afd6"},
+    "duotone": {"id":"dl_5e8c601f5a5f41d89f31"},
+    "fill": {"id":"dl_68abb972151e5c1639c2"},
+    "light": {"id":"dl_befc8afe2171476484a8"},
+    "thin": {"id":"dl_869e7c82a87d407e8a9f"}
   }
 }
