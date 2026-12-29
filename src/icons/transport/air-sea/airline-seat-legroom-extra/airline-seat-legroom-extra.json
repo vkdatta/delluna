@@ -2,6 +2,11 @@
   "tags": ["airline", "seat", "legroom", "extra"],
   "categories": [],
   "styles": {
-    "fill": {"id":"dl_2ea5eef4dd60f37bde04"}
+    "normal": {"id":"dl_ddd62df6d0ad4af2b3e7"},
+    "bold": {"id":"dl_d858e2c1bbc849df8334"},
+    "duotone": {"id":"dl_9c25bf631e594fa7a59c"},
+    "fill": {"id":"dl_2ea5eef4dd60f37bde04"},
+    "light": {"id":"dl_ceeced36ae0f44e580d3"},
+    "thin": {"id":"dl_3431dafc89bf4e4abe4e"}
   }
 }
