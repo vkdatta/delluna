@@ -33,16 +33,12 @@
 {"target":"arrow-or-edge","sources":["arrow_or_edge"]}
 {"target":"arrow-outward","sources":["arrow_outward"]}
 {"target":"arrow-range","sources":["arrow_range"]}
-{"target":"arrow-shape-up-stack","sources":["arrow_shape_up_stack"]}
-{"target":"arrow-shape-up-stack-2","sources":["arrow_shape_up_stack_2"]}
 {"target":"arrow-split","sources":["arrow_split"]}
 {"target":"arrow-stem","sources":["arrow_stem"]}
 {"target":"arrow-upload-progress","sources":["arrow_upload_progress"]}
 {"target":"arrow-upload-ready","sources":["arrow_upload_ready"]}
 {"target":"arrow-warm-up","sources":["arrow_warm_up"]}
 {"target":"arrows-input","sources":["arrows_input"]}
-{"target":"arrows-more-down","sources":["arrows_more_down"]}
-{"target":"arrows-more-up","sources":["arrows_more_up"]}
 {"target":"arrows-output","sources":["arrows_output"]}
 {"target":"arrows-outward","sources":["arrows_outward"]}
 {"target":"aspect-ratio","sources":["aspect_ratio"]}
@@ -382,10 +378,6 @@
 {"target":"event-list","sources":["event_list"]}
 {"target":"event-seat","sources":["event_seat"]}
 {"target":"exit-to-app","sources":["exit_to_app"]}
-{"target":"expand-all","sources":["expand_all"]}
-{"target":"expand-content","sources":["expand_content"]}
-{"target":"expand-less","sources":["expand_less"]}
-{"target":"expand-more","sources":["expand_more"]}
 {"target":"expand-stack","sources":["expand_stack"]}
 {"target":"expansion-panels","sources":["expansion_panels"]}
 {"target":"eyeglasses-2","sources":["eyeglasses_2"]}
@@ -428,7 +420,6 @@
 {"target":"finance-chip","sources":["finance_chip"]}
 {"target":"finance-mode","sources":["finance_mode"]}
 {"target":"fire-hydrant","sources":["fire_hydrant"]}
-{"target":"first-page","sources":["first_page"]}
 {"target":"fit-page","sources":["fit_page"]}
 {"target":"fit-page-height","sources":["fit_page_height"]}
 {"target":"fit-page-width","sources":["fit_page_width"]}
@@ -615,7 +606,6 @@
 {"target":"horizontal-align-center","sources":["horizontal_align_center"]}
 {"target":"horizontal-align-left","sources":["horizontal_align_left"]}
 {"target":"horizontal-align-right","sources":["horizontal_align_right"]}
-{"target":"horizontal-swap","sources":["horizontal_swap"]}
 {"target":"hot-tub","sources":["hot_tub"]}
 {"target":"hotel-class","sources":["hotel_class"]}
 {"target":"hourglass-bottom","sources":["hourglass_bottom"]}
@@ -700,7 +690,6 @@
 {"target":"laptop-chromebook","sources":["laptop_chromebook"]}
 {"target":"laptop-mac","sources":["laptop_mac"]}
 {"target":"lasso-select","sources":["lasso_select"]}
-{"target":"last-page","sources":["last_page"]}
 {"target":"layers-alt","sources":["layers_alt"]}
 {"target":"leak-add","sources":["leak_add"]}
 {"target":"leak-remove","sources":["leak_remove"]}
@@ -907,8 +896,6 @@
 {"target":"noise-control-off","sources":["noise_control_off"]}
 {"target":"noise-control-on","sources":["noise_control_on"]}
 {"target":"nordic-walking","sources":["nordic_walking"]}
-{"target":"north-east","sources":["north_east"]}
-{"target":"north-west","sources":["north_west"]}
 {"target":"not-accessible","sources":["not_accessible"]}
 {"target":"not-accessible-forward","sources":["not_accessible_forward"]}
 {"target":"not-started","sources":["not_started"]}
