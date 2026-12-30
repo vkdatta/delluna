@@ -2,6 +2,11 @@
   "tags": ["trash"],
   "categories": [],
   "styles": {
-    "normal": {"id":"dl_5827698eb5c1e796076f"}
+    "normal": {"id":"dl_5827698eb5c1e796076f"},
+    "bold": {"id":"dl_76b93cce39962cfef7f3"},
+    "duotone": {"id":"dl_f038ff46c49083a4db1f"},
+    "fill": {"id":"dl_1e14115768ddcc227b5e"},
+    "light": {"id":"dl_7038b37c17bc2fa4eeaa"},
+    "thin": {"id":"dl_0bb42cacc9386a673dd9"}
   }
 }
