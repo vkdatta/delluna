@@ -1,6 +1,6 @@
 export const name="rss-duotone";
-export const id="dl_429a8a8ef95c4678ab91";
-export const url=new URL("../icons/mobile/connectivity/rss/rss-duotone.svg?v=07a6620c644b519c31e960b2c7deb8877fd3a123c398b3e560ab03683752b1c4",import.meta.url).href;
+export const id="dl_42004ce6ccf34d9eb68e";
+export const url=new URL("../icons/mobile/connectivity/rss-simple/rss/rss-duotone.svg?v=aee3a9ce7b4b51e20a93ed29b5b232db88724c7ea28c6f55f56989abdd6af24f",import.meta.url).href;
 export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
 const icon={name,id,url,svg};
 export default icon;

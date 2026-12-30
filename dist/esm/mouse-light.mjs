@@ -1,6 +1,6 @@
 export const name="mouse-light";
-export const id="dl_7edebc1741654673951b";
-export const url=new URL("../icons/devices/computers/mouse/mouse-light.svg?v=0ad170d77fdcdf8763200abda81b4de6cc50351fd4af03c0cec998ece19c41df",import.meta.url).href;
+export const id="dl_409943d0f4c840f38817";
+export const url=new URL("../icons/devices/computers/mouse-simple/mouse/mouse-light.svg?v=054e7f211370fe801635ea7fa99e91f64904db27598a26262852ea2f130edbf0",import.meta.url).href;
 export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
 const icon={name,id,url,svg};
 export default icon;
