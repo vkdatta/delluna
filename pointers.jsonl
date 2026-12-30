@@ -74,6 +74,7 @@
 {"target":"barcode-reader","sources":["barcode_reader"]}
 {"target":"batch-prediction","sources":["batch_prediction"]}
 {"target":"bell","sources":["bell-simple"]}
+{"target":"bell-ringing","sources":["bell-simple-ringing"]}
 {"target":"bell-z","sources":["bell-simple-z"]}
 {"target":"blinds-2","sources":["blinds_2"]}
 {"target":"blinds-2-closed","sources":["blinds_2_closed"]}
@@ -839,6 +840,7 @@
 {"target":"motion-sensor-active","sources":["motion_sensor_active"]}
 {"target":"mountain-flag","sources":["mountain_flag"]}
 {"target":"mountain-steam","sources":["mountain_steam"]}
+{"target":"mouse","sources":["mouse-simple"]}
 {"target":"move-down","sources":["move_down"]}
 {"target":"move-group","sources":["move_group"]}
 {"target":"move-item","sources":["move_item"]}
@@ -964,6 +966,7 @@
 {"target":"picture-in-picture","sources":["picture_in_picture"]}
 {"target":"poker-chip","sources":["poker_chip"]}
 {"target":"rainy-light","sources":["rainy_light"]}
+{"target":"rss","sources":["rss-simple"]}
 {"target":"screen-share","sources":["screen_share"]}
 {"target":"speaker-high","sources":["speaker-simple-high"]}
 {"target":"speaker-low","sources":["speaker-simple-low"]}
