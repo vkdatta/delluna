@@ -2,8 +2,6 @@
 {"target":"adf-scanner","sources":["adf_scanner"]}
 {"target":"air-freshener","sources":["air_freshener"]}
 {"target":"air-purifier","sources":["air_purifier"]}
-{"target":"airline-seat-flat","sources":["airline_seat_flat"]}
-{"target":"airline-seat-flat-angled","sources":["airline_seat_flat_angled"]}
 {"target":"airline-seat-legroom-extra","sources":["airline_seat_legroom_extra"]}
 {"target":"airline-seat-legroom-normal","sources":["airline_seat_legroom_normal"]}
 {"target":"airline-seat-legroom-reduced","sources":["airline_seat_legroom_reduced"]}
@@ -47,13 +45,9 @@
 {"target":"arrows-more-up","sources":["arrows_more_up"]}
 {"target":"arrows-output","sources":["arrows_output"]}
 {"target":"arrows-outward","sources":["arrows_outward"]}
-{"target":"art-track","sources":["art_track"]}
 {"target":"aspect-ratio","sources":["aspect_ratio"]}
 {"target":"assist-walker","sources":["assist_walker"]}
 {"target":"assistant-device","sources":["assistant_device"]}
-{"target":"assistant-direction","sources":["assistant_direction"]}
-{"target":"assistant-navigation","sources":["assistant_navigation"]}
-{"target":"assistant-on-hub","sources":["assistant_on_hub"]}
 {"target":"assured-workload","sources":["assured_workload"]}
 {"target":"audio-description","sources":["audio_description"]}
 {"target":"audio-file","sources":["audio_file"]}
@@ -83,9 +77,6 @@
 {"target":"bar-chart","sources":["bar_chart"]}
 {"target":"barcode-reader","sources":["barcode_reader"]}
 {"target":"batch-prediction","sources":["batch_prediction"]}
-{"target":"battery-android-0","sources":["battery_android_0"]}
-{"target":"battery-android-5","sources":["battery_android_5"]}
-{"target":"battery-android-6","sources":["battery_android_6"]}
 {"target":"blinds-2","sources":["blinds_2"]}
 {"target":"blinds-2-closed","sources":["blinds_2_closed"]}
 {"target":"blinds-closed","sources":["blinds_closed"]}
