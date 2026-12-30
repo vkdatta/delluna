@@ -202,15 +202,8 @@
 {"target":"clock-loader-80","sources":["clock_loader_80"]}
 {"target":"clock-loader-90","sources":["clock_loader_90"]}
 {"target":"close-fullscreen","sources":["close_fullscreen"]}
-{"target":"co-present","sources":["co_present"]}
-{"target":"code-xml","sources":["code_xml"]}
 {"target":"coffee-maker","sources":["coffee_maker"]}
 {"target":"cognition-2","sources":["cognition_2"]}
-{"target":"collapse-all","sources":["collapse_all"]}
-{"target":"collapse-content","sources":["collapse_content"]}
-{"target":"collapse-left","sources":["collapse_left"]}
-{"target":"collapse-right","sources":["collapse_right"]}
-{"target":"collapse-up-alt","sources":["collapse_up_alt"]}
 {"target":"collections-bookmark","sources":["collections_bookmark"]}
 {"target":"combine-columns","sources":["combine_columns"]}
 {"target":"comedy-mask","sources":["comedy_mask"]}
@@ -224,10 +217,8 @@
 {"target":"connect-without-contact","sources":["connect_without_contact"]}
 {"target":"connected-tv","sources":["connected_tv"]}
 {"target":"contact-phone","sources":["contact_phone"]}
-{"target":"contacts-product","sources":["contacts_product"]}
 {"target":"content-copy","sources":["content_copy"]}
 {"target":"content-cut","sources":["content_cut"]}
-{"target":"content-paste","sources":["content_paste"]}
 {"target":"contextual-token","sources":["contextual_token"]}
 {"target":"contrast-circle","sources":["contrast_circle"]}
 {"target":"contrast-square","sources":["contrast_square"]}
@@ -278,10 +269,7 @@
 {"target":"density-small","sources":["density_small"]}
 {"target":"deployed-code","sources":["deployed_code"]}
 {"target":"design-services","sources":["design_services"]}
-{"target":"desktop-landscape","sources":["desktop_landscape"]}
-{"target":"desktop-portrait","sources":["desktop_portrait"]}
 {"target":"desktop-windows","sources":["desktop_windows"]}
-{"target":"detection-and-zone","sources":["detection_and_zone"]}
 {"target":"detector-alarm","sources":["detector_alarm"]}
 {"target":"detector-battery","sources":["detector_battery"]}
 {"target":"detector-co","sources":["detector_co"]}
@@ -357,7 +345,6 @@
 {"target":"earbud-right","sources":["earbud_right"]}
 {"target":"earbuds-2","sources":["earbuds_2"]}
 {"target":"earbuds-battery","sources":["earbuds_battery"]}
-{"target":"early-on","sources":["early_on"]}
 {"target":"edit-audio","sources":["edit_audio"]}
 {"target":"egg-alt","sources":["egg_alt"]}
 {"target":"eject","sources":["eject-simple"]}
@@ -379,11 +366,9 @@
 {"target":"eraser-size-5","sources":["eraser_size_5"]}
 {"target":"error-med","sources":["error_med"]}
 {"target":"escalator-warning","sources":["escalator_warning"]}
-{"target":"ev-mobiledata-badge","sources":["ev_mobiledata_badge"]}
 {"target":"ev-shadow","sources":["ev_shadow"]}
 {"target":"event-list","sources":["event_list"]}
 {"target":"event-seat","sources":["event_seat"]}
-{"target":"exit-to-app","sources":["exit_to_app"]}
 {"target":"expand-stack","sources":["expand_stack"]}
 {"target":"expansion-panels","sources":["expansion_panels"]}
 {"target":"eyeglasses-2","sources":["eyeglasses_2"]}
@@ -402,7 +387,6 @@
 {"target":"featured-seasonal-and-gifts","sources":["featured_seasonal_and_gifts"]}
 {"target":"featured-video","sources":["featured_video"]}
 {"target":"femur-alt","sources":["femur_alt"]}
-{"target":"fiber-dvr","sources":["fiber_dvr"]}
 {"target":"fiber-manual-record","sources":["fiber_manual_record"]}
 {"target":"fiber-smart-record","sources":["fiber_smart_record"]}
 {"target":"file-copy","sources":["file_copy"]}
@@ -417,11 +401,8 @@
 {"target":"filter-frames","sources":["filter_frames"]}
 {"target":"filter-list","sources":["filter_list"]}
 {"target":"filter-none","sources":["filter_none"]}
-{"target":"filter-remove","sources":["filter_remove"]}
 {"target":"filter-retrolux","sources":["filter_retrolux"]}
 {"target":"filter-tilt-shift","sources":["filter_tilt_shift"]}
-{"target":"filter-vertical","sources":["filter_vertical"]}
-{"target":"filter-vertical-alt","sources":["filter_vertical_alt"]}
 {"target":"filter-vintage","sources":["filter_vintage"]}
 {"target":"finance-chip","sources":["finance_chip"]}
 {"target":"finance-mode","sources":["finance_mode"]}
@@ -510,10 +491,6 @@
 {"target":"forward-media","sources":["forward_media"]}
 {"target":"forward-to-inbox","sources":["forward_to_inbox"]}
 {"target":"frame-exclamation","sources":["frame_exclamation"]}
-{"target":"frame-inspect","sources":["frame_inspect"]}
-{"target":"frame-reload","sources":["frame_reload"]}
-{"target":"frame-source","sources":["frame_source"]}
-{"target":"free-cancellation","sources":["free_cancellation"]}
 {"target":"front-loader","sources":["front_loader"]}
 {"target":"full-coverage","sources":["full_coverage"]}
 {"target":"full-stacked-bar-chart","sources":["full_stacked_bar_chart"]}
@@ -795,8 +772,6 @@
 {"target":"mobile-hand-left","sources":["mobile_hand_left"]}
 {"target":"mobile-landscape","sources":["mobile_landscape"]}
 {"target":"mobile-layout","sources":["mobile_layout"]}
-{"target":"mobile-lock-landscape","sources":["mobile_lock_landscape"]}
-{"target":"mobile-lock-portrait","sources":["mobile_lock_portrait"]}
 {"target":"mobile-loupe","sources":["mobile_loupe"]}
 {"target":"mobile-menu","sources":["mobile_menu"]}
 {"target":"mobile-question","sources":["mobile_question"]}
@@ -991,10 +966,6 @@
 {"target":"width-full","sources":["width_full"]}
 {"target":"width-normal","sources":["width_normal"]}
 {"target":"width-wide","sources":["width_wide"]}
-{"target":"wifi-calling","sources":["wifi_calling"]}
-{"target":"wifi-calling-bar-1","sources":["wifi_calling_bar_1"]}
-{"target":"wifi-calling-bar-2","sources":["wifi_calling_bar_2"]}
-{"target":"wifi-calling-bar-3","sources":["wifi_calling_bar_3"]}
 {"target":"wifi-tethering","sources":["wifi_tethering"]}
 {"target":"wind-power","sources":["wind_power"]}
 {"target":"window-closed","sources":["window_closed"]}
@@ -1007,6 +978,3 @@
 {"target":"wounds-injuries","sources":["wounds_injuries"]}
 {"target":"wrap-text","sources":["wrap_text"]}
 {"target":"your-trips","sources":["your_trips"]}
-{"target":"youtube-searched-for","sources":["youtube_searched_for"]}
-{"target":"zoom-in-map","sources":["zoom_in_map"]}
-{"target":"zoom-out-map","sources":["zoom_out_map"]}
