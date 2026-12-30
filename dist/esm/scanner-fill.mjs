@@ -1,6 +1,6 @@
 export const name="scanner-fill";
-export const id="dl_cceb5b9c8a557cff4e4d";
-export const url=new URL("../icons/devices/peripherals/scanner/scanner-fill.svg?v=56e0a0f728b250b15fedf5fcd4adae660622270d3fe16d40ab143f10618454a6",import.meta.url).href;
+export const id="dl_a6cb0d3d5c51da3d3856";
+export const url=new URL("../icons/devices/peripherals/adf-scanner/scanner/scanner-fill.svg?v=289ccc14a28dae483682affa450bc7ed065723d83c33e2115f79331943ce8dff",import.meta.url).href;
 export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
 const icon={name,id,url,svg};
 export default icon;

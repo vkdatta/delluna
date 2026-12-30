@@ -1,2 +1,2 @@
-export * from "./adf-scanner-fill.mjs";
-export { default } from "./adf-scanner-fill.mjs";
+export * from "./scanner-fill.mjs";
+export { default } from "./scanner-fill.mjs";
