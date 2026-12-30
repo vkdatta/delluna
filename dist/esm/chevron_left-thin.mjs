@@ -1,2 +1,2 @@
-export * from "./chevron-left.mjs";
-export { default } from "./chevron-left.mjs";
+export * from "./chevron-left-thin.mjs";
+export { default } from "./chevron-left-thin.mjs";

@@ -1,2 +1,2 @@
-export * from "./dot-chevron.mjs";
-export { default } from "./dot-chevron.mjs";
+export * from "./dot-chevron-duotone.mjs";
+export { default } from "./dot-chevron-duotone.mjs";
