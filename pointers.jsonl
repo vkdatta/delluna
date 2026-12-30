@@ -1,5 +1,4 @@
 {"target":"ac-unit","sources":["ac_unit"]}
-{"target":"adf-scanner","sources":["adf_scanner"]}
 {"target":"air-freshener","sources":["air_freshener"]}
 {"target":"air-purifier","sources":["air_purifier"]}
 {"target":"airline-seat-legroom-extra","sources":["airline_seat_legroom_extra"]}
@@ -942,6 +941,7 @@
 {"target":"poker-chip","sources":["poker_chip"]}
 {"target":"rainy-light","sources":["rainy_light"]}
 {"target":"rss","sources":["rss-simple"]}
+{"target":"scanner","sources":["adf-scanner","adf_scanner"]}
 {"target":"screen-share","sources":["screen_share"]}
 {"target":"speaker-high","sources":["speaker-simple-high"]}
 {"target":"speaker-low","sources":["speaker-simple-low"]}
