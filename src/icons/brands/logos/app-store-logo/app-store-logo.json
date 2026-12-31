@@ -1,0 +1,12 @@
+{
+  "tags": ["app", "store", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_da69ddcbd866491ea62a"},
+    "bold": {"id":"dl_412ba5689fa348d1992b"},
+    "duotone": {"id":"dl_b619e10840bc42228674"},
+    "fill": {"id":"dl_1e51cfbee75a4683b52c"},
+    "light": {"id":"dl_383ceed7d90740c38ef6"},
+    "thin": {"id":"dl_cd02fcf886694e29b772"}
+  }
+}

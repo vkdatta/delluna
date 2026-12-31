@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "western", "taurus"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3be4147e2a084c7a9211"},
+    "bold": {"id":"dl_5b6a0d6b3e3e4460a7ba"},
+    "duotone": {"id":"dl_b748fd3707a2498ebea3"},
+    "fill": {"id":"dl_5ccca784c85342839728"},
+    "light": {"id":"dl_00b98a280909428084ed"},
+    "thin": {"id":"dl_2891a178b18a48d4a7c2"}
+  }
+}

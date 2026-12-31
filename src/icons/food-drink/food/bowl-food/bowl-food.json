@@ -1,0 +1,12 @@
+{
+  "tags": ["bowl", "food"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_492594dd49104bf9a0c5"},
+    "bold": {"id":"dl_30d59260959948789436"},
+    "duotone": {"id":"dl_35cca0fc4ef9485eb6dc"},
+    "fill": {"id":"dl_32d034d71a474c548016"},
+    "light": {"id":"dl_49fed28380834d08b42a"},
+    "thin": {"id":"dl_d14bec6a3f1b4d1cb885"}
+  }
+}

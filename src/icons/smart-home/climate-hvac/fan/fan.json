@@ -1,0 +1,12 @@
+{
+  "tags": ["fan"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_969ffb56e12e4d61b97a"},
+    "bold": {"id":"dl_ba43e8609093467ebf1e"},
+    "duotone": {"id":"dl_7fefec197a844556b2ec"},
+    "fill": {"id":"dl_8c016d27689d479084e6"},
+    "light": {"id":"dl_b304a558ac9f40809b07"},
+    "thin": {"id":"dl_7d8c23a8e8684c9db54f"}
+  }
+}

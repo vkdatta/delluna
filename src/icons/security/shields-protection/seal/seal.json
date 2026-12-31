@@ -1,0 +1,12 @@
+{
+  "tags": ["seal"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4e7d4e3d1cf82b5b58d7"},
+    "bold": {"id":"dl_037620927de16e520ea1"},
+    "duotone": {"id":"dl_f0ca0338b4ee9da482be"},
+    "fill": {"id":"dl_6a641004f94fda33124d"},
+    "light": {"id":"dl_7ad3daa3d3c5b805b2d4"},
+    "thin": {"id":"dl_b836548b9c5cc93f759f"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["diamonds", "four"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_60eece63a64d4f83889f"},
+    "bold": {"id":"dl_254c804de800451a94df"},
+    "duotone": {"id":"dl_b1536f2632f346cc869a"},
+    "fill": {"id":"dl_140365f6f7c54c4b9df3"},
+    "light": {"id":"dl_f5d419ce36424027a51a"},
+    "thin": {"id":"dl_3ea7d2eedc034c8e9f3d"}
+  }
+}

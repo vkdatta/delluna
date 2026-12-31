@@ -1,0 +1,12 @@
+{
+  "tags": ["metronome"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9ca13450156a42eb82a9"},
+    "bold": {"id":"dl_a11cf986c8e14d2bbca7"},
+    "duotone": {"id":"dl_52ed497e98f24387a30d"},
+    "fill": {"id":"dl_4eae104980294e10a7a6"},
+    "light": {"id":"dl_c4db1bdd370944c2ba30"},
+    "thin": {"id":"dl_2e7b9d69fbec45818e0b"}
+  }
+}

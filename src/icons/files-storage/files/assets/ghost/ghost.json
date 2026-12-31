@@ -1,0 +1,12 @@
+{
+  "tags": ["ghost"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d3a9e1ac346b4854a830"},
+    "bold": {"id":"dl_9173da078ec14a3d9f7e"},
+    "duotone": {"id":"dl_f8d9b355a7e84711a16d"},
+    "fill": {"id":"dl_bfa6b4e28eea42a3acae"},
+    "light": {"id":"dl_7f9c45306d2c40e5bbd2"},
+    "thin": {"id":"dl_9306b7daf50b4f25afcb"}
+  }
+}

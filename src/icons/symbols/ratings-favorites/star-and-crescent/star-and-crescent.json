@@ -1,0 +1,12 @@
+{
+  "tags": ["star", "and", "crescent"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_34bc46301bc270b044f1"},
+    "bold": {"id":"dl_830409a7c5014f743591"},
+    "duotone": {"id":"dl_ec0b18809dc300cb22e9"},
+    "fill": {"id":"dl_c82418d0a5241c764f2a"},
+    "light": {"id":"dl_e73df5b2056ebf863a3d"},
+    "thin": {"id":"dl_ea74c1db5ae3ae9f2fdb"}
+  }
+}

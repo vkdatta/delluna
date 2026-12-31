@@ -1,0 +1,12 @@
+{
+  "tags": ["parachute"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c7c2afd28e5446a1bc8a"},
+    "bold": {"id":"dl_829eabb4fb0f449eb7fb"},
+    "duotone": {"id":"dl_18efc751d8fe4076a7d4"},
+    "fill": {"id":"dl_7f2dfc8098ab494eba03"},
+    "light": {"id":"dl_effad13ce91e497d87d2"},
+    "thin": {"id":"dl_ffd7047a50724d3995be"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["blueprint"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_878bd2185cd942b08233"},
+    "bold": {"id":"dl_72d3802c63194da193ce"},
+    "duotone": {"id":"dl_ea0492c0d1f245a88af2"},
+    "fill": {"id":"dl_cf5824dc171849c1a555"},
+    "light": {"id":"dl_d3a35b537dca4be7ae23"},
+    "thin": {"id":"dl_2368c92cd8604f87a54b"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["plant"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dbf69a59ee004f0e859a"},
+    "bold": {"id":"dl_48192036849648d88258"},
+    "duotone": {"id":"dl_98b0e42b7d7f4527b7aa"},
+    "fill": {"id":"dl_ae5ab8a9d4c64d5e8449"},
+    "light": {"id":"dl_d3822927675e498d9176"},
+    "thin": {"id":"dl_a665cc333ccc4b27b148"}
+  }
+}

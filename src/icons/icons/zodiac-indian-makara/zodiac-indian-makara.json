@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "indian", "makara"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_13c88c604b784e0cb274"},
+    "bold": {"id":"dl_bc72cb54b9af41fb85a9"},
+    "duotone": {"id":"dl_1a7a08c3900c4b6096d1"},
+    "fill": {"id":"dl_6971b668ecfc41afbb0e"},
+    "light": {"id":"dl_805592b75e0b4818965d"},
+    "thin": {"id":"dl_2c8e8a07db684f8f9dd3"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["flashlight"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_bda7add5ad344c37b506"},
+    "bold": {"id":"dl_afaa747056af4cb897e5"},
+    "duotone": {"id":"dl_a4665ff80bad45daada9"},
+    "fill": {"id":"dl_b375f4d372f74a51abca"},
+    "light": {"id":"dl_ac9d1383aaeb4098890d"},
+    "thin": {"id":"dl_fb8cdbdb01ed4ceb9e15"}
+  }
+}

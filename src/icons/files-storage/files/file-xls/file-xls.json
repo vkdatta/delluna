@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "xls"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_79c84f83461b47a7beea"},
+    "bold": {"id":"dl_f79d9e5190be4f049da3"},
+    "duotone": {"id":"dl_f4814cc9637548d9a1e8"},
+    "fill": {"id":"dl_93e0477d9fa94ab5a8cd"},
+    "light": {"id":"dl_a25283cf4c994076b525"},
+    "thin": {"id":"dl_3795bf58f72e4c558384"}
+  }
+}

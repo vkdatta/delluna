@@ -1,0 +1,12 @@
+{
+  "tags": ["mask", "happy"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f3d593dc090848e7b210"},
+    "bold": {"id":"dl_8ce250383cb04684ae42"},
+    "duotone": {"id":"dl_dda28ee9d72a4b8a99db"},
+    "fill": {"id":"dl_62980e6faa7b4b8ba7d8"},
+    "light": {"id":"dl_56047b8bdf3c497d8249"},
+    "thin": {"id":"dl_f503fd7bc18549d5a57d"}
+  }
+}

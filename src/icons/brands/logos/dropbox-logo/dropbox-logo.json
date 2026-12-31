@@ -1,0 +1,12 @@
+{
+  "tags": ["dropbox", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d0470d71fb6e4409ad4d"},
+    "bold": {"id":"dl_f3b268d6562c4ea18b5d"},
+    "duotone": {"id":"dl_2482ed926c8b40ff8223"},
+    "fill": {"id":"dl_9e1383ea6e1c4ee5afe3"},
+    "light": {"id":"dl_4908420761804dc5977b"},
+    "thin": {"id":"dl_2af5e5b6a87f4328b64c"}
+  }
+}

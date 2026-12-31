@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "western", "libra"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b489d84af8aa4304aa95"},
+    "bold": {"id":"dl_6d5d24bf791c4c168cbe"},
+    "duotone": {"id":"dl_2e68c031457c473c95e6"},
+    "fill": {"id":"dl_eebdcb8824a146559871"},
+    "light": {"id":"dl_c487ed7e545b495aaff4"},
+    "thin": {"id":"dl_a307c78b6cd84ce9bc0c"}
+  }
+}

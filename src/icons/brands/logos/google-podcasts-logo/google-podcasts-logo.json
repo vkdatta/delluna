@@ -1,0 +1,12 @@
+{
+  "tags": ["google", "podcasts", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_cf92f7b2354e4ed682f3"},
+    "bold": {"id":"dl_f5922202b6fa45d0b640"},
+    "duotone": {"id":"dl_72a4426a9d564a10bf23"},
+    "fill": {"id":"dl_06d835534db9480a986e"},
+    "light": {"id":"dl_98fd7c42283e456fa452"},
+    "thin": {"id":"dl_a4178729a4d04267b756"}
+  }
+}

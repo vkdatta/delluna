@@ -1,0 +1,12 @@
+{
+  "tags": ["lectern"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c5b46b37a67248cfa7fd"},
+    "bold": {"id":"dl_ed07a97a83324b72b258"},
+    "duotone": {"id":"dl_d38e95756e144056a865"},
+    "fill": {"id":"dl_ed6c6192e5904c6abf2a"},
+    "light": {"id":"dl_bf790041be984092a50f"},
+    "thin": {"id":"dl_2fb3039ab59b4295a03d"}
+  }
+}

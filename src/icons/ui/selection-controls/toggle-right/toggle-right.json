@@ -1,0 +1,12 @@
+{
+  "tags": ["toggle", "right"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3470ad0910b3ed4e9df8"},
+    "bold": {"id":"dl_b5948ea8332fd072bea3"},
+    "duotone": {"id":"dl_ca0b08650fe0e6be916e"},
+    "fill": {"id":"dl_54ded8ddd921f907fa1f"},
+    "light": {"id":"dl_258446e8bb5aad6f96a4"},
+    "thin": {"id":"dl_b6f721fe8211a826e427"}
+  }
+}

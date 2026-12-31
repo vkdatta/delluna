@@ -1,0 +1,12 @@
+{
+  "tags": ["needle"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d1dae4b78dac4a62afda"},
+    "bold": {"id":"dl_3d07cecad2974eea9a23"},
+    "duotone": {"id":"dl_6989e9fac302410ba2a6"},
+    "fill": {"id":"dl_71b76d6aa07049e6bc89"},
+    "light": {"id":"dl_b3f980bc8dd44790a9ca"},
+    "thin": {"id":"dl_c01637509b954af9ab29"}
+  }
+}

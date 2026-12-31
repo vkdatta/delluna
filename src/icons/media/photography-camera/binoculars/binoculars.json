@@ -1,0 +1,12 @@
+{
+  "tags": ["binoculars"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2a53b2275004476cb924"},
+    "bold": {"id":"dl_8da6b246fe8d44bda328"},
+    "duotone": {"id":"dl_a5a85a733a4e4a80b46c"},
+    "fill": {"id":"dl_c53be58c266943ff94e1"},
+    "light": {"id":"dl_e1b4eed64662409b90f6"},
+    "thin": {"id":"dl_8cd5e769ac1f4fd68576"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "indian", "karka"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_97db0bc193c940c79e19"},
+    "bold": {"id":"dl_2a8ac26b84d44d5b9046"},
+    "duotone": {"id":"dl_ea54ebc119c64f1c882c"},
+    "fill": {"id":"dl_445b01db8d4a40a789f4"},
+    "light": {"id":"dl_f5dd1e0bc3f94caa894d"},
+    "thin": {"id":"dl_5e9c80ca05a84c20ac82"}
+  }
+}

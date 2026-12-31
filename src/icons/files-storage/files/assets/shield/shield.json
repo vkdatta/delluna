@@ -1,0 +1,12 @@
+{
+  "tags": ["shield"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2f8fcb2a7f71476db6e7"},
+    "bold": {"id":"dl_eaf06de438415375c828"},
+    "duotone": {"id":"dl_901b78841203b1dca9ee"},
+    "fill": {"id":"dl_ba52d30d258736c89d31"},
+    "light": {"id":"dl_4866f54f787cceb7d234"},
+    "thin": {"id":"dl_a45131f002e596592c40"}
+  }
+}

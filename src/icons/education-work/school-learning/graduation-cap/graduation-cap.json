@@ -1,0 +1,12 @@
+{
+  "tags": ["graduation", "cap"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d0c3249a241d43c49bbf"},
+    "bold": {"id":"dl_896c8f76e59a409b8811"},
+    "duotone": {"id":"dl_1af1dcc91caa48a2bf88"},
+    "fill": {"id":"dl_7db4d5a99fc540e5afbf"},
+    "light": {"id":"dl_7a15842a54f54992a876"},
+    "thin": {"id":"dl_487674823ca949deb619"}
+  }
+}

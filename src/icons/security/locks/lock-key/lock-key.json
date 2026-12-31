@@ -1,0 +1,12 @@
+{
+  "tags": ["lock", "key"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_07f1e3c1cfb6413486fb"},
+    "bold": {"id":"dl_b516c1ce1bcb4e72ba43"},
+    "duotone": {"id":"dl_89822f7fd07a46a383be"},
+    "fill": {"id":"dl_772743babc7040558ac0"},
+    "light": {"id":"dl_c5c5f321af4a46a1bbb1"},
+    "thin": {"id":"dl_d4181734a35642419a55"}
+  }
+}

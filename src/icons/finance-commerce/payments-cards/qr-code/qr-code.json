@@ -1,0 +1,12 @@
+{
+  "tags": ["qr", "code"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f7e5fec8aed3483c9473"},
+    "bold": {"id":"dl_5fabf208b1a449018f53"},
+    "duotone": {"id":"dl_d5036191952b4032a9ae"},
+    "fill": {"id":"dl_7faae22a07984e88ade0"},
+    "light": {"id":"dl_4e53d4d970164fe3b02e"},
+    "thin": {"id":"dl_305f9330ae284a3d8054"}
+  }
+}

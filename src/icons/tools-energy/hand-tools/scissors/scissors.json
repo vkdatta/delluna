@@ -1,0 +1,12 @@
+{
+  "tags": ["scissors"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_298000f037314a6da436"},
+    "bold": {"id":"dl_0c47bd04ea5605eac925"},
+    "duotone": {"id":"dl_d97c5af4e03ae10fba26"},
+    "fill": {"id":"dl_eb45be249f2c6368bdcd"},
+    "light": {"id":"dl_7f194078c79e0b10ecf6"},
+    "thin": {"id":"dl_208cf06cae90f3a84341"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["camera", "rotate"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_13d10f095a58486682d4"},
+    "bold": {"id":"dl_9e29b35abec742e8a16b"},
+    "duotone": {"id":"dl_e5c2349a729144cf8ec1"},
+    "fill": {"id":"dl_bc653e43fc764f3995a8"},
+    "light": {"id":"dl_1b9c886d4e3d4d96b072"},
+    "thin": {"id":"dl_3df0ad6bf0284891af0e"}
+  }
+}

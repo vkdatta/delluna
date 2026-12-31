@@ -1,0 +1,12 @@
+{
+  "tags": ["suitcase", "rolling"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3c8133d70023c677da42"},
+    "bold": {"id":"dl_eb56a5032131c21fd507"},
+    "duotone": {"id":"dl_94c26c589b9b8e82ea25"},
+    "fill": {"id":"dl_4fe3554e01a26368deee"},
+    "light": {"id":"dl_408673e12b9fbda899af"},
+    "thin": {"id":"dl_55a82318908bd89171ff"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["eyedropper"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_daedf63268f04fe29ce5"},
+    "bold": {"id":"dl_75628b9d7a4240e6b75f"},
+    "duotone": {"id":"dl_850f92ef3545496c8718"},
+    "fill": {"id":"dl_7de63493682e43609a4d"},
+    "light": {"id":"dl_d3fcec97871e416fab84"},
+    "thin": {"id":"dl_1f41524820104fd8a481"}
+  }
+}

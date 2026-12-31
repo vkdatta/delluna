@@ -1,0 +1,12 @@
+{
+  "tags": ["clipboard"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6e6688875bbf423e9c23"},
+    "bold": {"id":"dl_a87998e9fb704b639900"},
+    "duotone": {"id":"dl_2dd92037fa2043a8832b"},
+    "fill": {"id":"dl_0f12366da42344938b52"},
+    "light": {"id":"dl_be75e0eedc634e5da4b0"},
+    "thin": {"id":"dl_cce6a6572cea4cc49f6a"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "ngn"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c5a6ef2b44734d75bd9c"},
+    "bold": {"id":"dl_be4430c3a60546b39ab1"},
+    "duotone": {"id":"dl_25024593b3874ba4b481"},
+    "fill": {"id":"dl_3bbe62859d69453f8e22"},
+    "light": {"id":"dl_a29ae81a7d1a4ab9b755"},
+    "thin": {"id":"dl_17297fa9d5f64df99fa2"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["sim", "card"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1ac5de35f6b858297d1f"},
+    "bold": {"id":"dl_9cd0818a1a9f83eb3c6e"},
+    "duotone": {"id":"dl_fcf1ed00182b1d3a7f8f"},
+    "fill": {"id":"dl_bce896b6904f5e572a38"},
+    "light": {"id":"dl_5c154497f89e5113933d"},
+    "thin": {"id":"dl_6f30ac908cec12dc967c"}
+  }
+}

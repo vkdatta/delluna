@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "rs"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1f788dde1d5c431080c8"},
+    "bold": {"id":"dl_a1df0a52c1024307877c"},
+    "duotone": {"id":"dl_6f789b7c4e0f46c3a6ee"},
+    "fill": {"id":"dl_c44c69ad1af84af4ace6"},
+    "light": {"id":"dl_66cac8fb708544deb75f"},
+    "thin": {"id":"dl_df8674f107de44eb922c"}
+  }
+}

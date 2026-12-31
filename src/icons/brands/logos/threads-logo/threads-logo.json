@@ -1,0 +1,12 @@
+{
+  "tags": ["threads", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3cbbbf7ec5f81d12ef3a"},
+    "bold": {"id":"dl_28029e877612c3d5d39d"},
+    "duotone": {"id":"dl_ee016d63cf9f9cb77218"},
+    "fill": {"id":"dl_43a9fa7b536648d0fd79"},
+    "light": {"id":"dl_f75ea390035111b43179"},
+    "thin": {"id":"dl_2cffad2e47e6c6223f4b"}
+  }
+}

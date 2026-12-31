@@ -1,0 +1,12 @@
+{
+  "tags": ["acupuncture"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_22ac35a93138dec83d18"},
+    "bold": {"id":"dl_1961cb2d3b8e463f8090"},
+    "duotone": {"id":"dl_df42db3801ad470c979a"},
+    "fill": {"id":"dl_1cc1080cbb095e2b8524"},
+    "light": {"id":"dl_c8cf81adb5944a868e14"},
+    "thin": {"id":"dl_59dc0f60cb144f2bb4b5"}
+  }
+}

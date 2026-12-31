@@ -1,0 +1,12 @@
+{
+  "tags": ["cigarette", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b37630c9d42f4fe69dc0"},
+    "bold": {"id":"dl_c31a4f0e23b14b9c8eb9"},
+    "duotone": {"id":"dl_f552bbece34446e3ade8"},
+    "fill": {"id":"dl_b2b93d176e294fd7afa0"},
+    "light": {"id":"dl_7ddc94b9a6024fca93c1"},
+    "thin": {"id":"dl_bd195cef86cc4cefaef4"}
+  }
+}

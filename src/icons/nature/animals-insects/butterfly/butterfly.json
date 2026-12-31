@@ -1,0 +1,12 @@
+{
+  "tags": ["butterfly"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a3224e73f0474227b63e"},
+    "bold": {"id":"dl_a082f220f83c4f5b914f"},
+    "duotone": {"id":"dl_b31bfadd5b1f4cfb858c"},
+    "fill": {"id":"dl_ce2c7547c2334274bbcc"},
+    "light": {"id":"dl_6475e7df7a694ab8bf03"},
+    "thin": {"id":"dl_459325d906fe42c8b881"}
+  }
+}

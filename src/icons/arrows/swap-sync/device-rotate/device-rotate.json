@@ -1,0 +1,12 @@
+{
+  "tags": ["device", "rotate"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6c8b5a0ef6e54aa7a548"},
+    "bold": {"id":"dl_de54e406bd184541b1a6"},
+    "duotone": {"id":"dl_2f2a8c502dcf4075834e"},
+    "fill": {"id":"dl_32740c8011364a218534"},
+    "light": {"id":"dl_90f8583951424ad4a290"},
+    "thin": {"id":"dl_eac715be3d324b7badf8"}
+  }
+}

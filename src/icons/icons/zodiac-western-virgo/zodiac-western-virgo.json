@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "western", "virgo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_60a37129485a4571b8dd"},
+    "bold": {"id":"dl_1b99ae87f89840328c5c"},
+    "duotone": {"id":"dl_f698ba3f9ede417480a1"},
+    "fill": {"id":"dl_11f97c8354be43a28075"},
+    "light": {"id":"dl_5cde7f5adba845f6a2a0"},
+    "thin": {"id":"dl_252fcf8a24594940b43c"}
+  }
+}

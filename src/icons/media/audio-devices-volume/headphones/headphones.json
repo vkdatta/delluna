@@ -1,0 +1,12 @@
+{
+  "tags": ["headphones"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_30782f176d514024a4b9"},
+    "bold": {"id":"dl_86526ac843034e91b6ae"},
+    "duotone": {"id":"dl_ab8927e2f18c40da9e03"},
+    "fill": {"id":"dl_69a36b39aa7f4c4ab59e"},
+    "light": {"id":"dl_413e7b8ffeed43c88dc6"},
+    "thin": {"id":"dl_edd5fab98776408e9414"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["waves"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_6cf9e64de672ac53bee2"},
+    "bold": {"id":"dl_e1c95e01c1f754c2db1f"},
+    "duotone": {"id":"dl_2d02a3c387d26017eb99"},
+    "fill": {"id":"dl_992e342bf2fb8981f70a"},
+    "light": {"id":"dl_cd91a3d597e1bb00e9f8"},
+    "thin": {"id":"dl_b2b8d971238d0388f7cf"}
+  }
+}

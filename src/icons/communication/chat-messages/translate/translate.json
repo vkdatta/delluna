@@ -1,0 +1,12 @@
+{
+  "tags": ["translate"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_006a6ecf844cf73310c4"},
+    "bold": {"id":"dl_832e425f74d996da842e"},
+    "duotone": {"id":"dl_7b873a0c5b7a5eb22f97"},
+    "fill": {"id":"dl_4a7c750b255ace2a34c4"},
+    "light": {"id":"dl_1a699fae3c83f9539747"},
+    "thin": {"id":"dl_4109b318a2274d8fe335"}
+  }
+}

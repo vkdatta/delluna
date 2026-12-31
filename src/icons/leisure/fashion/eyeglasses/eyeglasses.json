@@ -1,0 +1,12 @@
+{
+  "tags": ["eyeglasses"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_96f572cdd4e14202a95a"},
+    "bold": {"id":"dl_2f1a705525d4478f9548"},
+    "duotone": {"id":"dl_0c95e5b8efb143109a96"},
+    "fill": {"id":"dl_3246d5c9f07945a68156"},
+    "light": {"id":"dl_fe5522c9f38542baace2"},
+    "thin": {"id":"dl_4e790f8a555a45ee8109"}
+  }
+}

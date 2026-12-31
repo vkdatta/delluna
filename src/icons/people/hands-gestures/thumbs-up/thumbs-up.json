@@ -1,0 +1,12 @@
+{
+  "tags": ["thumbs", "up"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ade39af6cfc8468683e5"},
+    "bold": {"id":"dl_9eca6e42ba231f0f69de"},
+    "duotone": {"id":"dl_ac320dd1dfb5a506d824"},
+    "fill": {"id":"dl_b8648c1317b7ba967a2a"},
+    "light": {"id":"dl_b4bb4ba6dbd38f548643"},
+    "thin": {"id":"dl_38a1cc153be9e7751598"}
+  }
+}

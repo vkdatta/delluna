@@ -1,0 +1,12 @@
+{
+  "tags": ["elevator"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8c600929b0c26305e455"},
+    "bold": {"id":"dl_b5d0094497614179bc90"},
+    "duotone": {"id":"dl_91f36e9bb9ee455db642"},
+    "fill": {"id":"dl_38027f17725e9b6a2b09"},
+    "light": {"id":"dl_854a3e3c2c30439ca3db"},
+    "thin": {"id":"dl_2f5494bd0fd249a7a9fc"}
+  }
+}

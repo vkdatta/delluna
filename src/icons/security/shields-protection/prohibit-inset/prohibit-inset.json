@@ -1,0 +1,12 @@
+{
+  "tags": ["prohibit", "inset"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e1dbaab0fadd49649d86"},
+    "bold": {"id":"dl_87257b82d04646bb93ee"},
+    "duotone": {"id":"dl_616cb0620f9a49689696"},
+    "fill": {"id":"dl_777ddee3ae34479cafeb"},
+    "light": {"id":"dl_38682064ac0d42058d54"},
+    "thin": {"id":"dl_62084d7bb97f4aa9bcea"}
+  }
+}

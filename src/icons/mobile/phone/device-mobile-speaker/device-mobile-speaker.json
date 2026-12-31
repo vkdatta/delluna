@@ -1,0 +1,12 @@
+{
+  "tags": ["device", "mobile", "speaker"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7737f4c4110c4b149c9c"},
+    "bold": {"id":"dl_2b473192fd7245d68463"},
+    "duotone": {"id":"dl_d1b3cd5de12c4d9f82d9"},
+    "fill": {"id":"dl_df2a88711a8542c4aebb"},
+    "light": {"id":"dl_41e1a0f3a7134243b228"},
+    "thin": {"id":"dl_9c469817d0104233870a"}
+  }
+}

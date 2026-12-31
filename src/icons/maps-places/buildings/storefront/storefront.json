@@ -1,0 +1,12 @@
+{
+  "tags": ["storefront"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_397f1351cf826581af57"},
+    "bold": {"id":"dl_0d609bbd03a06fc2b302"},
+    "duotone": {"id":"dl_dbeec01595dd0ae2dede"},
+    "fill": {"id":"dl_f588c5dee75e5a49ddbb"},
+    "light": {"id":"dl_54f2dc2c24c80deb9d9e"},
+    "thin": {"id":"dl_95577a2674d422b7e43f"}
+  }
+}

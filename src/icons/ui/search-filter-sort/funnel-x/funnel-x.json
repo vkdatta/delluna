@@ -1,0 +1,12 @@
+{
+  "tags": ["funnel", "simple", "x"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2c7fb9d69f1b48569704"},
+    "bold": {"id":"dl_ed9284f77c93495e86c0"},
+    "duotone": {"id":"dl_0f8b9fae31e6411cb3ff"},
+    "fill": {"id":"dl_27426ff05cdb4f7e9921"},
+    "light": {"id":"dl_1261409c5370491ca70a"},
+    "thin": {"id":"dl_d0122efae63f49eb9c63"}
+  }
+}

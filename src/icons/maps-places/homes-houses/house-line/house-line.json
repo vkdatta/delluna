@@ -1,0 +1,12 @@
+{
+  "tags": ["house", "line"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_266028ac09ba4737bedd"},
+    "bold": {"id":"dl_c06271b5fe764829a739"},
+    "duotone": {"id":"dl_b54d4ae6f7bb4cfba143"},
+    "fill": {"id":"dl_8573691a8e7140979bcd"},
+    "light": {"id":"dl_6dd126b446e74098806e"},
+    "thin": {"id":"dl_3d024e5e9f234354a3c8"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["dress"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4a08524b0306442c84ba"},
+    "bold": {"id":"dl_97aac736a4a34e088f59"},
+    "duotone": {"id":"dl_9117d02ad8f843c5be5d"},
+    "fill": {"id":"dl_8d1590802a3d405c8ae9"},
+    "light": {"id":"dl_9884db232f2b4dd0b63c"},
+    "thin": {"id":"dl_e930d42a44974384a5b7"}
+  }
+}

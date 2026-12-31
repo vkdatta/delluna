@@ -1,0 +1,12 @@
+{
+  "tags": ["perspective"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1a87bd5760614e3f9a52"},
+    "bold": {"id":"dl_857d46caab824aff8f56"},
+    "duotone": {"id":"dl_5e266d6dc89f409eb870"},
+    "fill": {"id":"dl_03dba3c6cb8849ae8034"},
+    "light": {"id":"dl_7a478f10893e43c3a81f"},
+    "thin": {"id":"dl_ec6cbea1377d41d2aa04"}
+  }
+}

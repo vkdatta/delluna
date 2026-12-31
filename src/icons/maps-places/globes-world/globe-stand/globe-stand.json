@@ -1,0 +1,12 @@
+{
+  "tags": ["globe", "stand"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b106e72d7b534ff59d5e"},
+    "bold": {"id":"dl_ac27d72f81dc490ca994"},
+    "duotone": {"id":"dl_ff74581df9394ae4998f"},
+    "fill": {"id":"dl_a20c84183cc14afd9a24"},
+    "light": {"id":"dl_94e859207ccf4746a795"},
+    "thin": {"id":"dl_0a329e858cd74cb69abb"}
+  }
+}

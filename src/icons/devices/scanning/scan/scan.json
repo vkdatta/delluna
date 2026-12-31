@@ -1,0 +1,12 @@
+{
+  "tags": ["scan"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a1bc98aaf115437d83cb"},
+    "bold": {"id":"dl_b40cbf01696fb71adb66"},
+    "duotone": {"id":"dl_8c89c9e5a9e302629860"},
+    "fill": {"id":"dl_90ac63c87210a991c9f0"},
+    "light": {"id":"dl_7e79b694da9e873ea2c4"},
+    "thin": {"id":"dl_e8a2952ce1fb3fef70fe"}
+  }
+}

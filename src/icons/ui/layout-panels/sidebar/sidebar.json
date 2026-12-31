@@ -1,0 +1,12 @@
+{
+  "tags": ["sidebar"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_470cbd83be69b8eb7599"},
+    "bold": {"id":"dl_88e5e2f834157ae6666b"},
+    "duotone": {"id":"dl_ba8a579bbb861cfa6daf"},
+    "fill": {"id":"dl_0057728ec795b57d98ce"},
+    "light": {"id":"dl_2e34f868d7b2f9389184"},
+    "thin": {"id":"dl_633ce6b6bd1d03962c34"}
+  }
+}

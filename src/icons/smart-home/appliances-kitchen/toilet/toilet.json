@@ -1,0 +1,12 @@
+{
+  "tags": ["toilet"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1d6562ec993342d8b5fe"},
+    "bold": {"id":"dl_05c6e39ea74766bd1bfe"},
+    "duotone": {"id":"dl_8eed98646e73c64192a6"},
+    "fill": {"id":"dl_caaa158e197e22416049"},
+    "light": {"id":"dl_54bb5fa0c442e01bc781"},
+    "thin": {"id":"dl_710cc1de60c5fcebffed"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["book", "open"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_59e2e1d0180247abba0d"},
+    "bold": {"id":"dl_f6bcc56343494b77aada"},
+    "duotone": {"id":"dl_fd0417010aa34da29897"},
+    "fill": {"id":"dl_320644072af84426a782"},
+    "light": {"id":"dl_f2d44744a56b40f4a1ab"},
+    "thin": {"id":"dl_84c88ecc380b42be9231"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["device", "tablet", "camera"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_57ea7fc3c99f4690a927"},
+    "bold": {"id":"dl_172386062a8a4398b2b6"},
+    "duotone": {"id":"dl_6158793358b14038a701"},
+    "fill": {"id":"dl_ef293cdac00b4e6eaf37"},
+    "light": {"id":"dl_16ac3c1127c14b4699dc"},
+    "thin": {"id":"dl_9f60e352a67543879e6d"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["browser"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c49c303f41254c329a9e"},
+    "bold": {"id":"dl_cab50d3192164c6a8a34"},
+    "duotone": {"id":"dl_afce4a3d89314cacb9ae"},
+    "fill": {"id":"dl_73774f14855440fca7a1"},
+    "light": {"id":"dl_32cacd7d08464e80a949"},
+    "thin": {"id":"dl_fbdbd84e1f4349b081d2"}
+  }
+}

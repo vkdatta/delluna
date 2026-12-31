@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "dollar"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ff232ce2cd3346d0bf86"},
+    "bold": {"id":"dl_42bff867295546678cb1"},
+    "duotone": {"id":"dl_cbd8eaff1fbb4287bc3b"},
+    "fill": {"id":"dl_1375f2dc26044b448108"},
+    "light": {"id":"dl_4cf37938cada44f0a25f"},
+    "thin": {"id":"dl_ca2f967e0dc948b49dd1"}
+  }
+}

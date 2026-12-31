@@ -1,0 +1,12 @@
+{
+  "tags": ["sock"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_69d23ea84aab472c5864"},
+    "bold": {"id":"dl_2770d8cdd80b9e5ec2e8"},
+    "duotone": {"id":"dl_bb72766d1e141887ab38"},
+    "fill": {"id":"dl_a2d8c909a03e22b2fe7a"},
+    "light": {"id":"dl_ed9654edce738769c7e4"},
+    "thin": {"id":"dl_dec234aa5e23da52d048"}
+  }
+}

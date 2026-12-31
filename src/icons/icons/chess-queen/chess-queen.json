@@ -1,0 +1,12 @@
+{
+  "tags": ["chess", "queen"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f3ed1b97ce2248faa796"},
+    "bold": {"id":"dl_b19d38f5d9df453e832e"},
+    "duotone": {"id":"dl_4526e8758e5246908873"},
+    "fill": {"id":"dl_e817a449c6624e7aa80f"},
+    "light": {"id":"dl_763bb33f712d41ee82bf"},
+    "thin": {"id":"dl_23cbefb16deb44498c55"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["presentation", "chart"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c7c35a5acdf84109826c"},
+    "bold": {"id":"dl_7b64e663d2d9471cb0c0"},
+    "duotone": {"id":"dl_3a1bce5ab88c4f72b998"},
+    "fill": {"id":"dl_4340f56ad0cf4bb59eff"},
+    "light": {"id":"dl_effa7880a7214de79e71"},
+    "thin": {"id":"dl_ccf195a849c9494da69c"}
+  }
+}

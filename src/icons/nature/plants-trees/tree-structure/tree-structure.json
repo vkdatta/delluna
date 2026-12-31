@@ -1,0 +1,12 @@
+{
+  "tags": ["tree", "structure"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e81365e6a41a2ac6064c"},
+    "bold": {"id":"dl_eac672bd2310776bfa07"},
+    "duotone": {"id":"dl_9b2f880bed2ef74fb75e"},
+    "fill": {"id":"dl_4adde58c70ef66adedbf"},
+    "light": {"id":"dl_e1fce9cfd32387ee64fa"},
+    "thin": {"id":"dl_d6b4db4ed1ce368664dd"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["shrimp"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ecb60117bf6245e99252"},
+    "bold": {"id":"dl_bcc8484b67a791b791e5"},
+    "duotone": {"id":"dl_a369ae43ea98cf931b0d"},
+    "fill": {"id":"dl_8fa66182d820bceb8b14"},
+    "light": {"id":"dl_99ebea408e840e93afd6"},
+    "thin": {"id":"dl_d5f0ecfb13482dd0e053"}
+  }
+}

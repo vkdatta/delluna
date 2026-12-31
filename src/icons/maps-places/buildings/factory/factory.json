@@ -1,0 +1,12 @@
+{
+  "tags": ["factory"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2e2f972cae464be0bdc8"},
+    "bold": {"id":"dl_d6a2f6d282e9499b8f5a"},
+    "duotone": {"id":"dl_718736363516437f96dc"},
+    "fill": {"id":"dl_d2f412e63c074e108d0d"},
+    "light": {"id":"dl_8d847f627bd141abac4c"},
+    "thin": {"id":"dl_9226995c1ed84ba2af03"}
+  }
+}

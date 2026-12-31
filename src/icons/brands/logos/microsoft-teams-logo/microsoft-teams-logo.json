@@ -1,0 +1,12 @@
+{
+  "tags": ["microsoft", "teams", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e8f7887de6e9411ab75d"},
+    "bold": {"id":"dl_665c1c02d9b0487283b0"},
+    "duotone": {"id":"dl_a5dfdc00a59045288165"},
+    "fill": {"id":"dl_6c3b84aa2d2c4a3b89cd"},
+    "light": {"id":"dl_bdf127373a824d97b9a6"},
+    "thin": {"id":"dl_065be7538ba943a7b035"}
+  }
+}

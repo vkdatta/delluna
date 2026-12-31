@@ -1,0 +1,12 @@
+{
+  "tags": ["wheelchair"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_478e1c2a65c1c8737e1a"},
+    "bold": {"id":"dl_845eb81d4ce6c2cb23b8"},
+    "duotone": {"id":"dl_a82953b99adeb653111a"},
+    "fill": {"id":"dl_6376be7dce225137c861"},
+    "light": {"id":"dl_6931f64a5ddcb97fb027"},
+    "thin": {"id":"dl_2d01c735ad5b4fa23309"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["selection", "foreground"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c064db91e962b310a0be"},
+    "bold": {"id":"dl_6b9b97c218c195874f6d"},
+    "duotone": {"id":"dl_bb020498c4ead7aae6fd"},
+    "fill": {"id":"dl_5b5176499b33dc821860"},
+    "light": {"id":"dl_8f4df02523ff1230dec2"},
+    "thin": {"id":"dl_3b321168b67fc1d793ed"}
+  }
+}

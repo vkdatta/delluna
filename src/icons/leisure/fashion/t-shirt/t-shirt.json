@@ -1,0 +1,12 @@
+{
+  "tags": ["t", "shirt"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ac8f8ddb8617d9bf8811"},
+    "bold": {"id":"dl_10d355e6423900a16300"},
+    "duotone": {"id":"dl_2920cf4b6963e3df2228"},
+    "fill": {"id":"dl_3fffd29f33de113a78c5"},
+    "light": {"id":"dl_35b58dc0c408cc36e7c4"},
+    "thin": {"id":"dl_f547eaffca8d5ed41c55"}
+  }
+}

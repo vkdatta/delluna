@@ -1,0 +1,12 @@
+{
+  "tags": ["chair"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dd8d2a0dfd2044cc8bad"},
+    "bold": {"id":"dl_cf1d060d45c04cf0805b"},
+    "duotone": {"id":"dl_c4416fc9b3d34f959a3c"},
+    "fill": {"id":"dl_c4de70eeb3684a7ca2f5"},
+    "light": {"id":"dl_135fd56416da487d975b"},
+    "thin": {"id":"dl_5172f44321a943c19569"}
+  }
+}

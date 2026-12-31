@@ -1,0 +1,12 @@
+{
+  "tags": ["stripe", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_1d42e818101bcaf92100"},
+    "bold": {"id":"dl_af3e39d97fd76ba754ec"},
+    "duotone": {"id":"dl_e918007c670e07f29c67"},
+    "fill": {"id":"dl_0a69fa7624eaabe44855"},
+    "light": {"id":"dl_99be65c427bf869a19b3"},
+    "thin": {"id":"dl_60914e79597a2dfbc5f2"}
+  }
+}

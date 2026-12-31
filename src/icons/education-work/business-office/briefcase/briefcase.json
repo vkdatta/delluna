@@ -1,0 +1,12 @@
+{
+  "tags": ["briefcase"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_109158fa36e143a0b9f0"},
+    "bold": {"id":"dl_c2dbd1c7725e416389ba"},
+    "duotone": {"id":"dl_7c5da54ec0ac41c097a3"},
+    "fill": {"id":"dl_dbd21a2440cf42b98d53"},
+    "light": {"id":"dl_73821e8b628a42c6a589"},
+    "thin": {"id":"dl_97751cf85f7f43089388"}
+  }
+}

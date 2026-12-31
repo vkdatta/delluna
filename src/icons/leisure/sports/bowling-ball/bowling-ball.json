@@ -1,0 +1,12 @@
+{
+  "tags": ["bowling", "ball"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ba3618fca72c4dc99d34"},
+    "bold": {"id":"dl_6f330d0708e64569ae63"},
+    "duotone": {"id":"dl_6d968496d4db4701909f"},
+    "fill": {"id":"dl_c8008623908542af865c"},
+    "light": {"id":"dl_160931d596e84f33a01f"},
+    "thin": {"id":"dl_841b60a78e904b778280"}
+  }
+}

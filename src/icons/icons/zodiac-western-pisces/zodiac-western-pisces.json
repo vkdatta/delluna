@@ -1,0 +1,12 @@
+{
+  "tags": ["zodiac", "western", "pisces"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ef15a704c0404ead857a"},
+    "bold": {"id":"dl_09b25935b7f04451be3c"},
+    "duotone": {"id":"dl_4393d4268cff4505bd09"},
+    "fill": {"id":"dl_6ad5b3a9e4ae461f98bf"},
+    "light": {"id":"dl_18e67ee09033422ea1bc"},
+    "thin": {"id":"dl_f118157c919b42108560"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["messenger", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_dfad81a8e99d45b19fad"},
+    "bold": {"id":"dl_c22ec784c35043e5a371"},
+    "duotone": {"id":"dl_053dde2f7eba4afa92c3"},
+    "fill": {"id":"dl_9d5c699d28bd4499a90b"},
+    "light": {"id":"dl_91b2cd5d4c964f638c16"},
+    "thin": {"id":"dl_8dd6d273c16244189386"}
+  }
+}

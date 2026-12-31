@@ -1,0 +1,12 @@
+{
+  "tags": ["popsicle"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f0284a2ef00647358da1"},
+    "bold": {"id":"dl_b11efeceecd24a5aabf5"},
+    "duotone": {"id":"dl_f6823ab6c38a434e9612"},
+    "fill": {"id":"dl_f941a69b47644331ba92"},
+    "light": {"id":"dl_2f8413dc165e45f0a41e"},
+    "thin": {"id":"dl_a2d0be00aae5408989cb"}
+  }
+}

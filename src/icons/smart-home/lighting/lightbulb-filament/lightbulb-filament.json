@@ -1,0 +1,12 @@
+{
+  "tags": ["lightbulb", "filament"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_4da6dfe3acf342dd9b80"},
+    "bold": {"id":"dl_ef0c8acc11ef451f91b9"},
+    "duotone": {"id":"dl_f12433efbf0b47ceb133"},
+    "fill": {"id":"dl_0106aeda077d41548c40"},
+    "light": {"id":"dl_658122f4508a4d0592d2"},
+    "thin": {"id":"dl_eee3685c44484e1cac95"}
+  }
+}

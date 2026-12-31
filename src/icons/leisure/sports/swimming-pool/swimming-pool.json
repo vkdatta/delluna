@@ -1,0 +1,12 @@
+{
+  "tags": ["swimming", "pool"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8f27393fad4de5b48d2a"},
+    "bold": {"id":"dl_38fc03ecaf42954577a9"},
+    "duotone": {"id":"dl_d301439a97c997c8130a"},
+    "fill": {"id":"dl_8926d25fb713c051c27f"},
+    "light": {"id":"dl_5078c378f2470ec1e338"},
+    "thin": {"id":"dl_69a23d4b5d935d9c26e1"}
+  }
+}

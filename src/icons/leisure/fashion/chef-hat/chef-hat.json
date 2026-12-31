@@ -1,0 +1,12 @@
+{
+  "tags": ["chef", "hat"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2578dd8c81cb42849934"},
+    "bold": {"id":"dl_44bf5fff5aca49409293"},
+    "duotone": {"id":"dl_172bf75fb7944fe0aea5"},
+    "fill": {"id":"dl_75227c1f037145e49a61"},
+    "light": {"id":"dl_3dacabe374484a38b96f"},
+    "thin": {"id":"dl_30d747ee525b4bdbaee2"}
+  }
+}

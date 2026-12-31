@@ -1,0 +1,12 @@
+{
+  "tags": ["farm"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_de3abfac2bd84349baca"},
+    "bold": {"id":"dl_ad49bfd308354c16a1c6"},
+    "duotone": {"id":"dl_818673b0fc4b4e7fa2f4"},
+    "fill": {"id":"dl_35d7718d37864785af29"},
+    "light": {"id":"dl_799b84e4d7a9499998f8"},
+    "thin": {"id":"dl_20167713f54f490d8cc9"}
+  }
+}

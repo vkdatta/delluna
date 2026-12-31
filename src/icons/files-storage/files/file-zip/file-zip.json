@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "zip"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_21dd07da9f404d9e99ec"},
+    "bold": {"id":"dl_df67dcc4967b41c9bcaf"},
+    "duotone": {"id":"dl_5d3ce550156347f5ad5a"},
+    "fill": {"id":"dl_4e477be4cffb485b985a"},
+    "light": {"id":"dl_ef9466bb28c2400b8294"},
+    "thin": {"id":"dl_f0df06cb2ccb4a199d36"}
+  }
+}

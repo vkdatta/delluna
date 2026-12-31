@@ -1,0 +1,12 @@
+{
+  "tags": ["gif"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8f173b1e3b2445a2b635"},
+    "bold": {"id":"dl_5820332f3b9046d59f15"},
+    "duotone": {"id":"dl_5061e7a4e73d4caeae06"},
+    "fill": {"id":"dl_5272d5f761e849ec8bf0"},
+    "light": {"id":"dl_435b87d7db334be896e7"},
+    "thin": {"id":"dl_6b8000722b384f8fbff6"}
+  }
+}

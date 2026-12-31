@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "tsx"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3ea0979fcb064a58bce3"},
+    "bold": {"id":"dl_4178ec6f411b4c5f8c31"},
+    "duotone": {"id":"dl_1bfd2c1e085f4c4d8eae"},
+    "fill": {"id":"dl_063a3bb56a044bf3b581"},
+    "light": {"id":"dl_8c33f5bb360443bba181"},
+    "thin": {"id":"dl_512b9f68372f416fb827"}
+  }
+}

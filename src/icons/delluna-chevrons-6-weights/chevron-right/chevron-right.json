@@ -1,0 +1,12 @@
+{
+  "tags": ["chevron", "right"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_70cd1c7ec4b0b46102f8"},
+    "bold": {"id":"dl_c5bd795e67d849d6abaf"},
+    "duotone": {"id":"dl_3ed0bc27c05f4a89bcf6"},
+    "fill": {"id":"dl_c0f11b690c8742519a03"},
+    "light": {"id":"dl_0cd384d1bfd843dcbaca"},
+    "thin": {"id":"dl_07df7493e146449badbe"}
+  }
+}

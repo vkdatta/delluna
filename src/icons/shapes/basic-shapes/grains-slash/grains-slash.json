@@ -1,0 +1,12 @@
+{
+  "tags": ["grains", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9bd5f59c149a4927a125"},
+    "bold": {"id":"dl_91670d3057244bd5a828"},
+    "duotone": {"id":"dl_77e51f9ac2b7459f90a6"},
+    "fill": {"id":"dl_6edd05994a6c477bb6bd"},
+    "light": {"id":"dl_aeacc8f5892a4d84baec"},
+    "thin": {"id":"dl_b78f5c0af9dc48078dcd"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["soccer", "ball"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ec1333a782c6c08b364f"},
+    "bold": {"id":"dl_3ec760e72f7b01e95dfb"},
+    "duotone": {"id":"dl_b3f372e2e55de9eb12f3"},
+    "fill": {"id":"dl_878426284e310447498f"},
+    "light": {"id":"dl_86ad02b5cae9db3c6117"},
+    "thin": {"id":"dl_8716d7bfe34d97681c94"}
+  }
+}

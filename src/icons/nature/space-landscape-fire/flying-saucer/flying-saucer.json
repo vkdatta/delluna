@@ -1,0 +1,12 @@
+{
+  "tags": ["flying", "saucer"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_58b4c65526d0425b9c2c"},
+    "bold": {"id":"dl_21f3e9b330084cebab3a"},
+    "duotone": {"id":"dl_f83af0289ebc48caa1b7"},
+    "fill": {"id":"dl_e7f96558ecce4d5e8675"},
+    "light": {"id":"dl_56b223a73a3d471f8c37"},
+    "thin": {"id":"dl_33e9945018034fe59aeb"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["hard", "drive"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ea5e7c000d154ecd90aa"},
+    "bold": {"id":"dl_ad9d46ee58db4783824a"},
+    "duotone": {"id":"dl_6c8a1c1013bd4949a0c3"},
+    "fill": {"id":"dl_f4962c8899454dc7a69d"},
+    "light": {"id":"dl_01929401c26a47dd916e"},
+    "thin": {"id":"dl_b828dce2a9734ea4ab10"}
+  }
+}

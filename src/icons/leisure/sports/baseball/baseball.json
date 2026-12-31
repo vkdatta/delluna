@@ -1,0 +1,12 @@
+{
+  "tags": ["baseball"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c6c6c405fb764499917f"},
+    "bold": {"id":"dl_5fbd2db381fb4b74a1cc"},
+    "duotone": {"id":"dl_d1d91458247e45a4aa7f"},
+    "fill": {"id":"dl_7f71bb70666e46129d5e"},
+    "light": {"id":"dl_04183be94f7442808ddc"},
+    "thin": {"id":"dl_0ed3998b6f2d4418b2aa"}
+  }
+}

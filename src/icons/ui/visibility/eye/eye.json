@@ -1,0 +1,12 @@
+{
+  "tags": ["eye"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_77f70c206c6a472e80a5"},
+    "bold": {"id":"dl_095f51394d324875847f"},
+    "duotone": {"id":"dl_8c9f296442044c1b8f9a"},
+    "fill": {"id":"dl_10ca408065a04ff3bd23"},
+    "light": {"id":"dl_4ef7c109a7aa4be2a2c8"},
+    "thin": {"id":"dl_8e06c018985a4e29a34d"}
+  }
+}

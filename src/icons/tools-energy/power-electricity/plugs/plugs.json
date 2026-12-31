@@ -1,0 +1,12 @@
+{
+  "tags": ["plugs"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2403fe24f1a54e9cb22f"},
+    "bold": {"id":"dl_0481c12390e744e693a0"},
+    "duotone": {"id":"dl_0b747fa43c45462196c1"},
+    "fill": {"id":"dl_9990da2cdfbb4bad97c9"},
+    "light": {"id":"dl_3829e40911184ab3b12a"},
+    "thin": {"id":"dl_fe93f37817054b3f8a02"}
+  }
+}

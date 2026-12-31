@@ -1,0 +1,12 @@
+{
+  "tags": ["notion", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_56845ab692944d56b30a"},
+    "bold": {"id":"dl_ef7d911f419f4e8fbc05"},
+    "duotone": {"id":"dl_62575c73e16d4836938a"},
+    "fill": {"id":"dl_52985aba6af549138314"},
+    "light": {"id":"dl_9b188cbf5375400fa2b1"},
+    "thin": {"id":"dl_89fe07272b2e4a839f72"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["currency", "rub"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f1eea9876b954e04bee8"},
+    "bold": {"id":"dl_e2b97b7ace404467ae66"},
+    "duotone": {"id":"dl_ab2e6a66a1d247e6a31d"},
+    "fill": {"id":"dl_f124a87571d141f99368"},
+    "light": {"id":"dl_3d1c456d4f704b0a8037"},
+    "thin": {"id":"dl_635c87a5f1144ea88346"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["high", "definition"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_df89a8926a6b4d8bacc0"},
+    "bold": {"id":"dl_4f3ae9328a024202aab2"},
+    "duotone": {"id":"dl_ebee83097b4849e28d4b"},
+    "fill": {"id":"dl_628c0f43bda848d7bd52"},
+    "light": {"id":"dl_8b2fbe0ed5ec40328ffa"},
+    "thin": {"id":"dl_5557ca1f61454107bbe9"}
+  }
+}

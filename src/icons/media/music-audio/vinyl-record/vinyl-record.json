@@ -1,0 +1,12 @@
+{
+  "tags": ["vinyl", "record"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_61d0c28f64d0273a15dd"},
+    "bold": {"id":"dl_07e5e485e713a71a4f2f"},
+    "duotone": {"id":"dl_092ed70b58c745d48e47"},
+    "fill": {"id":"dl_98daa2d600be732cd980"},
+    "light": {"id":"dl_4aa01ec236521858c9bd"},
+    "thin": {"id":"dl_9f3dbc3e2d1c389bf8d7"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tags": ["list", "heart"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ecd49ebf9e854e55b041"},
+    "bold": {"id":"dl_4fb5cdbe0b5c4dbf9501"},
+    "duotone": {"id":"dl_8091256ea5d545bca344"},
+    "fill": {"id":"dl_91183aa6dc3a476f8265"},
+    "light": {"id":"dl_8b17967d10df4972901a"},
+    "thin": {"id":"dl_61006c49da924e9da583"}
+  }
+}

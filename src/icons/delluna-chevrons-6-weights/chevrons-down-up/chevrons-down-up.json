@@ -1,0 +1,12 @@
+{
+  "tags": ["chevrons", "down", "up"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_701eabb04e98410ca71a"},
+    "bold": {"id":"dl_d1d85aba20234552abfa"},
+    "duotone": {"id":"dl_d9f416cac3554d3aa023"},
+    "fill": {"id":"dl_3974d0bfcb0d4332a884"},
+    "light": {"id":"dl_35e8f893525c46ef9c15"},
+    "thin": {"id":"dl_4eaade6a0c90481f8a9c"}
+  }
+}

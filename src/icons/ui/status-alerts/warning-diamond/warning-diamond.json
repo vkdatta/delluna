@@ -1,0 +1,12 @@
+{
+  "tags": ["warning", "diamond"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_d7692e16d511e4b40e13"},
+    "bold": {"id":"dl_c6c24379ac96049559d7"},
+    "duotone": {"id":"dl_1de0068bdf7128e3ed23"},
+    "fill": {"id":"dl_c24e78dc07a795fc4528"},
+    "light": {"id":"dl_e1da4a3c57e06512000b"},
+    "thin": {"id":"dl_4dc6809fd81f8e9d4556"}
+  }
+}

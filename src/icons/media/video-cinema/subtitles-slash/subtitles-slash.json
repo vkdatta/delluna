@@ -1,0 +1,12 @@
+{
+  "tags": ["subtitles", "slash"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_702ce60373321dbae6e8"},
+    "bold": {"id":"dl_7f4b049190958d9cac18"},
+    "duotone": {"id":"dl_dc4eab341f404e5e5cf6"},
+    "fill": {"id":"dl_9e57af083047f1d91a71"},
+    "light": {"id":"dl_6d5c39f4565c4bba7430"},
+    "thin": {"id":"dl_a06e7d21346dfa6aac42"}
+  }
+}

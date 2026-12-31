@@ -1,0 +1,12 @@
+{
+  "tags": ["sneaker", "move"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9f3f982c08d174e999a9"},
+    "bold": {"id":"dl_62d27eab8d02eb393e03"},
+    "duotone": {"id":"dl_1451efe174da92f7c281"},
+    "fill": {"id":"dl_85172d5cf94b4c01aa6a"},
+    "light": {"id":"dl_3ce0d5aa345294803e31"},
+    "thin": {"id":"dl_a35ea31a33bd6e4721a9"}
+  }
+}

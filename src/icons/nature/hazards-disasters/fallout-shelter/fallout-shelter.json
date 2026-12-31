@@ -1,0 +1,12 @@
+{
+  "tags": ["fallout", "shelter"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_b5d1f442f13f4a5197c6"},
+    "bold": {"id":"dl_7061414af4024fdcb310"},
+    "duotone": {"id":"dl_a1486f53f08847afa925"},
+    "fill": {"id":"dl_18534b2c971a4efcb0fb"},
+    "light": {"id":"dl_017885277e314e56b859"},
+    "thin": {"id":"dl_d53252257ff04cc29480"}
+  }
+}

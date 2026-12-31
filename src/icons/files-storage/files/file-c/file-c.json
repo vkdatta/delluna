@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "c"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_5c7efbe0c5b04907955e"},
+    "bold": {"id":"dl_ea697ae4ce8c492c9616"},
+    "duotone": {"id":"dl_d2ca261b958d48ee95f9"},
+    "fill": {"id":"dl_eb48489a82c041c38fce"},
+    "light": {"id":"dl_fc31732803be421ab17b"},
+    "thin": {"id":"dl_bb92bc4e98ae4b2d94fb"}
+  }
+}

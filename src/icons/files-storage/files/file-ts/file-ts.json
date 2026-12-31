@@ -1,0 +1,12 @@
+{
+  "tags": ["file", "ts"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7831bfae50d4402fb9a9"},
+    "bold": {"id":"dl_0dac66fcc84441cfb3cf"},
+    "duotone": {"id":"dl_3fcf6a1ed79f48cbbcc6"},
+    "fill": {"id":"dl_00403688826744e8af0d"},
+    "light": {"id":"dl_62360c9f907d40dfaef7"},
+    "thin": {"id":"dl_73b4d7d2137f4cd98c22"}
+  }
+}

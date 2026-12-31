@@ -1,0 +1,12 @@
+{
+  "tags": ["horse"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_af6df556eacf48d8b55d"},
+    "bold": {"id":"dl_4b0031e42f214eb9838b"},
+    "duotone": {"id":"dl_c445ab8b872f4a7da030"},
+    "fill": {"id":"dl_7c4c843d0b8d42feb3c6"},
+    "light": {"id":"dl_7c6b3a3598aa4e26bc02"},
+    "thin": {"id":"dl_9e994a19339842ef8166"}
+  }
+}

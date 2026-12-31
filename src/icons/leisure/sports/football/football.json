@@ -1,0 +1,12 @@
+{
+  "tags": ["football"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8a6ef5950d9a4f8bb9c0"},
+    "bold": {"id":"dl_b284be2341534e71bde2"},
+    "duotone": {"id":"dl_81cbd212bacf4bc9a2ba"},
+    "fill": {"id":"dl_e5212412b8314fff8d06"},
+    "light": {"id":"dl_cac9ea24158b40eeb2a0"},
+    "thin": {"id":"dl_78baa5a5ec5149c7bab5"}
+  }
+}

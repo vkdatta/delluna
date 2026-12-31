@@ -1,0 +1,12 @@
+{
+  "tags": ["person", "simple", "run"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_607ba61c4e81462f9802"},
+    "bold": {"id":"dl_b8846ba6eb314ecdabbc"},
+    "duotone": {"id":"dl_9be83f8844644a9fb176"},
+    "fill": {"id":"dl_e400ae051fee4e56a64b"},
+    "light": {"id":"dl_27aee27f5f9f4ecc846c"},
+    "thin": {"id":"dl_145e117c18104214b5d3"}
+  }
+}

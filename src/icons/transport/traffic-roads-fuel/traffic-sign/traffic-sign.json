@@ -1,0 +1,12 @@
+{
+  "tags": ["traffic", "sign"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_599db372ce333e9ec5c9"},
+    "bold": {"id":"dl_7bdfb0060395d61ef05f"},
+    "duotone": {"id":"dl_5d75d84626ea5e3d6739"},
+    "fill": {"id":"dl_d0c67a4062dcd7590f6b"},
+    "light": {"id":"dl_57b291e68072cec9fc95"},
+    "thin": {"id":"dl_83be758b9640ec754fd5"}
+  }
+}

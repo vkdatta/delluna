@@ -1,0 +1,12 @@
+{
+  "tags": ["coin", "vertical"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_e7d2b2f97c3a4da1a60a"},
+    "bold": {"id":"dl_45b600fff3264eb9b02e"},
+    "duotone": {"id":"dl_cf9f18f330a34313a22c"},
+    "fill": {"id":"dl_ac7f398fa54b4b66bfa7"},
+    "light": {"id":"dl_afd2f66cb99e4ed59f08"},
+    "thin": {"id":"dl_eda796eafde0403db215"}
+  }
+}

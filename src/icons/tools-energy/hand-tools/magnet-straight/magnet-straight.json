@@ -1,0 +1,12 @@
+{
+  "tags": ["magnet", "straight"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_c85c792fd3b642cfb3b3"},
+    "bold": {"id":"dl_9cba3e4ad8584d44aeb7"},
+    "duotone": {"id":"dl_ef0d2b5ff78a45249b13"},
+    "fill": {"id":"dl_5de69d358d9f468c8315"},
+    "light": {"id":"dl_29034afdff1744439314"},
+    "thin": {"id":"dl_539713373b0a4acc8a18"}
+  }
+}

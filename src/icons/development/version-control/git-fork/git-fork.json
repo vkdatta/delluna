@@ -1,0 +1,12 @@
+{
+  "tags": ["git", "fork"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_803cc46c75c3424a838b"},
+    "bold": {"id":"dl_ab2c2633a02a43fbb002"},
+    "duotone": {"id":"dl_d7beb6fc5c1a48a2afdd"},
+    "fill": {"id":"dl_5e3bd7126c6449c49ebe"},
+    "light": {"id":"dl_6975c780cd6646fb91b5"},
+    "thin": {"id":"dl_6ac1b9e72b324508bd8e"}
+  }
+}

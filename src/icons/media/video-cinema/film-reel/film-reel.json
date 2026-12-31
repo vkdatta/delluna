@@ -1,0 +1,12 @@
+{
+  "tags": ["film", "reel"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_7cb2fdd715d340b28e1e"},
+    "bold": {"id":"dl_8a6afb5db3ba4ccf9022"},
+    "duotone": {"id":"dl_ffb69aa360284e4cadbb"},
+    "fill": {"id":"dl_29eab8c395af43ffbc0f"},
+    "light": {"id":"dl_219889ae62e648fca36e"},
+    "thin": {"id":"dl_bc4a6e8141794aec8a5d"}
+  }
+}

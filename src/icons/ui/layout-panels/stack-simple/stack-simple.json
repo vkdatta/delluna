@@ -1,0 +1,12 @@
+{
+  "tags": ["stack", "simple"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_3139aab4d36f7e112eb6"},
+    "bold": {"id":"dl_b0f05795a376150d775c"},
+    "duotone": {"id":"dl_542135d6e2a9b648cc99"},
+    "fill": {"id":"dl_ba8b55589ae29ff1ec2c"},
+    "light": {"id":"dl_3e2202341c82a3133d1e"},
+    "thin": {"id":"dl_442007f804b5a045aefc"}
+  }
+}

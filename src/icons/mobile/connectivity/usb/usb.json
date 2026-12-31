@@ -1,0 +1,12 @@
+{
+  "tags": ["usb"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_8725835e6d4e493baf06"},
+    "bold": {"id":"dl_4985330078938a5b034a"},
+    "duotone": {"id":"dl_f3f5b5fa76f86aceb288"},
+    "fill": {"id":"dl_ae1b45e8d61e49e845b5"},
+    "light": {"id":"dl_a88dbc4b69bc26761d6e"},
+    "thin": {"id":"dl_51c8705c219e497960a0"}
+  }
+}

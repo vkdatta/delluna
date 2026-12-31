@@ -1,0 +1,12 @@
+{
+  "tags": ["phosphor", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_a40b0befca7c486f8377"},
+    "bold": {"id":"dl_1ef7d55b9c6349e3b4ef"},
+    "duotone": {"id":"dl_5f375ec690ba4ce9a9c6"},
+    "fill": {"id":"dl_7d9c7576513349c6aea0"},
+    "light": {"id":"dl_ab08bdc88a3e4757b540"},
+    "thin": {"id":"dl_b4e6f5889cb14696bbca"}
+  }
+}

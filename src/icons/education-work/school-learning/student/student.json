@@ -1,0 +1,12 @@
+{
+  "tags": ["student"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_391853948fe6e566f494"},
+    "bold": {"id":"dl_9f9465f70344968c60f6"},
+    "duotone": {"id":"dl_ff21f623ba146a77cf0e"},
+    "fill": {"id":"dl_db8ba9083cce084154d1"},
+    "light": {"id":"dl_98723890b921f9244a8a"},
+    "thin": {"id":"dl_f55681d04acf37090aa9"}
+  }
+}

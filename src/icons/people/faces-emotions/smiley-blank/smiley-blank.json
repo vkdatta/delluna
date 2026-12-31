@@ -1,0 +1,12 @@
+{
+  "tags": ["smiley", "blank"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_f04d68b0bd45f4b7bd9d"},
+    "bold": {"id":"dl_6a9440223e0c2c506538"},
+    "duotone": {"id":"dl_a379a7d530900583b17e"},
+    "fill": {"id":"dl_14100c7fe62bce85b1be"},
+    "light": {"id":"dl_36f57349ccffe23022be"},
+    "thin": {"id":"dl_0283dd255d870bf2969b"}
+  }
+}

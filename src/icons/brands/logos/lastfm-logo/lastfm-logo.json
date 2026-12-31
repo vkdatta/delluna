@@ -1,0 +1,12 @@
+{
+  "tags": ["lastfm", "logo"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_ce99faf114b94aa0a802"},
+    "bold": {"id":"dl_99829e5a865d491f932b"},
+    "duotone": {"id":"dl_b7f833d840ad40748177"},
+    "fill": {"id":"dl_681ce5868e4b4b40a00b"},
+    "light": {"id":"dl_4a3955a7c5f24474bed7"},
+    "thin": {"id":"dl_9173c3eccf7f4d96b55e"}
+  }
+}

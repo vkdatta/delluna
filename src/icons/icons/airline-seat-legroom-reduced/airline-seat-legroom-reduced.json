@@ -1,0 +1,12 @@
+{
+  "tags": ["airline", "seat", "legroom", "reduced"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_2d8c9c4d0871462482e1"},
+    "bold": {"id":"dl_6ebe0836104d459eaf2d"},
+    "duotone": {"id":"dl_7b179e6ab6984954b8da"},
+    "fill": {"id":"dl_b03bf518e5ab56e36841"},
+    "light": {"id":"dl_2d876e1cdae744bdb8f6"},
+    "thin": {"id":"dl_b038141e817e47c9813c"}
+  }
+}

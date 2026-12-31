@@ -1,0 +1,12 @@
+{
+  "tags": ["trend", "up"],
+  "categories": [],
+  "styles": {
+    "normal": {"id":"dl_9dbf542624ec8dfe3fb7"},
+    "bold": {"id":"dl_3714e0e90e2eea5c4891"},
+    "duotone": {"id":"dl_b0769ebea57fbb8efc09"},
+    "fill": {"id":"dl_e20253046da5d729b9c2"},
+    "light": {"id":"dl_523f5070e49d3ced499f"},
+    "thin": {"id":"dl_74559ef90032de1c19d7"}
+  }
+}
