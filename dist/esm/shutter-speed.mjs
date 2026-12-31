@@ -1,0 +1,6 @@
+export const name="shutter-speed";
+export const id="dl_5fd7e9aec2ae7e694049";
+export const url=new URL("../icons/media/photography-camera/shutter-speed/shutter-speed.svg?v=ac9c0f4d4c47bbc9e2bcdca69e41e4027699833d953f2a975995dd1f4dea72df",import.meta.url).href;
+export async function svg(){return fetch(url).then(r=>{if(!r.ok)throw new Error(`Delluna icon fetch failed: HTTP ${r.status}`);return r.text()})}
+const icon={name,id,url,svg};
+export default icon;
