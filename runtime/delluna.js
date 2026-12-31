@@ -220,7 +220,7 @@
         if (item && item.filename) {
             return item.filename;
         }
-        return `icons/${name}.svg`;
+        return `${name}.svg`;
     }
 
     function normalizeIconPath(file) {
@@ -229,8 +229,7 @@
             .replace(/^dist\/icons\//i, '')
             .replace(/^dist\//i, '')
             .replace(/^src\/icons\//i, '')
-            .replace(/^src\/dist\//i, '')
-            .replace(/^icons\//i, '');
+            .replace(/^src\/dist\//i, '');
     }
 
     async function url(name) {
