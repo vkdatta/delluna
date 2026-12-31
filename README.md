@@ -144,3 +144,29 @@ Override 2, HTML attributes (these win over CSS):
 ```
 
 `badge-size` in `%` scales with the icon; in `px` it stays fixed. `delluna-full.js` does not render badges.
+
+### Text instead of an icon: `main-text` and `badge-text`
+
+Either part of the icon can be plain text, so there are four combinations:
+
+```html
+<delluna-icon name="folder"      badge="star-fill"></delluna-icon>   <!-- icon  + icon badge -->
+<delluna-icon name="folder"      badge-text="10>_escmp"></delluna-icon>   <!-- icon  + text badge -->
+<delluna-icon main-text="OK"     badge="star-fill"></delluna-icon>   <!-- text  + icon badge -->
+<delluna-icon main-text="OK"     badge-text="x2"></delluna-icon>     <!-- text  + text badge -->
+```
+
+- `badge-text` shows exactly the text you write. (`badge` is an icon *name* and is looked up in the registry.)
+  `main-text` does the same for the main icon, so `name` is not needed.
+- If both are given, the text wins: `badge-text` over `badge`, `main-text` over `name`. Text that is empty or only
+  spaces counts as not given.
+- **Line breaks:** write `>_esc` where the line should break. `badge-text="10>_escmp"` shows `10` above `mp`.
+  A real newline inside the attribute works too. At most 6 lines and 120 characters are drawn.
+- The text is drawn in the `classy` font, sized to fill the icon. The runtime declares the font itself unless the page
+  already has a `classy` font face; use `Delluna.configure({ fontUrl: "..." })` to host it yourself.
+- Everything else works as for icons: `color`, `background`, `variant`, `motion`, and for the badge `badge-size`,
+  `badge-position`, `badge-color`, `badge-bg`, `badge-cut` and `badge-gap`.
+- Needs `delluna.js` (and `delluna.css` for badges). `delluna-full.js` renders neither badges nor text.
+
+The Studio **Combo maker** builds these for you (icon or text for the main part and for the badge) and also gives the
+CSS and SVG forms, or registers the result as a normal icon.

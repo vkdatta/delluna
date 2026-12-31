@@ -197,6 +197,63 @@ try {
   assert(!runtimeSource.includes('if(Delluna.baseUrl)'), 'Runtime getBase still references Delluna before initialization');
   assert(runtimeSource.includes('registry/shards/'), 'Runtime registry shard path is missing');
 
+  // ------------------------------------------------------------------ text: main-text / badge-text / >_esc
+  {
+    const makeEl = attrs => {
+      const a = { ...attrs };
+      return { style: {}, _a: a, innerHTML: '', children: [], isConnected: true,
+        getAttribute: k => (k in a ? a[k] : null), hasAttribute: k => k in a, setAttribute: (k, v) => { a[k] = String(v); }, removeAttribute: k => { delete a[k]; },
+        querySelector: () => null, appendChild(n) { this.children.push(n); }, dispatchEvent() {}, remove() { const i = tags.indexOf(this); if (i >= 0) tags.splice(i, 1); } };
+    };
+    let els = [];
+    const win = {};
+    const canvas = { getContext: () => ({ measureText: s => ({ actualBoundingBoxLeft: s.length * 30, actualBoundingBoxRight: s.length * 30, actualBoundingBoxAscent: 70, actualBoundingBoxDescent: /[gpqyj]/.test(s) ? 25 : 0 }) }) };
+    const tags = [];
+    const doc = { currentScript: null, head: { appendChild: n => tags.push(n) }, documentElement: { appendChild: n => tags.push(n) }, getElementById: id => tags.find(t => t.id === id) || null,
+      createElement: t => (t === 'canvas' ? canvas : makeEl({})), querySelectorAll: () => els, addEventListener() {}, fonts: { load: async () => [], [Symbol.iterator]: function* () {} } };
+    const icon = '<svg viewBox="0 0 24 24"><path d="M1 1h2"/></svg>';
+    const ctx = vm.createContext({ window: win, document: doc, customElements: { get: () => undefined, define() {} }, MutationObserver: class { observe() {} }, HTMLElement: class {}, CustomEvent: class {},
+      console: { ...console, error() {} }, URL, Promise, Map, Set, JSON, Object, Array, String, Number, Math,
+      fetch: async u => (/shards/.test(String(u)) ? { ok: true, json: async () => ({ icons: { folder: { file: 'folder.svg' }, star: { file: 'star.svg' } }, aliases: {} }) } : { ok: true, text: async () => icon }) });
+    vm.runInContext(fs.readFileSync(path.join(root, 'runtime/delluna.js'), 'utf8'), ctx);
+    const D = win.Delluna;
+    D.configure({ baseUrl: 'https://example.test/pkg' });
+
+    assert(D.unescapeText('10>_escmp') === '10\nmp' && D.unescapeText('a>_esc>_escb') === 'a\n\nb' && D.unescapeText('plain') === 'plain', '>_esc is not turned into a line break');
+    const one = await D.renderText('10mp'), two = await D.renderText('10>_escmp');
+    assert((one.match(/<text /g) || []).length === 1 && (two.match(/<text /g) || []).length === 2, 'Text lines are wrong');
+    assert(/font-family="classy[^"]*"/.test(one) && /text-anchor="middle"/.test(one), 'Text is not drawn in classy');
+    assert(await D.renderText('  ') === null && await D.renderText('>_esc') === null, 'Blank text must draw nothing');
+    assert(/a&lt;b&amp;&quot;c&quot;/.test(await D.renderText('a<b&"c"')), 'Text is not XML-escaped');
+    assert((await D.renderText('1>_esc2>_esc3>_esc4>_esc5>_esc6>_esc7')).match(/<text /g).length === 6, 'More than 6 lines were drawn');
+    assert(tags.some(t => t.id === 'delluna-text-font' && /classy/.test(t.textContent)), 'The classy font was not declared');
+    D.configure({ fontUrl: 'https://fonts.test/own.woff2' });
+    await D.renderText('x');
+    assert(tags.some(t => t.id === 'delluna-text-font' && /fonts\.test\/own\.woff2/.test(t.textContent)), 'fontUrl was not used for the classy font');
+
+    const paintOf = async attrs => { const el = makeEl(attrs); els = [el]; D.configure({}); await new Promise(r => setTimeout(r, 20)); return el; };
+    const kind = h => (/<text/.test(h) ? 'text' : /<path/.test(h) ? 'icon' : 'none');
+    const combos = [
+      [{ name: 'folder', badge: 'star' }, 'icon', 'icon'],
+      [{ name: 'folder', 'badge-text': '10>_escmp' }, 'icon', 'text'],
+      [{ 'main-text': 'AB', badge: 'star' }, 'text', 'icon'],
+      [{ 'main-text': 'A>_escB', 'badge-text': 'x' }, 'text', 'text'],
+      [{ name: 'folder', badge: 'star', 'badge-text': 'hi' }, 'icon', 'text'],   // badge-text wins over badge
+      [{ name: 'folder', 'main-text': 'hi' }, 'text', 'none'],                    // main-text wins over name
+      [{ name: 'folder', 'main-text': ' >_esc ' }, 'icon', 'none'],               // blank text falls back to name
+      [{ 'main-text': ' ' }, 'none', 'none']
+    ];
+    for (const [attrs, main, badge] of combos) {
+      const el = await paintOf(attrs);
+      const b = el.children[0];
+      assert(kind(el.innerHTML) === main && (b ? kind(b.innerHTML) : 'none') === badge, `Combo ${JSON.stringify(attrs)} drew main=${kind(el.innerHTML)} badge=${b ? kind(b.innerHTML) : 'none'}, wanted ${main}/${badge}`);
+    }
+    const lined = await paintOf({ name: 'folder', 'badge-text': '10>_escmp' });
+    assert((lined.children[0].innerHTML.match(/<text /g) || []).length === 2, 'badge-text did not break the line at >_esc');
+    const src = fs.readFileSync(path.join(root, 'runtime/delluna.js'), 'utf8');
+    for (const a of ["'main-text'", "'badge-text'"]) assert(src.includes(a), `${a} is not an observed attribute`);
+  }
+
   const figma = fs.readFileSync(path.join(root, 'figma-plugin/code.js'), 'utf8');
   const figmaUi = fs.readFileSync(path.join(root, 'figma-plugin/ui.html'), 'utf8');
   assert(!figma.includes('styles/'), 'Figma plugin still depends on style distributions');
@@ -206,7 +263,7 @@ try {
   fs.rmSync(temp, { recursive: true, force: true });
 }
 
-console.log('Delluna V10 tests passed: organise (family folders, merged metadata, exceptions, nested folders, idempotency), source-first metadata, filename-only public names, family/pointer registry, ESM stubs, style fallback + pointer resolution across node/full/async runtimes, SVG safety, duplicate-name protection, runtime cache normalization, and parseSvg viewBox-origin handling for Material Symbols.');
+console.log('Delluna V10 tests passed: organise (family folders, merged metadata, exceptions, nested folders, idempotency), source-first metadata, filename-only public names, family/pointer registry, ESM stubs, style fallback + pointer resolution across node/full/async runtimes, SVG safety, duplicate-name protection, runtime cache normalization, parseSvg viewBox-origin handling for Material Symbols, and main-text / badge-text (>_esc line breaks, precedence, all four icon/text combos).');
 }
 
 main().catch(error => { console.error(error); process.exit(1); });

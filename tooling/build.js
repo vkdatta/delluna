@@ -59,7 +59,9 @@ function isSafeSVG(value) {
     'vector-effect','xmlns','xmlns:xlink','aria-hidden','role','id','class','href','xlink:href','offset','stop-color',
     'stop-opacity','gradientunits','gradienttransform','patternunits','patterncontentunits','preserveaspectratio',
     'enable-background','filterunits','primitiveunits','result','in','in2','stddeviation','type','values','style',
-    'display','visibility','color-interpolation-filters'
+    'display','visibility','color-interpolation-filters',
+    // text and cut-out icons made by the Studio makers: <text text-anchor>, <mask maskUnits> + mask="url(#id)", outlined text
+    'text-anchor','paint-order','mask','maskunits'
   ]);
 
   const tagPattern = /<\/?([a-zA-Z][\w:-]*)(?:\s+[^<>]*?)?\/?\s*>/g;

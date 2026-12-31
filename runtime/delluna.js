@@ -653,7 +653,11 @@ L${x} ${y1}`;
             return raw;
         }
 
-        const c = resolve(name, extra);
+        return paintParsed(parsed, resolve(name, extra));
+    }
+
+    // Shared by icons and text: variant, weight, motion, colour and background.
+    function paintParsed(parsed, c) {
         const painter = families[c.variant] || styleOg;
 
         let svg = painter(weight(roundify(parsed), mult(c)), c);
@@ -676,6 +680,169 @@ L${x} ${y1}`;
         }
 
         return svg;
+    }
+
+    /*
+     * Text: <delluna-icon main-text="10mp"> and badge-text="10mp".
+     *
+     * The text is drawn as live <text> in the classy font (the font every Delluna icon letter uses), laid out
+     * from the font's real ink metrics on a 256 canvas, exactly like the Studio makers do.
+     *
+     * Line breaks: an attribute value cannot hold a comfortable line break, so write the escape  >_esc
+     *     main-text="10>_escmp"   ->   10
+     *                                  mp
+     * A real newline inside the attribute works too. At most 6 lines and 120 characters are drawn.
+     *
+     * KEEP IN SYNC with DellunaMakers (icons-code/0002-frontend/shared/maker.js): textLines / layoutText.
+     */
+    const TEXT_ESC = '>_esc';
+    const TEXT_FONT_URL = 'https://vkfonts.storage.googleapis.com/classy.woff2';
+    const TEXT_MAX_LINES = 6;
+    const TEXT_MAX_CHARS = 120;
+    const TEXT_FIT = 224;      // the text box inside the 256 canvas
+    const TEXT_SIZE = 85;      // % of that box
+    const TEXT_LINE = 100;     // line pitch, % of the font size
+
+    function unescapeText(value) {
+        return String(value === undefined || value === null ? '' : value)
+            .replace(/\r\n?/g, '\n')
+            .split(TEXT_ESC)
+            .join('\n');
+    }
+
+    function cleanText(value) {
+        return String(value).replace(/\t/g, ' ').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, '');
+    }
+
+    function textLines(value) {
+        const lines = cleanText(unescapeText(value).slice(0, TEXT_MAX_CHARS))
+            .split('\n')
+            .slice(0, TEXT_MAX_LINES)
+            .map(line => line.replace(/\s+$/, ''));
+
+        while (lines.length && !lines[lines.length - 1].trim()) lines.pop();
+        while (lines.length && !lines[0].trim()) lines.shift();
+
+        return lines;
+    }
+
+    function escapeXml(value) {
+        return String(value)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
+
+    let inkContext = null;
+
+    function ink(str) {   // at 100px, around a centred anchor on the baseline
+        if (!inkContext) {
+            inkContext = document.createElement('canvas').getContext('2d');
+        }
+        inkContext.font = '100px classy';
+        inkContext.textAlign = 'center';
+        inkContext.textBaseline = 'alphabetic';
+
+        const m = inkContext.measureText(str);
+        return {
+            l: m.actualBoundingBoxLeft,
+            r: m.actualBoundingBoxRight,
+            a: m.actualBoundingBoxAscent,
+            d: m.actualBoundingBoxDescent
+        };
+    }
+
+    const round3 = n => Math.round(n * 1000) / 1000;
+
+    function layoutText(lines) {
+        const metrics = lines.map(ink);
+        let top = Infinity;
+        let bottom = -Infinity;
+        let width = 0;
+
+        metrics.forEach((q, i) => {
+            if (!lines[i].trim()) return;
+            top = Math.min(top, i * TEXT_LINE - q.a);
+            bottom = Math.max(bottom, i * TEXT_LINE + q.d);
+            width = Math.max(width, q.l + q.r);
+        });
+
+        const height = bottom - top;
+        if (!(width > 0) || !(height > 0)) return null;
+
+        const scale = Math.min(TEXT_FIT / width, TEXT_FIT / height) * TEXT_SIZE / 100;   // canvas units per 100px unit
+        const mid = (top + bottom) / 2;
+        const rows = [];
+
+        lines.forEach((t, i) => {
+            if (!t.trim()) return;
+            rows.push({
+                t,
+                fs: 100 * scale,
+                x: 128 - (metrics[i].r - metrics[i].l) / 2 * scale,
+                y: 128 + (i * TEXT_LINE - mid) * scale
+            });
+        });
+
+        return rows;
+    }
+
+    function classyFace() {
+        try {
+            for (const face of document.fonts) {
+                if (String(face.family).replace(/["']/g, '') === 'classy') return true;
+            }
+        } catch (e) { /* no FontFaceSet: fall through */ }
+        return false;
+    }
+
+    function installFont() {
+        if (document.getElementById('delluna-text-font') || classyFace()) return;
+
+        const style = document.createElement('style');
+        style.id = 'delluna-text-font';
+        style.textContent = `@font-face{font-family:classy;src:url('${String(config.global.fontUrl || TEXT_FONT_URL).replace(/['"<>\\]/g, '')}') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}`;
+        (document.head || document.documentElement).appendChild(style);
+    }
+
+    // The ink metrics are only right once the font is here, so wait for it (a failed load still draws, in a fallback font).
+    async function fontReady(sample) {
+        installFont();
+        try {
+            if (document.fonts && document.fonts.load) {
+                await document.fonts.load('100px classy', String(sample).slice(0, 60));
+            }
+        } catch (e) {
+            debug('classy font did not load', e);
+        }
+    }
+
+    async function textParsed(value) {
+        const lines = textLines(value);
+        if (!lines.length) return null;
+
+        await fontReady(lines.join(''));
+        const rows = layoutText(lines);
+        if (!rows) return null;
+
+        const inner = rows.map(q =>
+            `<text x="${round3(q.x)}" y="${round3(q.y)}" font-family="classy,system-ui,sans-serif" ` +
+            `font-size="${round3(q.fs)}" text-anchor="middle">${escapeXml(q.t)}</text>`
+        ).join('');
+
+        return { attrs: '', inner, w: 256, h: 256 };
+    }
+
+    async function renderText(value, extra) {
+        const parsed = await textParsed(value);
+        return parsed ? paintParsed(parsed, resolve('', extra)) : null;
+    }
+
+    // The attribute's text, or null when it is missing or has nothing to draw.
+    function readText(el, attribute) {
+        const value = el.getAttribute(attribute);
+        return value !== null && textLines(value).length ? value : null;
     }
 
     function collectAttributes(el) {
@@ -726,15 +893,23 @@ L${x} ${y1}`;
      * Badges: <delluna-icon name="folder" badge="star-fill" badge-size="50%" badge-position="100% 100%">
      * Default look lives in delluna.css (delluna-icon badges {}). Attributes are written
      * inline, so they win over CSS.
+     *
+     * badge-text="10>_escmp" shows that text in the badge instead of an icon (see "Text" above).
      */
-    const BADGE_ATTRS = ['badge', 'badge-size', 'badge-position', 'badge-color', 'badge-bg', 'badge-cut', 'badge-gap'];
+    const BADGE_ATTRS = ['badge', 'badge-text', 'badge-size', 'badge-position', 'badge-color', 'badge-bg', 'badge-cut', 'badge-gap'];
 
     async function buildBadge(el) {
         const name = el.getAttribute('badge');
-        if (!name) return null;
+        const text = readText(el, 'badge-text');
+        if (!name && text === null) return null;
+
+        // badge-text wins over badge: it shows exactly the text that was written
+        const plain = { variant: 'og', motion: 'none', color: 'currentColor', background: 'transparent' };
+        const markup = text !== null ? await renderText(text, plain) : await render(name, plain);
+        if (!markup) return null;
 
         const node = document.createElement('badges');
-        node.innerHTML = await render(name, { variant: 'og', motion: 'none', color: 'currentColor', background: 'transparent' });
+        node.innerHTML = markup;
 
         const size = el.getAttribute('badge-size');
         if (size) {
@@ -782,8 +957,14 @@ L${x} ${y1}`;
 
     async function paint(el) {
         const name = el.getAttribute('name') || el.getAttribute('data-icon');
+        const mainText = readText(el, 'main-text');      // main-text wins over name
 
-        if (!name) {
+        if (!name && mainText === null) {
+            if (el.hasAttribute('data-icon-painted')) {
+                el.__dellunaPaintToken = String(Number(el.__dellunaPaintToken || 0) + 1);
+                el.innerHTML = '';
+                el.removeAttribute('data-icon-painted');
+            }
             return;
         }
 
@@ -792,7 +973,9 @@ L${x} ${y1}`;
         el.removeAttribute('data-icon-error');
 
         try {
-            const svg = await render(name, collectAttributes(el));
+            const svg = mainText !== null
+                ? await renderText(mainText, collectAttributes(el))
+                : await render(name, collectAttributes(el));
             // a missing badge icon must not take the main icon down with it
             const badge = await buildBadge(el).catch(error => {
                 console.error('[Delluna] badge', el.getAttribute('badge'), error);
@@ -803,18 +986,18 @@ L${x} ${y1}`;
                 return;
             }
 
-            el.innerHTML = svg;
+            el.innerHTML = svg || '';
             if (badge) el.appendChild(badge);
             cutBadgeHole(el, badge);
-            el.setAttribute('data-icon-painted', name);
+            el.setAttribute('data-icon-painted', mainText !== null ? 'text' : name);
 
-            debug('Painted:', name);
+            debug('Painted:', mainText !== null ? 'text' : name);
         } catch (error) {
             if (String(el.__dellunaPaintToken) !== token) {
                 return;
             }
 
-            console.error('[Delluna]', name, error);
+            console.error('[Delluna]', mainText !== null ? 'main-text' : name, error);
 
             el.innerHTML = '';
             el.setAttribute('data-icon-error', error.message);
@@ -860,6 +1043,7 @@ delluna-icon>svg{
         static get observedAttributes() {
             return [
                 'name',
+                'main-text',
                 'variant',
                 'motion',
                 'secondary',
@@ -930,6 +1114,12 @@ delluna-icon>svg{
                 config.global.variant = options.variant;
             }
 
+            if (options.fontUrl !== undefined) {
+                config.global.fontUrl = String(options.fontUrl);
+                const face = document.getElementById('delluna-text-font');
+                if (face) face.remove();
+            }
+
             [
                 'motion',
                 'secondary',
@@ -987,6 +1177,8 @@ delluna-icon>svg{
 
         resolve,
         render,
+        renderText,
+        unescapeText,
         load,
 
         clearCache() {
