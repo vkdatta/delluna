@@ -1,3 +1,5 @@
+{"target":"arrow-bend-up-left","sources":["undo"]}
+{"target":"arrow-bend-up-right","sources":["redo"]}
 {"target":"magnifying-glass","sources":["search"]}
 {"target":"move-down","sources":["swipe-down-alt"]}
 {"target":"move-left","sources":["swipe-left-alt"]}
