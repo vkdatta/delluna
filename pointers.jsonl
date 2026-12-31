@@ -5,6 +5,7 @@
 {"target":"move-left","sources":["swipe-left-alt"]}
 {"target":"move-right","sources":["swipe-right-alt"]}
 {"target":"move-up","sources":["swipe-up-alt"]}
+{"target":"note-pencil","sources":["edit"]}
 {"target":"prohibit","sources":["block"]}
 {"target":"puzzle-piece","sources":["toys-and-games"]}
 {"target":"trash","sources":["delete"]}
