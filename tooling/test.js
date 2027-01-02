@@ -18,7 +18,7 @@ function newTree() {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'delluna-v10-test-'));
   fs.mkdirSync(path.join(temp, 'tooling/lib'), { recursive: true });
   fs.mkdirSync(path.join(temp, 'runtime'), { recursive: true });
-  for (const f of ['build.js', 'validate.js', 'organise.js', 'lib/families.js']) fs.copyFileSync(path.join(root, 'tooling', f), path.join(temp, 'tooling', f));
+  for (const f of ['build.js', 'validate.js', 'organise.js', 'lib/families.js', 'lib/paint.js']) fs.copyFileSync(path.join(root, 'tooling', f), path.join(temp, 'tooling', f));
   for (const f of ['delluna.js', 'delluna-full.js', 'delluna.css']) fs.copyFileSync(path.join(root, 'runtime', f), path.join(temp, 'runtime', f));
   fs.copyFileSync(path.join(root, 'general_suffix.txt'), path.join(temp, 'general_suffix.txt'));
   return temp;
@@ -254,6 +254,72 @@ try {
     for (const a of ["'main-text'", "'badge-text'"]) assert(src.includes(a), `${a} is not an observed attribute`);
   }
 
+  // ------------------------------------------------------------------ colour: every icon follows currentColor
+  {
+    const { paint, needsPaint } = require('./lib/paint');
+    const noMask = t => t.replace(/<mask\b[\s\S]*?<\/mask>/gi, '');
+    const blackLeft = t => /\b(?:fill|stroke)\s*[=:]\s*["']?\s*(?:#000000|#000|black|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))/i.test(noMask(t));
+
+    // lib/paint.js
+    assert(/^<svg fill="currentColor"/.test(paint('<svg viewBox="0 0 24 24"><path d="M1 1"/></svg>')), 'A root with no fill was not given currentColor');
+    const blackG = paint('<svg viewBox="0 0 24 24" fill="none"><g fill="#000000" stroke="black" style="fill:#000;stroke: rgb(0, 0, 0)"><path d="M1 1"/></g></svg>');
+    assert(!blackLeft(blackG) && (blackG.match(/currentColor/g) || []).length === 4 && /<svg viewBox="0 0 24 24" fill="none">/.test(blackG), `Hard-coded black was not repainted: ${blackG}`);
+    const keep = '<svg fill="none" viewBox="0 0 24 24"><path data-fill="#000" fill-opacity="0" stroke="#7c818a" d="M1 1"/></svg>';
+    assert(paint(keep) === keep, 'Non-black paint, data-* attributes or fill-opacity were touched');
+    const masked = paint('<svg viewBox="0 0 24 24"><mask id="m"><rect fill="#fff" width="24" height="24"/><path fill="#000" d="M1 1"/></mask><path mask="url(#m)" d="M2 2"/></svg>');
+    assert(/<mask fill="#000" id="m"><rect fill="#fff"[^>]*\/><path fill="#000" d="M1 1"\/><\/mask>/.test(masked) && /^<svg fill="currentColor"/.test(masked), `Mask contents were changed: ${masked}`);
+    assert(paint(masked) === masked && !needsPaint(masked) && needsPaint('<svg><path d="M1 1"/></svg>'), 'paint() is not idempotent');
+
+    // both runtimes repaint on their own (no delluna.css, no build step)
+    const rawBlot = '<svg viewBox="0 0 24 24"><g fill="#000"><path d="M1 1h2"/></g><mask id="m"><rect width="24" height="24" fill="#fff"/><path d="M2 2h2" fill="#000"/></mask></svg>';
+    const shard = { ok: true, json: async () => ({ icons: { blot: { file: 'blot.svg' } }, aliases: {} }) };
+    const rt = sandbox({ fetch: async u => (/shards/.test(String(u)) ? shard : { ok: true, text: async () => rawBlot }) });
+    vm.runInContext(fs.readFileSync(path.join(root, 'runtime/delluna.js'), 'utf8'), rt);
+    rt.window.Delluna.configure({ baseUrl: 'https://example.test/pkg' });
+    const viaAsync = await rt.window.Delluna.render('blot');
+    assert(!blackLeft(viaAsync) && (viaAsync.match(/<svg[^>]*fill="currentColor"/g) || []).length === 1 && (viaAsync.match(/<svg\b[^>]*fill=/g) || []).length === 1, `Async runtime left black paint or doubled the root fill: ${viaAsync}`);
+    assert(/<mask fill="#000"[^>]*><rect[^>]*fill="#fff"[^>]*\/><path[^>]*fill="#000"[^>]*\/><\/mask>/.test(viaAsync), `Async runtime changed mask contents: ${viaAsync}`);
+
+    const css = fs.readFileSync(path.join(root, 'runtime/delluna.css'), 'utf8');
+    assert(css.includes(':not(mask):not(mask *)'), 'delluna.css must not recolour <mask> contents');
+
+    // build: dist icons and the full bundle ship painted, src stays as it came, validate gates dist
+    const t2 = newTree();
+    try {
+      write(t2, 'src/icons/blot.svg', rawBlot + '\n');
+      write(t2, 'src/icons/plain.svg', '<svg viewBox="0 0 24 24"><path d="M3 3h2"/></svg>\n');
+      r = run(t2, 'organise.js');
+      assert(r.status === 0, `Organise (colour) failed:\n${out(r)}`);
+      r = run(t2, 'build.js');
+      assert(r.status === 0, `Build (colour) failed:\n${out(r)}`);
+      const srcBlot = fs.readFileSync(path.join(t2, 'src/icons/blot/blot.svg'), 'utf8');
+      assert(srcBlot.includes('fill="#000"') && !/fill="currentColor"/.test(srcBlot.replace(/<mask[\s\S]*<\/mask>/, '')), 'The build must not modify src/icons');
+      const distBlot = fs.readFileSync(path.join(t2, 'dist/icons/blot/blot.svg'), 'utf8');
+      const distPlain = fs.readFileSync(path.join(t2, 'dist/icons/plain/plain.svg'), 'utf8');
+      assert(!blackLeft(distBlot) && /<svg[^>]*fill="currentColor"/.test(distBlot) && !needsPaint(distBlot), `dist icon is not painted: ${distBlot}`);
+      assert(/<svg[^>]*fill="currentColor"/.test(distPlain), `dist icon without a fill is not painted: ${distPlain}`);
+      r = run(t2, 'validate.js');
+      assert(r.status === 0, `Validate (colour) failed:\n${out(r)}`);
+
+      const fullCtx2 = sandbox();
+      vm.runInContext(fs.readFileSync(path.join(t2, 'dist/delluna-full.js'), 'utf8'), fullCtx2);
+      const viaFull = fullCtx2.window.IC.blot;
+      assert(!blackLeft(viaFull) && (viaFull.match(/<svg\b[^>]*fill=/g) || []).length === 1 && /<mask[^>]*><rect[^>]*fill="#fff"[^>]*\/><path[^>]*fill="#000"[^>]*\/><\/mask>/.test(viaFull), `Full bundle left black paint: ${viaFull}`);
+
+      // the gate: an unpainted icon in dist must fail validation
+      fs.writeFileSync(path.join(t2, 'dist/icons/plain/plain.svg'), '<svg viewBox="0 0 24 24"><path d="M3 3h2"/></svg>\n');
+      r = run(t2, 'validate.js');
+      assert(r.status !== 0 && /Unpainted icon in dist/.test(out(r)), `Validate accepted an unpainted dist icon:\n${out(r)}`);
+
+      // the runtime guard: a runtime without the colour fix must fail the build
+      fs.writeFileSync(path.join(t2, 'runtime/delluna.js'), fs.readFileSync(path.join(t2, 'runtime/delluna.js'), 'utf8').replaceAll('delluna-paint:v1', 'removed'));
+      r = run(t2, 'build.js');
+      assert(r.status !== 0 && /delluna-paint:v1/.test(out(r)), `Build accepted a runtime without the colour fix:\n${out(r)}`);
+    } finally {
+      fs.rmSync(t2, { recursive: true, force: true });
+    }
+  }
+
   const figma = fs.readFileSync(path.join(root, 'figma-plugin/code.js'), 'utf8');
   const figmaUi = fs.readFileSync(path.join(root, 'figma-plugin/ui.html'), 'utf8');
   assert(!figma.includes('styles/'), 'Figma plugin still depends on style distributions');
@@ -263,7 +329,7 @@ try {
   fs.rmSync(temp, { recursive: true, force: true });
 }
 
-console.log('Delluna V10 tests passed: organise (family folders, merged metadata, exceptions, nested folders, idempotency), source-first metadata, filename-only public names, family/pointer registry, ESM stubs, style fallback + pointer resolution across node/full/async runtimes, SVG safety, duplicate-name protection, runtime cache normalization, parseSvg viewBox-origin handling for Material Symbols, and main-text / badge-text (>_esc line breaks, precedence, all four icon/text combos).');
+console.log('Delluna V10 tests passed: organise (family folders, merged metadata, exceptions, nested folders, idempotency), source-first metadata, filename-only public names, family/pointer registry, ESM stubs, style fallback + pointer resolution across node/full/async runtimes, SVG safety, duplicate-name protection, runtime cache normalization, parseSvg viewBox-origin handling for Material Symbols, colour (hard-coded black and unpainted icons repainted to currentColor in both runtimes and in the build, masks preserved, dist gate, runtime guard), and main-text / badge-text (>_esc line breaks, precedence, all four icon/text combos).');
 }
 
 main().catch(error => { console.error(error); process.exit(1); });

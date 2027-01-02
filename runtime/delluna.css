@@ -25,13 +25,14 @@ delluna-icon svg:not([fill]) {
   fill: currentColor;
 }
 
-/* hard-coded paint -> currentColor ("none" and gradients / patterns are left alone) */
+/* hard-coded paint -> currentColor ("none" and gradients / patterns are left alone).
+   <mask> contents are skipped: black and white there mean hide and show, not a colour. */
 delluna-icon svg[fill]:not([fill="none"]):not([fill^="url"]),
-delluna-icon svg [fill]:not([fill="none"]):not([fill^="url"]) {
+delluna-icon svg :not(mask):not(mask *)[fill]:not([fill="none"]):not([fill^="url"]) {
   fill: currentColor;
 }
 delluna-icon svg[stroke]:not([stroke="none"]):not([stroke^="url"]),
-delluna-icon svg [stroke]:not([stroke="none"]):not([stroke^="url"]) {
+delluna-icon svg :not(mask):not(mask *)[stroke]:not([stroke="none"]):not([stroke^="url"]) {
   stroke: currentColor;
 }
 

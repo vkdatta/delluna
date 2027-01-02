@@ -115,6 +115,20 @@ Asking for a style that does not exist never errors. `alien-duotone` resolves to
 - Pointers work on whole icons and keep the requested style: `dog-bold` with `dog -> elephant` becomes `elephant-bold`.
 - The admin portal will not delete an icon without a pointer.
 
+## Colour
+
+Icons follow the text colour: set CSS `color` (or the `color` attribute) and nothing else. This holds with or without
+`delluna.css`, because it is enforced in three places:
+
+- **Runtime** (`delluna.js`, `delluna-full.js`): `paintCurrentColor()` repaints hard-coded black and unpainted icons.
+- **Build** (`tooling/lib/paint.js`): every icon in `dist/`, the registry hashes and the full bundle is painted.
+  `src/icons` is never modified, so re-syncing upstream icon sets cannot undo it.
+- **Gate** (`npm run validate`): fails if any `dist` icon still has black paint or no fill, and the build fails if a
+  runtime lost the `delluna-paint:v1` fix.
+
+`<mask>` contents are left alone (black and white there mean hide and show). `<img src>` and CSS `background-image`
+cannot follow `currentColor` in any browser; use `<delluna-icon>` or inline the SVG instead.
+
 ## License
 
 Delluna's own code is MIT (`LICENSE`). The bundled icons come from Google Material Symbols (Apache 2.0),

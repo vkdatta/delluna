@@ -655,13 +655,33 @@ L${x} ${y1}`;
         return paintParsed(parsed, resolve(name, extra));
     }
 
+    /*
+     * delluna-paint:v1 -- keep in sync with tooling/lib/paint.js (test.js checks they agree).
+     * SVG paints black unless told otherwise, and a hard-coded #000 ignores CSS `color`. This makes every shape
+     * follow currentColor without needing delluna.css: black fill/stroke (attribute or style) becomes
+     * currentColor, a root with no fill gets fill="currentColor", and <mask> contents are left alone (black and
+     * white there mean hide and show, not a colour).
+     */
+    const BLACK_PAINT = /(^|[^\w-])(fill|stroke)(\s*=\s*["']\s*|\s*:\s*)(?:#000000|#000|black|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))(?=\s*["';}])/gi;
+
+    function paintCurrentColor(svg) {
+        const masks = [];
+        let out = String(svg).replace(/<mask\b[\s\S]*?<\/mask>/gi, m => `\u0000${masks.push(m) - 1}\u0000`);
+        out = out.replace(BLACK_PAINT, '$1$2$3currentColor');
+        const addRootFill = /<svg\b(?![^>]*\sfill\s*=)[^>]*>/i.test(out);
+        if (addRootFill) out = out.replace(/<svg\b/i, '<svg fill="currentColor"');
+        return out.replace(/\u0000(\d+)\u0000/g, (_, i) => {
+            const mask = masks[i];
+            return addRootFill && !/^<mask\b[^>]*\sfill\s*=/i.test(mask) ? mask.replace(/^<mask\b/i, '<mask fill="#000"') : mask;
+        });
+    }
+
     // Shared by icons and text: variant, weight, motion, colour and background.
     function paintParsed(parsed, c) {
         const painter = families[c.variant] || styleOg;
 
         let svg = painter(weight(roundify(parsed), mult(c)), c);
-        // many source icons set no fill, which SVG paints black; inherit the text colour
-        svg = svg.replace('<svg ', '<svg fill="currentColor" ');
+        svg = paintCurrentColor(svg);
         svg = applyMotion(svg, c.motion);
 
         const safeColor = c.color ? String(c.color).replace(/["<>]/g, '') : '';

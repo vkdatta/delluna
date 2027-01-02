@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const fam = require('./lib/families');
+const { paint } = require('./lib/paint');
 
 const root = path.resolve(__dirname, '..');
 const srcIcons = path.join(root, 'src/icons');
@@ -170,7 +171,7 @@ function writeJSON(file, value) {
 }
 
 function sourceForFullBundle(raw) {
-  return String(raw).replace(/<!--[\s\S]*?-->/g, '').replace(/\sdata-delluna-id=["'][^"']*["']/gi, '').trim();
+  return paint(String(raw).replace(/<!--[\s\S]*?-->/g, '').replace(/\sdata-delluna-id=["'][^"']*["']/gi, '').trim());
 }
 
 function generateFullRuntime(files, pointers) {
@@ -236,6 +237,15 @@ function transformRuntime(source, label) {
   }
   log.push('parseSvg: origin fix present');
 
+  // (3) Colour: the runtime must repaint black / unpainted icons itself, so it works without delluna.css.
+  if (!out.includes('delluna-paint:v1')) {
+    throw new Error(
+      `[${label}] runtime is missing the delluna-paint:v1 colour fix (hard-coded black would ignore CSS color). ` +
+      `Add paintCurrentColor() to the runtime source directly.`
+    );
+  }
+  log.push('colour: paint present');
+
   console.log(`[build] runtime transform (${label}): ${log.join('; ')}`);
   return out;
 }
@@ -264,8 +274,11 @@ for (const file of files) {
     for (let i = 1; i < parts.length; i++) folders.add(parts.slice(0, i).join('/'));
   }
 
-  const raw = fs.readFileSync(file, 'utf8');
-  if (!isSafeSVG(raw)) throw new Error(`Invalid or unsafe SVG: ${rel}`);
+  const source = fs.readFileSync(file, 'utf8');
+  if (!isSafeSVG(source)) throw new Error(`Invalid or unsafe SVG: ${rel}`);
+  // Every shipped icon follows the text colour; src/ stays exactly as it came from upstream.
+  const raw = paint(source);
+  if (!isSafeSVG(raw)) throw new Error(`Painting made the SVG unsafe: ${rel}`);
   const normalized = clean(raw);
   const h = hash(normalized);
   const parsedName = fam.parseName(name, cfg);
@@ -414,7 +427,7 @@ for (const file of files) {
   const rel = path.relative(srcIcons, file).replaceAll(path.sep, '/');
   const name = path.basename(rel, '.svg');
   const item = icons[name];
-  const raw = fs.readFileSync(file, 'utf8');
+  const raw = paint(fs.readFileSync(file, 'utf8'));
 
   const out = path.join(dist, 'icons', rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });

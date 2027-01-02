@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const fam = require('./lib/families');
+const { paint, needsPaint } = require('./lib/paint');
 
 const root = path.resolve(__dirname, '..');
 const src = path.join(root, 'src/icons');
@@ -18,7 +19,7 @@ function walk(dir) {
 function clean(s) {
   return String(s).replace(/<!--[\s\S]*?-->/g, '').replace(/\sdata-delluna-id=["'][^"']*["']/gi, '').replace(/\r?\n/g, ' ').replace(/>\s+</g, '><').replace(/\s+/g, ' ').trim();
 }
-function hash(s) { return crypto.createHash('sha256').update(clean(s)).digest('hex'); }
+function hash(s) { return crypto.createHash('sha256').update(clean(paint(s))).digest('hex'); }
 function assert(ok, message) { if (!ok) throw new Error(message); }
 function readJSON(file) { return JSON.parse(fs.readFileSync(file, 'utf8')); }
 
@@ -69,6 +70,9 @@ for (const file of files) {
 
   const distIcon = path.join(root, 'dist/icons', ...rel.split('/'));
   assert(fs.existsSync(distIcon), `Missing dist icon: ${rel}`);
+  // Colour gate: a shipped icon must already follow currentColor (no black, no unpainted root), so it renders
+  // correctly with or without delluna.css.
+  assert(!needsPaint(fs.readFileSync(distIcon, 'utf8')), `Unpainted icon in dist (hard-coded black or no fill): ${rel}. Run npm run build.`);
   const esm = path.join(root, 'dist/esm', `${name}.mjs`);
   assert(fs.existsSync(esm), `Missing ESM entry: ${name}`);
   const esmText = fs.readFileSync(esm, 'utf8');

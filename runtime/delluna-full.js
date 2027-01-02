@@ -223,6 +223,23 @@ if (!window.IC) {
   // other instance too, leaving them unpainted.
   var renderUid = 0;
 
+  // delluna-paint:v1 -- keep in sync with tooling/lib/paint.js (test.js checks they agree).
+  // SVG paints black unless told otherwise, and a hard-coded #000 ignores CSS `color`. This makes every shape
+  // follow currentColor: black fill/stroke becomes currentColor, a root with no fill gets fill="currentColor",
+  // and <mask> contents are left alone (black and white there mean hide and show, not a colour).
+  var BLACK_PAINT = /(^|[^\w-])(fill|stroke)(\s*=\s*["']\s*|\s*:\s*)(?:#000000|#000|black|rgb\(\s*0\s*,\s*0\s*,\s*0\s*\))(?=\s*["';}])/gi;
+  function paintCurrentColor(svg) {
+    var masks = [];
+    var out = String(svg).replace(/<mask\b[\s\S]*?<\/mask>/gi, function (m) { masks.push(m); return '\u0000' + (masks.length - 1) + '\u0000'; });
+    out = out.replace(BLACK_PAINT, '$1$2$3currentColor');
+    var addRootFill = /<svg\b(?![^>]*\sfill\s*=)[^>]*>/i.test(out);
+    if (addRootFill) out = out.replace(/<svg\b/i, '<svg fill="currentColor"');
+    return out.replace(/\u0000(\d+)\u0000/g, function (_, i) {
+      var mask = masks[i];
+      return addRootFill && !/^<mask\b[^>]*\sfill\s*=/i.test(mask) ? mask.replace(/^<mask\b/i, '<mask fill="#000"') : mask;
+    });
+  }
+
   function renderIcon(name) {
     var resolved = resolveKey(name);
     var raw = resolved ? ICONS_RAW[resolved] : '';
@@ -233,8 +250,7 @@ if (!window.IC) {
     var base = roundify(parsed);
     var weighted = applyWeight(base, axisMultiplier(cfg));
     var svg = (FAMILIES[cfg.variant] || styleOg)(weighted, { uid: name + '-' + (renderUid++), plasmaColors: cfg.plasmaColors });
-    // many source icons set no fill, which SVG paints black; inherit the text colour
-    svg = svg.replace('<svg ', '<svg fill="currentColor" ');
+    svg = paintCurrentColor(svg);
     if (cfg.color && cfg.color !== 'currentColor') {
       svg = svg.replace('<svg ', '<svg style="color:' + String(cfg.color).replace(/"/g, '') + '" ');
     }
